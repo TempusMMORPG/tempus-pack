@@ -690,16 +690,6 @@
     },
     {
       "source": "modrinth",
-      "project": "melody",
-      "version": "OqxSeb4n",
-      "versionNumber": "1.0.10-1.21-fabric",
-      "file": "melody_fabric_1.0.10_MC_1.21.jar",
-      "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/OqxSeb4n/melody_fabric_1.0.10_MC_1.21.jar",
-      "size": 188035,
-      "md5": "0f1bfbf2dd4fa047a1616fc448f3b856"
-    },
-    {
-      "source": "modrinth",
       "project": "midnightlib",
       "version": "jQ0KXdpD",
       "versionNumber": "1.10.0+1.21.1-fabric",

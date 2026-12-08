@@ -774,16 +774,6 @@
           }
         },
         {
-          "id": "tempus.modrinth:melody:1.0.10-1.21-fabric@jar",
-          "name": "melody",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 188035,
-            "MD5": "0f1bfbf2dd4fa047a1616fc448f3b856",
-            "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/OqxSeb4n/melody_fabric_1.0.10_MC_1.21.jar"
-          }
-        },
-        {
           "id": "tempus.modrinth:midnightlib:1.10.0-1.21.1-fabric@jar",
           "name": "midnightlib",
           "type": "FabricMod",
