@@ -589,10 +589,6 @@
       "md5": "a88a7933fc3748e57b2c0dfcbd2cce62"
     },
     {
-      "source": "bundled",
-      "file": "bundled/mods/JourneyClient-2.0.0.jar"
-    },
-    {
       "source": "modrinth",
       "project": "journeymap",
       "version": "i7LuKuDl",

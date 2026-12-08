@@ -674,16 +674,6 @@
           }
         },
         {
-          "id": "tempus.bundled:journeyclient-2.0.0:7c416604c4@jar",
-          "name": "JourneyClient-2.0.0",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 504161,
-            "MD5": "6351edd4c354df190fb848a3742946a2",
-            "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus-pack/main/bundled/mods/JourneyClient-2.0.0.jar"
-          }
-        },
-        {
           "id": "tempus.modrinth:journeymap:1.21.1-6.0.9-fabric@jar",
           "name": "journeymap",
           "type": "FabricMod",
