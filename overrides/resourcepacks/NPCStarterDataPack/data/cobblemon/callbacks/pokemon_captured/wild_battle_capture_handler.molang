@@ -1,0 +1,1 @@
+c.player.tell('§aCongrats on catching §6' + c.pokemon.species.name + '!§r');

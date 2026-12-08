@@ -1,0 +1,23 @@
+{
+  "reBreatherItemConfig": {
+    "airSupplyRecovery": 50,
+    "effectsConfig": {
+      "showAmbient": false,
+      "visible": false
+    },
+    "maxAirConfig": {
+      "mk1": 300,
+      "mk2": 600,
+      "mk3": 1200
+    }
+  },
+  "breatherUpgradeEnchantConfig": {
+    "disableEnchantmentEffect": false,
+    "levelOneAirAddition": 200,
+    "levelTwoAirAddition": 800,
+    "levelThreeAirAddition": 2000
+  },
+  "hudConfig": {
+    "disableInGameOverlay": false
+  }
+}

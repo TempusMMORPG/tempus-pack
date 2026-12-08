@@ -1,0 +1,22 @@
+{
+  "resourceIdentifier": "cobblemon:template_npc",
+  "hitbox": "player",
+  "canDespawn": false,
+  "isMovable": false,
+  "isInvulnerable": true,
+  "isLeashable": false,
+  "allowProjectileHits": false,
+  "names": [
+    "Template NPC"
+  ],
+  "ai": [
+    {
+      "type": "apply_behaviours",
+      "behaviours": [
+        "cobblemon:core",
+        "cobblemon:looks_in_one_direction",
+        "cobblemon:chatter"
+      ]
+    }
+  ]
+}

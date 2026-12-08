@@ -1,0 +1,241 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_4"
+	group: "12E3A2CF704A217C"
+	hide_quest_until_deps_complete: true
+	id: "2FB7731F65BEF541"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["00C6C52681CB368E"]
+			id: "6694BDE99E55B6DD"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "supplementaries:globe"
+				}
+				id: "5A484C2688F21A69"
+				ignore_dimension: false
+				position: [I;
+					-1487
+					151
+					1875
+				]
+				size: [I;
+					5
+					3
+					5
+				]
+				type: "location"
+			}]
+			x: 1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["6694BDE99E55B6DD"]
+			id: "3A3F3EA51425EC36"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "7B2D924E79C53CE6"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["3A3F3EA51425EC36"]
+			id: "7E9AEAA7FFEEFA8B"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "036109B15F7CAB85"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7E9AEAA7FFEEFA8B"]
+			id: "11191DBFA1310037"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "28EF28DF0EFFD7B2"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["11191DBFA1310037"]
+			id: "3A786CA13E56D320"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "4D23F950B68EFE0F"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"6EC2979AEF7817F2"
+				"43E2501AEFB76EFA"
+				"637ABAF5E341199B"
+				"159F1B2A4B3E446C"
+				"4108882618DA0EF1"
+				"737DFEC12738549D"
+				"4E98FBC014531374"
+				"137B72DD1FB5BA46"
+			]
+			id: "0DE9691E0ECF6A36"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "4075858FBAC579B7"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0DE9691E0ECF6A36"]
+			id: "3B41C7E5B3DF5BBA"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "35F8AC5C5C80E9D6"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["3B41C7E5B3DF5BBA"]
+			id: "21ADDB9837A4A721"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "5602707ABB06381E"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["3A786CA13E56D320"]
+			id: "4E98FBC014531374"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "4AC237B17FE04D77"
+				type: "custom"
+			}]
+			x: -3.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3A786CA13E56D320"]
+			id: "637ABAF5E341199B"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "31DA604DFEC677AB"
+				type: "custom"
+			}]
+			x: 5.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3A786CA13E56D320"]
+			id: "6EC2979AEF7817F2"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "22292C6A16E48191"
+				type: "custom"
+			}]
+			x: -0.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3A786CA13E56D320"]
+			id: "737DFEC12738549D"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "3409777763EC437D"
+				type: "custom"
+			}]
+			x: 4.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3A786CA13E56D320"]
+			id: "43E2501AEFB76EFA"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "5220563C89FAFD29"
+				type: "custom"
+			}]
+			x: -2.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3A786CA13E56D320"]
+			id: "4108882618DA0EF1"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "7EECC8D6ED758443"
+				type: "custom"
+			}]
+			x: -1.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3A786CA13E56D320"]
+			id: "159F1B2A4B3E446C"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "76AC1F71C0DD1F49"
+				type: "custom"
+			}]
+			x: 2.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3A786CA13E56D320"]
+			id: "137B72DD1FB5BA46"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "531C72D44E97B6FC"
+				type: "custom"
+			}]
+			x: 3.5d
+			y: 4.5d
+		}
+	]
+}

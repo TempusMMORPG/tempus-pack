@@ -1,0 +1,47 @@
+{
+    "tracks.world.breeze":{
+      "sounds":[
+        {
+          "name":"tempus:tracks/world/breeze",
+          "stream":true,
+          "volume":0.5
+        }
+      ]
+    },
+    "tracks.world.money":{
+      "sounds":[
+        {
+          "name":"tempus:tracks/world/money",
+          "stream":true,
+          "volume":0.5
+        }
+      ]
+    },
+    "tracks.world.jewel": {
+    "sounds": [
+      {
+        "name": "tempus:tracks/world/jewel",
+        "stream": true,
+        "volume": 0.5
+      }
+    ]
+  },
+  "tracks.world.with_you": {
+    "sounds": [
+      {
+        "name": "tempus:tracks/world/with_you",
+        "stream": true,
+        "volume": 0.5
+      }
+    ]
+  },
+    "tracks.world.way_back":{
+      "sounds":[
+        {
+          "name":"tempus:tracks/world/way_back",
+          "stream":true,
+          "volume":0.5
+        }
+      ]
+    }
+  }

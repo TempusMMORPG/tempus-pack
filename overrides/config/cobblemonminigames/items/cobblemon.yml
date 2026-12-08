@@ -1,0 +1,483 @@
+common:
+  items:
+    - id: "cobblemon:exp_candy_xs"
+      count: 10
+      weight: 6
+    - id: "cobblemon:exp_candy_s"
+      count: 5
+      weight: 6
+    - id: "cobblemon:rare_candy"
+      count: 2
+      weight: 6
+    - id: "cobblemon:great_ball"
+      count: 10
+      weight: 4
+    - id: "cobblemon:ultra_ball"
+      count: 10
+      weight: 4
+    - id: "cobblemon:safari_ball"
+      count: 10
+      weight: 4
+    - id: "cobblemon:fast_ball"
+      count: 10
+      weight: 4
+    - id: "cobblemon:level_ball"
+      count: 10
+      weight: 4
+    - id: "cobblemon:lure_ball"
+      count: 10
+      weight: 4
+    - id: "cobblemon:heavy_ball"
+      count: 10
+      weight: 4
+    - id: "cobblemon:love_ball"
+      count: 10
+      weight: 4
+    - id: "cobblemon:friend_ball"
+      count: 10
+      weight: 4
+    - id: "cobblemon:moon_ball"
+      count: 10
+      weight: 4
+    - id: "cobblemon:park_ball"
+      count: 10
+      weight: 4
+    - id: "cobblemon:net_ball"
+      count: 10
+      weight: 4
+    - id: "cobblemon:dive_ball"
+      count: 10
+      weight: 4
+    - id: "cobblemon:nest_ball"
+      count: 10
+      weight: 4
+    - id: "cobblemon:heal_ball"
+      count: 10
+      weight: 4
+    - id: "cobblemon:potion"
+      count: 2
+      weight: 5
+    - id: "cobblemon:antidote"
+      count: 2
+      weight: 5
+    - id: "cobblemon:burn_heal"
+      count: 2
+      weight: 5
+    - id: "cobblemon:ice_heal"
+      count: 2
+      weight: 5
+    - id: "cobblemon:paralyze_heal"
+      count: 2
+      weight: 5
+    - id: "cobblemon:awakening"
+      count: 2
+      weight: 5
+    - id: "cobblemon:full_heal"
+      count: 2
+      weight: 5
+    - id: "cobblemon:remedy"
+      count: 2
+      weight: 5
+    - id: "cobblemon:aprijuice_red"
+      count: 2
+      weight: 5
+    - id: "cobblemon:aprijuice_blue"
+      count: 2
+      weight: 5
+    - id: "cobblemon:aprijuice_green"
+      count: 2
+      weight: 5
+    - id: "cobblemon:aprijuice_pink"
+      count: 2
+      weight: 5
+    - id: "cobblemon:aprijuice_black"
+      count: 2
+      weight: 5
+    - id: "cobblemon:aprijuice_white"
+      count: 2
+      weight: 5
+    - id: "cobblemon:aprijuice_yellow"
+      count: 2
+      weight: 5
+    - id: "cobblemon:poke_snack"
+      count: 1
+      weight: 4
+    - id: "cobblemon:adamant_mint"
+      count: 1
+      weight: 3
+    - id: "cobblemon:bold_mint"
+      count: 1
+      weight: 3
+    - id: "cobblemon:brave_mint"
+      count: 1
+      weight: 3
+    - id: "cobblemon:calm_mint"
+      count: 1
+      weight: 3
+    - id: "cobblemon:careful_mint"
+      count: 1
+      weight: 3
+    - id: "cobblemon:gentle_mint"
+      count: 1
+      weight: 3
+    - id: "cobblemon:hasty_mint"
+      count: 1
+      weight: 3
+    - id: "cobblemon:impish_mint"
+      count: 1
+      weight: 3
+    - id: "cobblemon:lonely_mint"
+      count: 1
+      weight: 3
+    - id: "cobblemon:mild_mint"
+      count: 1
+      weight: 3
+    - id: "cobblemon:modest_mint"
+      count: 1
+      weight: 3
+    - id: "cobblemon:naive_mint"
+      count: 1
+      weight: 3
+    - id: "cobblemon:naughty_mint"
+      count: 1
+      weight: 3
+    - id: "cobblemon:quiet_mint"
+      count: 1
+      weight: 3
+    - id: "cobblemon:rash_mint"
+      count: 1
+      weight: 3
+    - id: "cobblemon:relaxed_mint"
+      count: 1
+      weight: 3
+    - id: "cobblemon:sassy_mint"
+      count: 1
+      weight: 3
+    - id: "cobblemon:serious_mint"
+      count: 1
+      weight: 3
+    - id: "cobblemon:timid_mint"
+      count: 1
+      weight: 3
+    - id: "cobblemon:berry_sweet"
+      count: 3
+      weight: 5
+    - id: "cobblemon:clover_sweet"
+      count: 3
+      weight: 5
+    - id: "cobblemon:flower_sweet"
+      count: 3
+      weight: 5
+    - id: "cobblemon:love_sweet"
+      count: 3
+      weight: 5
+    - id: "cobblemon:ribbon_sweet"
+      count: 3
+      weight: 5
+    - id: "cobblemon:star_sweet"
+      count: 3
+      weight: 5
+    - id: "cobblemon:strawberry_sweet"
+      count: 3
+      weight: 5
+    - id: "cobblemon:heal_powder"
+      count: 2
+      weight: 5
+    - id: "cobblemon:bright_powder"
+      count: 2
+      weight: 5
+
+uncommon:
+  items:
+    - id: "cobblemon:exp_candy_m"
+      count: 5
+      weight: 6
+    - id: "cobblemon:rare_candy"
+      count: 2
+      weight: 6
+    - id: "cobblemon:relic_coin"
+      minCount: 10
+      maxCount: 50
+      weight: 3
+    - id: "cobblemon:ancient_origin_rod"
+      count: 1
+      weight: 3
+    - id: "cobblemon:ancient_feather_rod"
+      count: 1
+      weight: 3
+    - id: "cobblemon:ancient_gigaton_rod"
+      count: 1
+      weight: 3
+    - id: "cobblemon:ancient_heavy_rod"
+      count: 1
+      weight: 3
+    - id: "cobblemon:ancient_wing_rod"
+      count: 1
+      weight: 3
+    - id: "cobblemon:fossil_analyzer"
+      count: 2
+      weight: 2
+    - id: "cobblemon:healing_machine"
+      count: 2
+      weight: 2
+    - id: "cobblemon:pasture"
+      count: 2
+      weight: 2
+    - id: "cobblemon:monitor"
+      count: 2
+      weight: 2
+    - id: "cobblemon:restoration_tank"
+      count: 2
+      weight: 2
+    - id: "cobblemon:fire_stone"
+      count: 1
+      weight: 4
+    - id: "cobblemon:water_stone"
+      count: 1
+      weight: 4
+    - id: "cobblemon:thunder_stone"
+      count: 1
+      weight: 4
+    - id: "cobblemon:leaf_stone"
+      count: 1
+      weight: 4
+    - id: "cobblemon:moon_stone"
+      count: 1
+      weight: 4
+    - id: "cobblemon:sun_stone"
+      count: 1
+      weight: 4
+    - id: "cobblemon:dawn_stone"
+      count: 1
+      weight: 4
+    - id: "cobblemon:dusk_stone"
+      count: 1
+      weight: 4
+    - id: "cobblemon:shiny_stone"
+      count: 1
+      weight: 2
+    - id: "cobblemon:ice_stone"
+      count: 1
+      weight: 4
+    - id: "cobblemon:tumblestone"
+      count: 4
+      weight: 2
+    - id: "cobblemon:black_tumblestone"
+      count: 2
+      weight: 2
+    - id: "cobblemon:sky_tumblestone"
+      count: 2
+      weight: 2
+    - id: "cobblemon:assault_vest"
+      count: 1
+      weight: 4
+    - id: "cobblemon:choice_band"
+      count: 1
+      weight: 4
+    - id: "cobblemon:choice_scarf"
+      count: 1
+      weight: 4
+    - id: "cobblemon:choice_specs"
+      count: 1
+      weight: 4
+    - id: "cobblemon:cleanse_tag"
+      count: 1
+      weight: 4
+    - id: "cobblemon:expert_belt"
+      count: 1
+      weight: 4
+    - id: "cobblemon:focus_band"
+      count: 1
+      weight: 4
+    - id: "cobblemon:focus_sash"
+      count: 1
+      weight: 4
+    - id: "cobblemon:leftovers"
+      count: 1
+      weight: 4
+    - id: "cobblemon:life_orb"
+      count: 1
+      weight: 4
+    - id: "cobblemon:light_clay"
+      count: 1
+      weight: 4
+    - id: "cobblemon:muscle_band"
+      count: 1
+      weight: 4
+    - id: "cobblemon:wide_lens"
+      count: 1
+      weight: 4
+    - id: "cobblemon:wise_glasses"
+      count: 1
+      weight: 4
+    - id: "cobblemon:everstone"
+      count: 1
+      weight: 4
+    - id: "cobblemon:heat_rock"
+      count: 1
+      weight: 4
+    - id: "cobblemon:icy_rock"
+      count: 1
+      weight: 4
+    - id: "cobblemon:smooth_rock"
+      count: 1
+      weight: 4
+    - id: "cobblemon:exp_share"
+      count: 4
+      weight: 4
+    - id: "cobblemon:lucky_egg"
+      count: 6
+      weight: 4
+
+rare:
+  items:
+    - id: "cobblemon:exp_candy_l"
+      count: 10
+      weight: 6
+    - id: "cobblemon:rare_candy"
+      count: 5
+      weight: 6
+    - id: "cobblemon:relic_coin"
+      count: 100
+      weight: 4
+    - id: "cobblemon:master_rod"
+      count: 1
+      weight: 3
+    - id: "cobblemon:master_ball"
+      count: 1
+      weight: 2
+    - id: "cobblemon:repeat_ball"
+      count: 10
+      weight: 3
+    - id: "cobblemon:timer_ball"
+      count: 10
+      weight: 3
+    - id: "cobblemon:luxury_ball"
+      count: 10
+      weight: 3
+    - id: "cobblemon:dusk_ball"
+      count: 10
+      weight: 3
+    - id: "cobblemon:quick_ball"
+      count: 10
+      weight: 3
+    - id: "cobblemon:beast_ball"
+      count: 10
+      weight: 3
+    - id: "cobblemon:dream_ball"
+      count: 10
+      weight: 3
+    - id: "cobblemon:ability_patch"
+      count: 5
+      weight: 2
+    - id: "cobblemon:ability_capsule"
+      count: 5
+      weight: 2
+    - id: "cobblemon:full_restore"
+      count: 5
+      weight: 5
+    - id: "cobblemon:max_potion"
+      count: 5
+      weight: 5
+    - id: "cobblemon:max_revive"
+      count: 5
+      weight: 5
+    - id: "cobblemon:max_elixir"
+      count: 5
+      weight: 5
+    - id: "cobblemon:max_ether"
+      count: 5
+      weight: 5
+    - id: "cobblemon:armor_fossil"
+      count: 3
+      weight: 2
+    - id: "cobblemon:claw_fossil"
+      count: 3
+      weight: 2
+    - id: "cobblemon:cover_fossil"
+      count: 3
+      weight: 2
+    - id: "cobblemon:dome_fossil"
+      count: 3
+      weight: 2
+    - id: "cobblemon:helix_fossil"
+      count: 3
+      weight: 2
+    - id: "cobblemon:jaw_fossil"
+      count: 3
+      weight: 2
+    - id: "cobblemon:plume_fossil"
+      count: 3
+      weight: 2
+    - id: "cobblemon:root_fossil"
+      count: 3
+      weight: 2
+    - id: "cobblemon:sail_fossil"
+      count: 3
+      weight: 2
+    - id: "cobblemon:skull_fossil"
+      count: 3
+      weight: 2
+    - id: "cobblemon:old_amber_fossil"
+      count: 3
+      weight: 2
+    - id: "cobblemon:fossilized_bird"
+      count: 3
+      weight: 2
+    - id: "cobblemon:fossilized_dino"
+      count: 3
+      weight: 2
+    - id: "cobblemon:fossilized_drake"
+      count: 3
+      weight: 2
+    - id: "cobblemon:fossilized_fish"
+      count: 3
+      weight: 2
+
+ultra-rare:
+  items:
+    - id: "cobblemon:exp_candy_xl"
+      count: 15
+      weight: 5
+    - id: "cobblemon:rare_candy"
+      count: 10
+      weight: 5
+    - id: "cobblemon:master_ball"
+      count: 3
+      weight: 3
+    - id: "cobblemon:ancient_origin_ball"
+      count: 3
+      weight: 3
+    - id: "cobblemon:ability_patch"
+      count: 15
+      weight: 3
+    - id: "cobblemon:ability_capsule"
+      count: 15
+      weight: 3
+    - id: "cobblemon:relic_coin"
+      count: 999
+      weight: 4
+    - id: "cobblemon:protein"
+      count: 15
+      weight: 4
+    - id: "cobblemon:hp_up"
+      count: 15
+      weight: 4
+    - id: "cobblemon:iron"
+      count: 15
+      weight: 4
+    - id: "cobblemon:calcium"
+      count: 15
+      weight: 4
+    - id: "cobblemon:carbos"
+      count: 15
+      weight: 4
+    - id: "cobblemon:zinc"
+      count: 15
+      weight: 4
+    - id: "cobblemon:pp_max"
+      count: 15
+      weight: 4
+    - id: "cobblemon:pp_up"
+      count: 15
+      weight: 4

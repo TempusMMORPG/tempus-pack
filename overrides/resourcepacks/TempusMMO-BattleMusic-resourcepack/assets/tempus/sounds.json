@@ -1,0 +1,66 @@
+{
+  "battle.canari": {
+    "sounds": [
+      {
+        "name": "tempus:battle/canari-battle-theme",
+        "stream": true
+      }
+    ]
+  },
+  "battle.corbeau": {
+    "sounds": [
+      {
+        "name": "tempus:battle/corbeau-battle-theme",
+        "stream": true
+      }
+    ]
+  },
+  "battle.jacinthe": {
+    "sounds": [
+      {
+        "name": "tempus:battle/jacinthe-battle-theme",
+        "stream": true
+      }
+    ]
+  },
+  "battle.mega_darkrai": {
+    "sounds": [
+      {
+        "name": "tempus:battle/mega-darkrai",
+        "stream": true
+      }
+    ]
+  },
+  "battle.nemona": {
+    "sounds": [
+      {
+        "name": "tempus:battle/nemona-battle-theme",
+        "stream": true
+      }
+    ]
+  },
+  "battle.search_for_the_girl": {
+    "sounds": [
+      {
+        "name": "tempus:battle/search-for-the-girl",
+        "stream": true
+      }
+    ]
+  },
+  "battle.za_rival": {
+    "sounds": [
+      {
+        "name": "tempus:battle/za-rival-battle-theme",
+        "stream": true
+      }
+    ]
+  },
+  "battle.za_zygarde": {
+    "sounds": [
+      {
+        "name": "tempus:battle/za_zygarde-battle-theme",
+        "stream": true
+      }
+    ]
+  }
+}

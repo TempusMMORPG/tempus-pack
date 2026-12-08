@@ -1,0 +1,4 @@
+pokemonAvgLvl: true
+pokemonMinLvl: 5
+pokemonMaxLvl: 100
+pokemonShinyChance: 2048

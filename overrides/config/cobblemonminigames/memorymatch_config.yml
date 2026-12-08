@@ -1,0 +1,7 @@
+coinToPlay: 1
+pokemonChance: 0.25
+rarityMistakeLimits:
+  ultra-rare: 4
+  rare: 5
+  uncommon: 6
+  common: 20

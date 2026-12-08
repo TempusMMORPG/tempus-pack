@@ -1,0 +1,182 @@
+{
+	autofocus_id: "79E83F7CC660426B"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "uncategorised"
+	group: "63CAB97B1C130B4C"
+	icon: {
+		id: "simplehats:questbook"
+	}
+	id: "500C158F9E0BE365"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "4363F972A048141C"
+			rewards: [{
+				id: "0B23C29A2FA6AE03"
+				item: {
+					count: 1
+					id: "cobblemon:thunder_stone"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				action: "defeat"
+				amount: 10L
+				biome: ""
+				dex_progress: "seen"
+				dimension: ""
+				form: ""
+				gender: ""
+				icon: {
+					id: "cobblemon:magnet"
+				}
+				id: "7654A66B36941678"
+				max_level: 0
+				min_level: 0
+				natures: ""
+				poke_ball_used: ""
+				pokemon: "cobblemon:magnemite"
+				pokemon_type: ""
+				region: ""
+				shiny: false
+				time_max: 24000L
+				time_min: 0L
+				type: "cobblemon_tasks:cobblemon_task"
+			}]
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			id: "093A184C902EFD7C"
+			tasks: [{
+				icon: {
+					id: "minecraft:fishing_rod"
+				}
+				id: "57F18BF4050AF210"
+				type: "custom"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			id: "1158A59681D9D5DB"
+			tasks: [{
+				icon: {
+					id: "cobblemon:rocky_helmet"
+				}
+				id: "3E26A3F44AD3A9FE"
+				type: "custom"
+			}]
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["1158A59681D9D5DB"]
+			id: "0DB24FC51CBFC87B"
+			tasks: [{
+				icon: {
+					id: "cobblemon:rocky_helmet"
+				}
+				id: "13D3C4650532A93E"
+				type: "custom"
+			}]
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0DB24FC51CBFC87B"]
+			icon: {
+				id: "cobblemon:rocky_helmet"
+			}
+			id: "79FE198F1457AE92"
+			tasks: [{
+				id: "523D24C509EEF92C"
+				type: "custom"
+			}]
+			x: -2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["79FE198F1457AE92"]
+			id: "32508FBE4356D5B5"
+			tasks: [{
+				icon: {
+					id: "cobblemon:rocky_helmet"
+				}
+				id: "32EA696E317C7433"
+				type: "custom"
+			}]
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["32508FBE4356D5B5"]
+			id: "1311B940DA3EFB58"
+			tasks: [{
+				icon: {
+					id: "cobblemon:rocky_helmet"
+				}
+				id: "3A586409CEE5B46E"
+				type: "custom"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			id: "4FB2705F8914C6D0"
+			tasks: [{
+				icon: {
+					id: "yuushya:mug"
+				}
+				id: "31A5660698F8547B"
+				type: "custom"
+			}]
+			x: 3.5d
+			y: -2.0d
+		}
+		{
+			id: "34FAFEFB014152D6"
+			rewards: [
+				{
+					id: "76EF0B5C8FD67CE2"
+					item: {
+						count: 1
+						id: "cobblemon:lonely_mint"
+					}
+					type: "item"
+				}
+				{
+					id: "4F9C263B48FDA9E6"
+					item: {
+						count: 1
+						id: "cobblemon:exp_candy_xs"
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				icon: {
+					id: "cobblemon:poke_ball"
+				}
+				id: "0EDBBE7CDECED0D9"
+				type: "custom"
+			}]
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			id: "5336AA1EC26C8095"
+			tasks: [{
+				icon: {
+					id: "yuushya:milk"
+				}
+				id: "04EB36EA44F8F95B"
+				type: "custom"
+			}]
+			x: 6.5d
+			y: -2.0d
+		}
+	]
+}

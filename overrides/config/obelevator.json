@@ -1,0 +1,6 @@
+{
+  "range": 20,
+  "center_pitch_on_tp": true,
+  "allow_carpets_on_elevator": true,
+  "elevator_not_found_msg": false
+}

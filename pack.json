@@ -1,0 +1,2457 @@
+{
+  "repo": {
+    "owner": "TempusMMORPG",
+    "name": "tempus-pack",
+    "branch": "main"
+  },
+  "server": {
+    "id": "Tempus-1.21.1",
+    "name": "TempusMMO",
+    "description": "Cobblemon MMO in the Tempus Region",
+    "icon": "",
+    "version": "3.2.2",
+    "address": "tempusmmo.kinetic.host:25584",
+    "minecraftVersion": "1.21.1",
+    "autoconnect": true,
+    "javaOptions": {
+      "supported": ">=21",
+      "suggestedMajor": 21,
+      "ram": {
+        "recommended": 6144,
+        "minimum": 4096
+      }
+    }
+  },
+  "loader": {
+    "type": "fabric",
+    "version": "0.20.1"
+  },
+  "rss": "",
+  "mods": [
+    {
+      "source": "modrinth",
+      "project": "accessories-compat-layer",
+      "version": "COsm5f44",
+      "versionNumber": "0.1.13",
+      "file": "accessories_compat_layer-fabric-0.1.13+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/ySnjMzLg/versions/COsm5f44/accessories_compat_layer-fabric-0.1.13%2B1.21.1.jar",
+      "size": 398467,
+      "md5": "db8a35bbf34b06d5793e06120866829d"
+    },
+    {
+      "source": "modrinth",
+      "project": "accessories",
+      "version": "YZ9RWTNl",
+      "versionNumber": "1.1.0-beta.54+1.21.1",
+      "file": "accessories-fabric-1.1.0-beta.54+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/jtmvUHXj/versions/YZ9RWTNl/accessories-fabric-1.1.0-beta.54%2B1.21.1.jar",
+      "size": 1103673,
+      "md5": "6dc66c76438b7f1715fe4260abb463b0"
+    },
+    {
+      "source": "modrinth",
+      "project": "afk-cinematics",
+      "version": "UxoI2zMA",
+      "versionNumber": "1.21.1",
+      "file": "afk-cinematics-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/MjVuY1gY/versions/UxoI2zMA/afk-cinematics-1.21.1.jar",
+      "size": 43564,
+      "md5": "9171616478ecfaf04c6202591f43625c"
+    },
+    {
+      "source": "modrinth",
+      "project": "alinlib",
+      "version": "zutofGqY",
+      "versionNumber": "2.1.0-rc.3",
+      "file": "AlinLib-fabric-2.1.0-rc.3+mc1.21.jar",
+      "url": "https://cdn.modrinth.com/data/UU7VUYKE/versions/zutofGqY/AlinLib-fabric-2.1.0-rc.3%2Bmc1.21.jar",
+      "size": 463353,
+      "md5": "26c6015ffbbeb1ae9f2a6ea9b3612395"
+    },
+    {
+      "source": "modrinth",
+      "project": "appleskin",
+      "version": "b5ZiCjAr",
+      "versionNumber": "3.0.6+mc1.21",
+      "file": "appleskin-fabric-mc1.21-3.0.6.jar",
+      "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/b5ZiCjAr/appleskin-fabric-mc1.21-3.0.6.jar",
+      "size": 1082585,
+      "md5": "a24c435e84973afd607e20395ecba19d"
+    },
+    {
+      "source": "modrinth",
+      "project": "architectury-api",
+      "version": "Pzc2FP5K",
+      "versionNumber": "13.0.11+fabric",
+      "file": "architectury-13.0.11-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/lhGA9TYQ/versions/Pzc2FP5K/architectury-13.0.11-fabric.jar",
+      "size": 600921,
+      "md5": "5d7a93f9b84d8facf6a7d7a51d71158b"
+    },
+    {
+      "source": "modrinth",
+      "project": "axiom",
+      "version": "wgJEj8EH",
+      "versionNumber": "6.1.5",
+      "file": "Axiom-6.1.5-for-MC1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/N6n5dqoA/versions/wgJEj8EH/Axiom-6.1.5-for-MC1.21.1.jar",
+      "size": 47182465,
+      "md5": "530a1d3ee1399caccd8343634b7459d6"
+    },
+    {
+      "source": "modrinth",
+      "project": "cobblemon-ball-stickers",
+      "version": "z6lX3Ha9",
+      "versionNumber": "1.3.1",
+      "file": "ball-stickers-1.3.1.jar",
+      "url": "https://cdn.modrinth.com/data/z1jD2AYf/versions/z6lX3Ha9/ball-stickers-1.3.1.jar",
+      "size": 3516875,
+      "md5": "aee0d898a3e1bf0c819d6125e010fa81"
+    },
+    {
+      "source": "modrinth",
+      "project": "betterbold",
+      "version": "xqITuwU2",
+      "versionNumber": "1.1.0",
+      "file": "BetterBold-1.1.0.jar",
+      "url": "https://cdn.modrinth.com/data/R1GfLcpK/versions/xqITuwU2/BetterBold-1.1.0.jar",
+      "size": 5783,
+      "md5": "66af06a576b814d15c0c3d5906953dbd"
+    },
+    {
+      "source": "modrinth",
+      "project": "bobby",
+      "version": "a8r0n94h",
+      "versionNumber": "5.2.4.1+mc1.21",
+      "file": "bobby-5.2.4.1+mc1.21.jar",
+      "url": "https://cdn.modrinth.com/data/M08ruV16/versions/a8r0n94h/bobby-5.2.4.1%2Bmc1.21.jar",
+      "size": 863337,
+      "md5": "90abe004f5ee049f70047bdbdf3f80a6"
+    },
+    {
+      "source": "modrinth",
+      "project": "bobby-share",
+      "version": "Cw4NHqb4",
+      "versionNumber": "1.4.0+mc1.21-1.21.1",
+      "file": "bobbyshare-1.4.0+mc1.21-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/bdmbv587/versions/Cw4NHqb4/bobbyshare-1.4.0%2Bmc1.21-1.21.1.jar",
+      "size": 125505,
+      "md5": "8d12896a969c0c49adf04401959f5899"
+    },
+    {
+      "source": "modrinth",
+      "project": "catchcombo",
+      "version": "3Y0YMshS",
+      "versionNumber": "2.0.0",
+      "file": "catchcombo-2.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/5C6bPhFW/versions/3Y0YMshS/catchcombo-2.0.0.jar",
+      "size": 13408,
+      "md5": "ce2bec7b45c19a88734d9184c3ae032a"
+    },
+    {
+      "source": "modrinth",
+      "project": "catch-indicator",
+      "version": "qPETaVwo",
+      "versionNumber": "3.0",
+      "file": "catchindicator-fabric-3.0.jar",
+      "url": "https://cdn.modrinth.com/data/tpTcu2PM/versions/qPETaVwo/catchindicator-fabric-3.0.jar",
+      "size": 335369,
+      "md5": "a5aaf09f6ce5a15859f9b81b13619790"
+    },
+    {
+      "source": "modrinth",
+      "project": "chat-heads",
+      "version": "5t3tM2L3",
+      "versionNumber": "0.15.7",
+      "file": "chat_heads-0.15.7-fabric-1.21.jar",
+      "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/5t3tM2L3/chat_heads-0.15.7-fabric-1.21.jar",
+      "size": 86944,
+      "md5": "94422ae39ff5ad7c6da661fffa61cb50"
+    },
+    {
+      "source": "modrinth",
+      "project": "chatanimation",
+      "version": "D92QJNCC",
+      "versionNumber": "1.3.5+fabric-1.21",
+      "file": "chatanimation-fabric-1.3.5+mc1.21.jar",
+      "url": "https://cdn.modrinth.com/data/DnNYdJsx/versions/D92QJNCC/chatanimation-fabric-1.3.5%2Bmc1.21.jar",
+      "size": 432678,
+      "md5": "762ae804dc9b373212aa73cb060ad486"
+    },
+    {
+      "source": "modrinth",
+      "project": "chloride",
+      "version": "TVCIPnHn",
+      "versionNumber": "1.8.1-FABRIC-1.21.1",
+      "file": "chloride-FABRIC-mc1.21.1-v1.8.1.jar",
+      "url": "https://cdn.modrinth.com/data/yD9qW65f/versions/TVCIPnHn/chloride-FABRIC-mc1.21.1-v1.8.1.jar",
+      "size": 527475,
+      "md5": "3c6e3d5bd4ed044519b9aba9dca60332"
+    },
+    {
+      "source": "modrinth",
+      "project": "chunk-loaders",
+      "version": "gC8IvJwh",
+      "versionNumber": "1.2.9-fabric-mc1.21.1",
+      "file": "chunkloaders-1.2.9-fabric-mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/t1VgucWo/versions/gC8IvJwh/chunkloaders-1.2.9-fabric-mc1.21.1.jar",
+      "size": 150825,
+      "md5": "8f3661436efcf462c9ea6e98225fade0"
+    },
+    {
+      "source": "modrinth",
+      "project": "cit-resewn",
+      "version": "JUnP9V1A",
+      "versionNumber": "1.2.2+1.21",
+      "file": "citresewn-1.2.2+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/otVJckYQ/versions/JUnP9V1A/citresewn-1.2.2%2B1.21.jar",
+      "size": 396723,
+      "md5": "854f61b1e8c28a6f28cfcba4eff41647"
+    },
+    {
+      "source": "modrinth",
+      "project": "cloth-config",
+      "version": "HpMb5wGb",
+      "versionNumber": "15.0.140+fabric",
+      "file": "cloth-config-15.0.140-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/HpMb5wGb/cloth-config-15.0.140-fabric.jar",
+      "size": 1157166,
+      "md5": "a2c091b027ad6ba8e54b07020fd45884"
+    },
+    {
+      "source": "modrinth",
+      "project": "cobble-caf-forms",
+      "version": "5k04KDTV",
+      "versionNumber": "5.3",
+      "file": "cobble-caf-forms-5.3.jar",
+      "url": "https://cdn.modrinth.com/data/469QXqgC/versions/5k04KDTV/cobble-caf-forms-5.3.jar",
+      "size": 4343074,
+      "md5": "2f617bd70fea52362b17273c723b57e3"
+    },
+    {
+      "source": "modrinth",
+      "project": "cobbled-taxis",
+      "version": "hcMHgLA3",
+      "versionNumber": "1.0.0",
+      "file": "cobbled-taxis-1.0.0.jar",
+      "url": "https://cdn.modrinth.com/data/s8nDbmoA/versions/hcMHgLA3/cobbled-taxis-1.0.0.jar",
+      "size": 248201,
+      "md5": "7658c1cc9abcd983612687669c278b41"
+    },
+    {
+      "source": "modrinth",
+      "project": "cobbledgacha",
+      "version": "kqpoF9m4",
+      "versionNumber": "3.0.3",
+      "file": "cobbledgacha-fabric-1.21.1-3.0.3.jar",
+      "url": "https://cdn.modrinth.com/data/c1OpnQs3/versions/kqpoF9m4/cobbledgacha-fabric-1.21.1-3.0.3.jar",
+      "size": 1148291,
+      "md5": "d10f50d2f4bae439b5332707a47292ec"
+    },
+    {
+      "source": "modrinth",
+      "project": "cobblemon-smartphone",
+      "version": "LuahuFpR",
+      "versionNumber": "1.1.5",
+      "file": "cobblemon_smartphone-fabric-1.1.5.jar",
+      "url": "https://cdn.modrinth.com/data/n2f1HbK8/versions/LuahuFpR/cobblemon_smartphone-fabric-1.1.5.jar",
+      "size": 1561470,
+      "md5": "beb785f609bc3b884216e948c8d82375"
+    },
+    {
+      "source": "modrinth",
+      "project": "cobblemon-all-stars-lunar",
+      "version": "H718BupK",
+      "versionNumber": "1.2.3",
+      "file": "cobblemon-all-stars-lunar-1.2.3.jar",
+      "url": "https://cdn.modrinth.com/data/Vzd9H8o7/versions/H718BupK/cobblemon-all-stars-lunar-1.2.3.jar",
+      "size": 72831,
+      "md5": "67e8a96ea8def95adc969d9d2657a1ff"
+    },
+    {
+      "source": "modrinth",
+      "project": "cobblemon-breathers",
+      "version": "DRkN2Hiw",
+      "versionNumber": "1.7.0",
+      "file": "cobblemon-breathers-fabric-1.7.0.jar",
+      "url": "https://cdn.modrinth.com/data/FUP9FqO6/versions/DRkN2Hiw/cobblemon-breathers-fabric-1.7.0.jar",
+      "size": 81960,
+      "md5": "06b20007e5763f1710ac5e7f230bf791"
+    },
+    {
+      "source": "modrinth",
+      "project": "cobblemon",
+      "version": "PdOzYHKU",
+      "versionNumber": "1.8.4F",
+      "file": "Cobblemon-fabric-1.8.4+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/MdwFAVRL/versions/PdOzYHKU/Cobblemon-fabric-1.8.4%2B1.21.1.jar",
+      "size": 139966403,
+      "md5": "717372480c2254cddc8b5a031ec4e7fa"
+    },
+    {
+      "source": "modrinth",
+      "project": "cobblemon-leaderboards",
+      "version": "bHEAkQl5",
+      "versionNumber": "3.0",
+      "file": "cobblemon-leaderboards-fabric-3.0.jar",
+      "url": "https://cdn.modrinth.com/data/Vb1pXlt5/versions/bHEAkQl5/cobblemon-leaderboards-fabric-3.0.jar",
+      "size": 14608705,
+      "md5": "5591258d721038b0e23248b9fe5d6944"
+    },
+    {
+      "source": "modrinth",
+      "project": "cobblemon-mount-mastery",
+      "version": "eDfBTRvH",
+      "versionNumber": "0.4.2",
+      "file": "Cobblemon-mount-mastery-0.4.2.jar",
+      "url": "https://cdn.modrinth.com/data/THkyAcSA/versions/eDfBTRvH/Cobblemon-mount-mastery-0.4.2.jar",
+      "size": 627287,
+      "md5": "5557e9cd169e33e9d6cb8ddd979108d0"
+    },
+    {
+      "source": "modrinth",
+      "project": "cobblemon-phenomenons",
+      "version": "U7ZIdBCC",
+      "versionNumber": "1.1",
+      "file": "cobblemon-phenomenons-1.1.jar",
+      "url": "https://cdn.modrinth.com/data/r2gILYFp/versions/U7ZIdBCC/cobblemon-phenomenons-1.1.jar",
+      "size": 1127268,
+      "md5": "b6eaa7d23d916c4fdaacf38ba29fe41f"
+    },
+    {
+      "source": "modrinth",
+      "project": "cobblemon-customizables",
+      "version": "SklZEWfd",
+      "versionNumber": "3.0.0",
+      "file": "CobblemonCustomizables-3.0.0-1.8.jar",
+      "url": "https://cdn.modrinth.com/data/wOweuFsE/versions/SklZEWfd/CobblemonCustomizables-3.0.0-1.8.jar",
+      "size": 402670,
+      "md5": "6250ee216c300dd395cd8b86fecc0731"
+    },
+    {
+      "source": "modrinth",
+      "project": "cobblemon-minigames",
+      "version": "xqEWabEx",
+      "versionNumber": "4.2.1+cobblemon1.8.0",
+      "file": "cobblemonminigames-fabric-4.2.1+cobblemon1.8.0.jar",
+      "url": "https://cdn.modrinth.com/data/KVNtCTpr/versions/xqEWabEx/cobblemonminigames-fabric-4.2.1%2Bcobblemon1.8.0.jar",
+      "size": 7944134,
+      "md5": "4a6e1d8724b66c177aa787ecccda0270"
+    },
+    {
+      "source": "modrinth",
+      "project": "cobblemon-pokenav",
+      "version": "wq3mHFqw",
+      "versionNumber": "2.4.2",
+      "file": "cobblenav-fabric-2.4.2.jar",
+      "url": "https://cdn.modrinth.com/data/bI8Nt3uA/versions/wq3mHFqw/cobblenav-fabric-2.4.2.jar",
+      "size": 1146123,
+      "md5": "58802f78ff455903f27957351901ff83"
+    },
+    {
+      "source": "modrinth",
+      "project": "collective",
+      "version": "qSQaLB3S",
+      "versionNumber": "1.21.1-8.77-fabric+forge+neo",
+      "file": "collective-1.21.1-8.77.jar",
+      "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/qSQaLB3S/collective-1.21.1-8.77.jar",
+      "size": 1362135,
+      "md5": "34fe9a6527ff1b942c5e60dd3cac4fa3"
+    },
+    {
+      "source": "modrinth",
+      "project": "component-viewer",
+      "version": "VsBCpQ4s",
+      "versionNumber": "1.3.3+1.21.1-fabric",
+      "file": "componentviewer-fabric-1.3.3+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/P9vIqP8R/versions/VsBCpQ4s/componentviewer-fabric-1.3.3%2B1.21.1.jar",
+      "size": 171747,
+      "md5": "7ea02374cf023f4e6937d039088fbfd4"
+    },
+    {
+      "source": "modrinth",
+      "project": "construction-wand-fabric",
+      "version": "gS1dPAYC",
+      "versionNumber": "1.0.6",
+      "file": "constructionwand-1.0.6+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/SdT4Yu5L/versions/gS1dPAYC/constructionwand-1.0.6%2B1.21.1.jar",
+      "size": 832834,
+      "md5": "e12048bf6c654a666bf51a530eeb9191"
+    },
+    {
+      "source": "modrinth",
+      "project": "continuity",
+      "version": "kSPJ4hQv",
+      "versionNumber": "3.0.0+1.21",
+      "file": "continuity-3.0.0+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/1IjD5062/versions/kSPJ4hQv/continuity-3.0.0%2B1.21.jar",
+      "size": 1014044,
+      "md5": "daee3841730e2576a621943f289deadb"
+    },
+    {
+      "source": "modrinth",
+      "project": "controlling",
+      "version": "hGJDoW2W",
+      "versionNumber": "19.0.5",
+      "file": "Controlling-fabric-1.21.1-19.0.5.jar",
+      "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/hGJDoW2W/Controlling-fabric-1.21.1-19.0.5.jar",
+      "size": 83679,
+      "md5": "5660c1ed5fee202ca5ca9a617a4202b4"
+    },
+    {
+      "source": "modrinth",
+      "project": "craterlib",
+      "version": "eFJWjwml",
+      "versionNumber": "1.21-3.1.3",
+      "file": "CraterLib-Fabric-1.21-3.1.3.jar",
+      "url": "https://cdn.modrinth.com/data/Nn8Wasaq/versions/eFJWjwml/CraterLib-Fabric-1.21-3.1.3.jar",
+      "size": 1490673,
+      "md5": "37c5e4ccaca24829bfdc23929a622eb6"
+    },
+    {
+      "source": "modrinth",
+      "project": "creativecore",
+      "version": "v7fZmKvM",
+      "versionNumber": "2.13.48",
+      "file": "CreativeCore_FABRIC_v2.13.48_mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/v7fZmKvM/CreativeCore_FABRIC_v2.13.48_mc1.21.1.jar",
+      "size": 1257391,
+      "md5": "e4bb94ad9a8f85d2494b8ed1765a45f8"
+    },
+    {
+      "source": "modrinth",
+      "project": "cull-leaves",
+      "version": "b3VxU7eO",
+      "versionNumber": "4.1.1+1.21.1-fabric",
+      "file": "cullleaves-fabric-4.1.1+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/GNxdLCoP/versions/b3VxU7eO/cullleaves-fabric-4.1.1%2B1.21.1.jar",
+      "size": 92108,
+      "md5": "edfad643f5d0dc1181c969ddbe55daa0"
+    },
+    {
+      "source": "modrinth",
+      "project": "entity-model-features",
+      "version": "90RfzkYP",
+      "versionNumber": "3.3.12-fabric-1.21",
+      "file": "entity_model_features-3.3.12-1.21-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/4I1XuqiY/versions/90RfzkYP/entity_model_features-3.3.12-1.21-fabric.jar",
+      "size": 653743,
+      "md5": "acd5d418f0a3189c550f86d59375506f"
+    },
+    {
+      "source": "modrinth",
+      "project": "entitytexturefeatures",
+      "version": "LNZeTHJf",
+      "versionNumber": "7.2.6-fabric-1.21",
+      "file": "entity_texture_features-7.2.6-1.21-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/BVzZfTc1/versions/LNZeTHJf/entity_texture_features-7.2.6-1.21-fabric.jar",
+      "size": 800215,
+      "md5": "c5958483a540823831b5b61856d9be1e"
+    },
+    {
+      "source": "modrinth",
+      "project": "euphoria-patches",
+      "version": "YYczPGkW",
+      "versionNumber": "1.10.5-r5.9.3-fabric",
+      "file": "EuphoriaPatcher-1.10.5-r5.9.3-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/4H6sumDB/versions/YYczPGkW/EuphoriaPatcher-1.10.5-r5.9.3-fabric.jar",
+      "size": 4602936,
+      "md5": "ef7dd783ba5fc04ea4d4982122c27dc0"
+    },
+    {
+      "source": "modrinth",
+      "project": "fabric-api",
+      "version": "Mys3P7lK",
+      "versionNumber": "0.116.17+1.21.1",
+      "file": "fabric-api-0.116.17+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/Mys3P7lK/fabric-api-0.116.17%2B1.21.1.jar",
+      "size": 2452735,
+      "md5": "e027a4f5fcf21ee26fa48de7e7033c2b"
+    },
+    {
+      "source": "modrinth",
+      "project": "fabric-language-kotlin",
+      "version": "SKW1BTL3",
+      "versionNumber": "1.14.2+kotlin.2.4.21",
+      "file": "fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
+      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/SKW1BTL3/fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar",
+      "size": 8142878,
+      "md5": "08b201c7d0e80ba7a3d77cca0b2d3d3f"
+    },
+    {
+      "source": "modrinth",
+      "project": "fancy-toasts",
+      "version": "HDRoExd6",
+      "versionNumber": "1.5.1-fabric-1.21.1",
+      "file": "fancytoasts-1.5.1-fabric-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/eUziWqPC/versions/HDRoExd6/fancytoasts-1.5.1-fabric-1.21.1.jar",
+      "size": 299240,
+      "md5": "47488cab6e493747bb25d2cd8b1766d6"
+    },
+    {
+      "source": "modrinth",
+      "project": "forge-config-api-port",
+      "version": "N5qzq0XV",
+      "versionNumber": "v21.1.6-1.21.1-Fabric",
+      "file": "ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/N5qzq0XV/ForgeConfigAPIPort-v21.1.6-1.21.1-Fabric.jar",
+      "size": 633065,
+      "md5": "eba1a7f9d9976e983a2b9eb5e915e087"
+    },
+    {
+      "source": "modrinth",
+      "project": "fzzy-config",
+      "version": "zFccjYag",
+      "versionNumber": "0.7.7+1.21",
+      "file": "fzzy_config-0.7.7+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/hYykXjDp/versions/zFccjYag/fzzy_config-0.7.7%2B1.21.jar",
+      "size": 2387721,
+      "md5": "91e320fdecd41ade301320888e540ace"
+    },
+    {
+      "source": "modrinth",
+      "project": "geckolib",
+      "version": "tmxM7U4W",
+      "versionNumber": "4.9.3",
+      "file": "geckolib-fabric-1.21.1-4.9.3.jar",
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/tmxM7U4W/geckolib-fabric-1.21.1-4.9.3.jar",
+      "size": 664463,
+      "md5": "813dd353c0ba2ba96304eaa16a9a7b8f"
+    },
+    {
+      "source": "modrinth",
+      "project": "item-highlighter",
+      "version": "Pg76zkO0",
+      "versionNumber": "1.1.11",
+      "file": "Highlighter-1.21-fabric-1.1.11.jar",
+      "url": "https://cdn.modrinth.com/data/cVNW5lr6/versions/Pg76zkO0/Highlighter-1.21-fabric-1.1.11.jar",
+      "size": 30687,
+      "md5": "27c6870144ceac9040ef271c238c2218"
+    },
+    {
+      "source": "modrinth",
+      "project": "iceberg",
+      "version": "7ITFAyW8",
+      "versionNumber": "1.3.2",
+      "file": "Iceberg-1.21.1-fabric-1.3.2.jar",
+      "url": "https://cdn.modrinth.com/data/5faXoLqX/versions/7ITFAyW8/Iceberg-1.21.1-fabric-1.3.2.jar",
+      "size": 413302,
+      "md5": "fe26852d922aa24dad9c81270a09f929"
+    },
+    {
+      "source": "modrinth",
+      "project": "inventory-sorting",
+      "version": "Y0KUoPqY",
+      "versionNumber": "1.9.0-1.21",
+      "file": "InventorySorter-1.9.0-1.21.jar",
+      "url": "https://cdn.modrinth.com/data/5ibSyLAz/versions/Y0KUoPqY/InventorySorter-1.9.0-1.21.jar",
+      "size": 224380,
+      "md5": "583f7f6d471a7a7132bf86e5ca7c8305"
+    },
+    {
+      "source": "modrinth",
+      "project": "iris",
+      "version": "bAo1Qhte",
+      "versionNumber": "1.8.14-beta.1+1.21.1-fabric",
+      "file": "iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/bAo1Qhte/iris-fabric-1.8.14-beta.1%2Bmc1.21.1.jar",
+      "size": 2791343,
+      "md5": "4399f0c3edfe2af7f61db3725fe5c751"
+    },
+    {
+      "source": "modrinth",
+      "project": "item-obliterator",
+      "version": "OqMP9ZL0",
+      "versionNumber": "3.1.1",
+      "file": "Item_Obliterator-Fabric_Quilt-MC_1.21-3.1.1.jar",
+      "url": "https://cdn.modrinth.com/data/3ESR84kR/versions/OqMP9ZL0/Item_Obliterator-Fabric_Quilt-MC_1.21-3.1.1.jar",
+      "size": 29943,
+      "md5": "0cba336efc008242654a9eb80947b89c"
+    },
+    {
+      "source": "modrinth",
+      "project": "item-components",
+      "version": "BXT6xC81",
+      "versionNumber": "1.1+1.21",
+      "file": "item-components-1.1+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/wOl8aLro/versions/BXT6xC81/item-components-1.1%2B1.21.jar",
+      "size": 48525,
+      "md5": "828623fddc065581e4d06e17f8da7448"
+    },
+    {
+      "source": "modrinth",
+      "project": "item-borders",
+      "version": "yZWXg0WM",
+      "versionNumber": "1.2.5",
+      "file": "ItemBorders-1.21-fabric-1.2.5.jar",
+      "url": "https://cdn.modrinth.com/data/b1fMg6sH/versions/yZWXg0WM/ItemBorders-1.21-fabric-1.2.5.jar",
+      "size": 23909,
+      "md5": "a88a7933fc3748e57b2c0dfcbd2cce62"
+    },
+    {
+      "source": "bundled",
+      "file": "bundled/mods/JourneyClient-2.0.0.jar"
+    },
+    {
+      "source": "modrinth",
+      "project": "journeymap",
+      "version": "i7LuKuDl",
+      "versionNumber": "1.21.1-6.0.9+fabric",
+      "file": "journeymap-fabric-1.21.1-6.0.9.jar",
+      "url": "https://cdn.modrinth.com/data/lfHFW1mp/versions/i7LuKuDl/journeymap-fabric-1.21.1-6.0.9.jar",
+      "size": 4351143,
+      "md5": "e4aa8d4bb8786e2a2ad3f70edaa9eba2"
+    },
+    {
+      "source": "modrinth",
+      "project": "just-zoom",
+      "version": "neejWS4m",
+      "versionNumber": "3.1.0-1.21.1-fabric",
+      "file": "justzoom_fabric_3.1.0_MC_1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/iAiqcykM/versions/neejWS4m/justzoom_fabric_3.1.0_MC_1.21.1.jar",
+      "size": 351227,
+      "md5": "93b6e323a7401d0ac1b1526f56dbda4c"
+    },
+    {
+      "source": "modrinth",
+      "project": "konkrete",
+      "version": "Qvrc7DuG",
+      "versionNumber": "1.9.9-1.21-fabric",
+      "file": "konkrete_fabric_1.9.9_MC_1.21.jar",
+      "url": "https://cdn.modrinth.com/data/J81TRJWm/versions/Qvrc7DuG/konkrete_fabric_1.9.9_MC_1.21.jar",
+      "size": 786695,
+      "md5": "287ee9cfc6015f706672fd8c20f5ef9c"
+    },
+    {
+      "source": "modrinth",
+      "project": "lavender",
+      "version": "gdB0WW0x",
+      "versionNumber": "0.1.15+1.21",
+      "file": "lavender-0.1.15+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/D5h9NKNI/versions/gdB0WW0x/lavender-0.1.15%2B1.21.jar",
+      "size": 539500,
+      "md5": "e90a129943f748e3bb964b97f2990f04"
+    },
+    {
+      "source": "modrinth",
+      "project": "let-them-talk",
+      "version": "TL6HOKl0",
+      "versionNumber": "1.0.3+1.21.1+fabric",
+      "file": "let-them-talk-1.0.3+1.21.1+fabric.jar",
+      "url": "https://cdn.modrinth.com/data/SZ1DDiij/versions/TL6HOKl0/let-them-talk-1.0.3%2B1.21.1%2Bfabric.jar",
+      "size": 402998,
+      "md5": "96ab3082b067f9d163c944edafefa661"
+    },
+    {
+      "source": "modrinth",
+      "project": "lithium",
+      "version": "N08Z8wog",
+      "versionNumber": "mc1.21.1-0.15.4-fabric",
+      "file": "lithium-fabric-0.15.4+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/N08Z8wog/lithium-fabric-0.15.4%2Bmc1.21.1.jar",
+      "size": 797454,
+      "md5": "6fd6783640f42130f041b50cca2d3be6"
+    },
+    {
+      "source": "modrinth",
+      "project": "loot-beams-up",
+      "version": "snceiTqn",
+      "versionNumber": "3.6.1-mc1.21-.1",
+      "file": "lootbeams-3.6.1-mc1.21-.1.jar",
+      "url": "https://cdn.modrinth.com/data/fFPOjWlN/versions/snceiTqn/lootbeams-3.6.1-mc1.21-.1.jar",
+      "size": 517762,
+      "md5": "1a278d2598f4a57aac8cb12ae98bd158"
+    },
+    {
+      "source": "modrinth",
+      "project": "mapfrontiers",
+      "version": "Xpqu4d3l",
+      "versionNumber": "1.21.1-3.0.0-beta.13-fabric",
+      "file": "MapFrontiers-1.21.1-fabric-3.0.0-beta.13.jar",
+      "url": "https://cdn.modrinth.com/data/hWlsli6y/versions/Xpqu4d3l/MapFrontiers-1.21.1-fabric-3.0.0-beta.13.jar",
+      "size": 2149110,
+      "md5": "6b0083ae5501371c166c5ab3de4fd582"
+    },
+    {
+      "source": "modrinth",
+      "project": "matthiesen-core",
+      "version": "JdEO5FHP",
+      "versionNumber": "2.0.1",
+      "file": "matthiesen-core-fabric-2.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/sqEZOmQo/versions/JdEO5FHP/matthiesen-core-fabric-2.0.1.jar",
+      "size": 662993,
+      "md5": "589596552a6c378b3ea06745eb1a14fa"
+    },
+    {
+      "source": "modrinth",
+      "project": "cobblemon-mega-showdown",
+      "version": "pToIDLtC",
+      "versionNumber": "1.3.3+1.8.4+1.21.1-release",
+      "file": "mega_showdown-fabric-1.3.3+1.8.4+1.21.1-release.jar",
+      "url": "https://cdn.modrinth.com/data/SszvX85I/versions/pToIDLtC/mega_showdown-fabric-1.3.3%2B1.8.4%2B1.21.1-release.jar",
+      "size": 20262744,
+      "md5": "a8393361777d3c4ec7ec7d6cd48df633"
+    },
+    {
+      "source": "modrinth",
+      "project": "melody",
+      "version": "OqxSeb4n",
+      "versionNumber": "1.0.10-1.21-fabric",
+      "file": "melody_fabric_1.0.10_MC_1.21.jar",
+      "url": "https://cdn.modrinth.com/data/CVT4pFB2/versions/OqxSeb4n/melody_fabric_1.0.10_MC_1.21.jar",
+      "size": 188035,
+      "md5": "0f1bfbf2dd4fa047a1616fc448f3b856"
+    },
+    {
+      "source": "modrinth",
+      "project": "midnightlib",
+      "version": "jQ0KXdpD",
+      "versionNumber": "1.10.0+1.21.1-fabric",
+      "file": "midnightlib-fabric-1.10.0+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/codAaoxh/versions/jQ0KXdpD/midnightlib-fabric-1.10.0%2B1.21.1.jar",
+      "size": 63975,
+      "md5": "71687a865584e55391476c2965483518"
+    },
+    {
+      "source": "modrinth",
+      "project": "mine-menu",
+      "version": "Bcc6dev6",
+      "versionNumber": "1.14.3",
+      "file": "MineMenu-fabric-1.21.1-1.14.3.jar",
+      "url": "https://cdn.modrinth.com/data/6HtC1GYa/versions/Bcc6dev6/MineMenu-fabric-1.21.1-1.14.3.jar",
+      "size": 310408,
+      "md5": "ff49d690b5d59c5f4d18dd10af71de5c"
+    },
+    {
+      "source": "modrinth",
+      "project": "modmenu",
+      "version": "6lgOkclV",
+      "versionNumber": "11.0.5",
+      "file": "modmenu-11.0.5.jar",
+      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/6lgOkclV/modmenu-11.0.5.jar",
+      "size": 975846,
+      "md5": "52ed39a3015ef3e6b02915d87a8aabae"
+    },
+    {
+      "source": "modrinth",
+      "project": "moonlight",
+      "version": "K8wron21",
+      "versionNumber": "1.21.1-3.9.2",
+      "file": "moonlight-1.21.1-3.9.2-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/K8wron21/moonlight-1.21.1-3.9.2-fabric.jar",
+      "size": 2428977,
+      "md5": "f0c02dcdaddfe2f395cbaf6a6988ab45"
+    },
+    {
+      "source": "modrinth",
+      "project": "moreculling",
+      "version": "zze1l7gB",
+      "versionNumber": "1.0.11",
+      "file": "moreculling-fabric-1.21.1-1.0.11.jar",
+      "url": "https://cdn.modrinth.com/data/51shyZVL/versions/zze1l7gB/moreculling-fabric-1.21.1-1.0.11.jar",
+      "size": 333742,
+      "md5": "bf2c3867fbf90b64a26ce61adfc65828"
+    },
+    {
+      "source": "modrinth",
+      "project": "minecraft-transit-railway",
+      "version": "JSuVAgAb",
+      "versionNumber": "FABRIC-4.1.0-beta.2+1.21.1",
+      "file": "MTR-fabric-4.1.0-beta.2+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/XKPAmI6u/versions/JSuVAgAb/MTR-fabric-4.1.0-beta.2%2B1.21.1.jar",
+      "size": 111620655,
+      "md5": "1300ca8bd7e3e4dbc3600f728a5c55fc"
+    },
+    {
+      "source": "modrinth",
+      "project": "necronomicon",
+      "version": "O6odCETu",
+      "versionNumber": "1.6.0+1.21",
+      "file": "Necronomicon-Fabric-1.6.0+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/P1Kv5EAO/versions/O6odCETu/Necronomicon-Fabric-1.6.0%2B1.21.jar",
+      "size": 37055,
+      "md5": "e197f0343fe4965699ce56f381b54952"
+    },
+    {
+      "source": "modrinth",
+      "project": "owo-lib",
+      "version": "JB1fLQnc",
+      "versionNumber": "0.12.15.4+1.21",
+      "file": "owo-lib-0.12.15.4+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/ccKDOlHs/versions/JB1fLQnc/owo-lib-0.12.15.4%2B1.21.jar",
+      "size": 1183559,
+      "md5": "3627aee17111e12a8c66928f5d7a3fba"
+    },
+    {
+      "source": "modrinth",
+      "project": "particle-rain",
+      "version": "GBivJmD5",
+      "versionNumber": "v4.0.3+1.21.1-fabric",
+      "file": "particlerain-4.0.3+1.21.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/GBivJmD5/particlerain-4.0.3%2B1.21.1-fabric.jar",
+      "size": 627175,
+      "md5": "435e9ad7592f267f54e73c0c106a9024"
+    },
+    {
+      "source": "modrinth",
+      "project": "cobblemon-underground-mining-minigame",
+      "version": "SJ0uYG3N",
+      "versionNumber": "2.1.5",
+      "file": "pickaxeminigame-2.1.5.jar",
+      "url": "https://cdn.modrinth.com/data/dKugrhWI/versions/SJ0uYG3N/pickaxeminigame-2.1.5.jar",
+      "size": 3438159,
+      "md5": "9b9b7c57ecb6581a9c6728628dbced53"
+    },
+    {
+      "source": "modrinth",
+      "project": "pick-up-notifier",
+      "version": "4syRr8dj",
+      "versionNumber": "v21.1.1-1.21.1-Fabric",
+      "file": "PickUpNotifier-v21.1.1-1.21.1-Fabric.jar",
+      "url": "https://cdn.modrinth.com/data/ZX66K16c/versions/4syRr8dj/PickUpNotifier-v21.1.1-1.21.1-Fabric.jar",
+      "size": 95293,
+      "md5": "addac5abb66a145a54929c5bf02c991d"
+    },
+    {
+      "source": "modrinth",
+      "project": "placeholder-api",
+      "version": "U5bhVym2",
+      "versionNumber": "2.4.2+1.21",
+      "file": "placeholder-api-2.4.2+1.21.jar",
+      "url": "https://cdn.modrinth.com/data/eXts2L7r/versions/U5bhVym2/placeholder-api-2.4.2%2B1.21.jar",
+      "size": 232325,
+      "md5": "4de8568a088a276c94168514d625413d"
+    },
+    {
+      "source": "modrinth",
+      "project": "pokebelt-cobblemon",
+      "version": "vsMq1Xas",
+      "versionNumber": "0.1.5",
+      "file": "pokebelt-0.1.5.jar",
+      "url": "https://cdn.modrinth.com/data/kgst0RnJ/versions/vsMq1Xas/pokebelt-0.1.5.jar",
+      "size": 1187240,
+      "md5": "919a039a751d2d2b5e554f0217d2efc9"
+    },
+    {
+      "source": "modrinth",
+      "project": "prism-lib",
+      "version": "obM5d9Uv",
+      "versionNumber": "1.0.11",
+      "file": "Prism-1.21.1-fabric-1.0.11.jar",
+      "url": "https://cdn.modrinth.com/data/1OE8wbN0/versions/obM5d9Uv/Prism-1.21.1-fabric-1.0.11.jar",
+      "size": 61661,
+      "md5": "0e14c4a4d909505f97085e8c902ee68f"
+    },
+    {
+      "source": "modrinth",
+      "project": "puzzles-lib",
+      "version": "IV6k1yRp",
+      "versionNumber": "21.1.66",
+      "file": "puzzleslib-v21.1.66-mc1.21.1+fabric.jar",
+      "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/IV6k1yRp/puzzleslib-v21.1.66-mc1.21.1%2Bfabric.jar",
+      "size": 1507756,
+      "md5": "c63a0ef8ab42e00fe57c593a1ba42b36"
+    },
+    {
+      "source": "modrinth",
+      "project": "quartz-elevator",
+      "version": "FEfS2vKD",
+      "versionNumber": "2.3.1+1.21.1",
+      "file": "quartz-elevator-2.3.1+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/O9C0qdu8/versions/FEfS2vKD/quartz-elevator-2.3.1%2B1.21.1.jar",
+      "size": 1077056,
+      "md5": "7f60f4f8deb6cd0b980194f9d814231b"
+    },
+    {
+      "source": "modrinth",
+      "project": "rinku",
+      "version": "jYVsQA3n",
+      "versionNumber": "3.0.4-1.21.1-fabric",
+      "file": "rinku_fabric_3.0.4_MC_1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/bQhBuv7x/versions/jYVsQA3n/rinku_fabric_3.0.4_MC_1.21.1.jar",
+      "size": 823653,
+      "md5": "f29b0883fe712c3fd0f540ecdf33b871"
+    },
+    {
+      "source": "modrinth",
+      "project": "searchables",
+      "version": "tRdr8Bg3",
+      "versionNumber": "1.0.2",
+      "file": "Searchables-fabric-1.21.1-1.0.2.jar",
+      "url": "https://cdn.modrinth.com/data/fuuu3xnx/versions/tRdr8Bg3/Searchables-fabric-1.21.1-1.0.2.jar",
+      "size": 79531,
+      "md5": "33d8f858261d757ef89144ac13013987"
+    },
+    {
+      "source": "modrinth",
+      "project": "simple-hats",
+      "version": "CBwzDCWX",
+      "versionNumber": "1.21.1-0.4.1",
+      "file": "simplehats-fabric-1.21.1-0.4.1.jar",
+      "url": "https://cdn.modrinth.com/data/iSkQCp6b/versions/CBwzDCWX/simplehats-fabric-1.21.1-0.4.1.jar",
+      "size": 1418682,
+      "md5": "da36e8269b4d823386e326b9b4241fb2"
+    },
+    {
+      "source": "modrinth",
+      "project": "simple-discord-rpc",
+      "version": "g6OmXHMq",
+      "versionNumber": "4.1.4",
+      "file": "SimpleRPC-4.1.4.jar",
+      "url": "https://cdn.modrinth.com/data/ObXSoyrn/versions/g6OmXHMq/SimpleRPC-4.1.4.jar",
+      "size": 716599,
+      "md5": "4623e1d59a3831e8b575168ed5a7baa4"
+    },
+    {
+      "source": "modrinth",
+      "project": "simpletms-tms-and-trs-for-cobblemon",
+      "version": "uWiIETYV",
+      "versionNumber": "2.3.3",
+      "file": "SimpleTMs-fabric-2.3.3.jar",
+      "url": "https://cdn.modrinth.com/data/yFqR0DNc/versions/uWiIETYV/SimpleTMs-fabric-2.3.3.jar",
+      "size": 821382,
+      "md5": "9a9d474ca102e1d04fa89926fa837896"
+    },
+    {
+      "source": "modrinth",
+      "project": "sodium",
+      "version": "SMxNOGZ6",
+      "versionNumber": "mc1.21.1-0.8.13-fabric",
+      "file": "sodium-fabric-0.8.13+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/SMxNOGZ6/sodium-fabric-0.8.13%2Bmc1.21.1.jar",
+      "size": 1574609,
+      "md5": "5d9c08eefe9ea23cd5201e93332e3450"
+    },
+    {
+      "source": "modrinth",
+      "project": "supermartijn642s-config-lib",
+      "version": "euSlaAtA",
+      "versionNumber": "1.1.8-fabric-mc1.21",
+      "file": "supermartijn642configlib-1.1.8-fabric-mc1.21.jar",
+      "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/euSlaAtA/supermartijn642configlib-1.1.8-fabric-mc1.21.jar",
+      "size": 206993,
+      "md5": "fff83455887d85c6f7ebac7bba24fa8f"
+    },
+    {
+      "source": "modrinth",
+      "project": "supermartijn642s-core-lib",
+      "version": "VPFPysEE",
+      "versionNumber": "1.1.26-fabric-mc1.21",
+      "file": "supermartijn642corelib-1.1.26-fabric-mc1.21.jar",
+      "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/VPFPysEE/supermartijn642corelib-1.1.26-fabric-mc1.21.jar",
+      "size": 651651,
+      "md5": "418b08e9a21f604c1c7e82ce8f85acb6"
+    },
+    {
+      "source": "modrinth",
+      "project": "tooltip-overhaul",
+      "version": "mZzWxvoX",
+      "versionNumber": "2.1.0",
+      "file": "tooltipoverhaul-fabric-1.21.1-2.1.0.jar",
+      "url": "https://cdn.modrinth.com/data/vRFcG5n6/versions/mZzWxvoX/tooltipoverhaul-fabric-1.21.1-2.1.0.jar",
+      "size": 1172018,
+      "md5": "86abffc68ed0a834ce63f9a154f578b3"
+    },
+    {
+      "source": "modrinth",
+      "project": "trinkets",
+      "version": "JagCscwi",
+      "versionNumber": "3.10.0",
+      "file": "trinkets-3.10.0.jar",
+      "url": "https://cdn.modrinth.com/data/5aaWibi9/versions/JagCscwi/trinkets-3.10.0.jar",
+      "size": 272944,
+      "md5": "4a42e243d6d5c25dea83be3ddc0b28b1"
+    },
+    {
+      "source": "modrinth",
+      "project": "txnilib",
+      "version": "98FHAlrc",
+      "versionNumber": "fabric-1.21.1-1.0.24",
+      "file": "txnilib-fabric-1.0.24-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/vBbPDuOs/versions/98FHAlrc/txnilib-fabric-1.0.24-1.21.1.jar",
+      "size": 1303092,
+      "md5": "9b1450d894eb39026c191af8238b73a1"
+    },
+    {
+      "source": "modrinth",
+      "project": "simple-voice-chat",
+      "version": "VS5X7jZd",
+      "versionNumber": "fabric-1.21.1-2.6.22",
+      "file": "voicechat-fabric-1.21.1-2.6.22.jar",
+      "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/VS5X7jZd/voicechat-fabric-1.21.1-2.6.22.jar",
+      "size": 5369475,
+      "md5": "dccfc2a487792d2d52ca91d19b9d7f6d"
+    },
+    {
+      "source": "modrinth",
+      "project": "wakes",
+      "version": "WuY7eJX9",
+      "versionNumber": "0.4.1+1.21.1",
+      "file": "wakes-0.4.1+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/dlNu0RQY/versions/WuY7eJX9/wakes-0.4.1%2B1.21.1.jar",
+      "size": 268435,
+      "md5": "bcd57a7d1ae87ea231501ff9f2c59eba"
+    },
+    {
+      "source": "modrinth",
+      "project": "waterframes",
+      "version": "x4NIeL4U",
+      "versionNumber": "FABRIC-mc1.21.1-v3.0.0-alpha.1",
+      "file": "waterframes-FABRIC-mc1.21.1-v3.0.0-alpha.1.jar",
+      "url": "https://cdn.modrinth.com/data/eBzFuVTM/versions/x4NIeL4U/waterframes-FABRIC-mc1.21.1-v3.0.0-alpha.1.jar",
+      "size": 574762,
+      "md5": "7c0954829872ae0efc413a3d2d3f76a8"
+    },
+    {
+      "source": "modrinth",
+      "project": "watermedia-binaries",
+      "version": "HTKcN2sw",
+      "versionNumber": "3.0.1",
+      "file": "watermedia_binaries-3.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/4997XcoK/versions/HTKcN2sw/watermedia_binaries-3.0.1.jar",
+      "size": 152313121,
+      "md5": "d3b912a8372a9df24d01c53938961955"
+    },
+    {
+      "source": "modrinth",
+      "project": "watermedia",
+      "version": "g9a0QPiB",
+      "versionNumber": "3.0.1",
+      "file": "watermedia-3.0.1.jar",
+      "url": "https://cdn.modrinth.com/data/G922NeHS/versions/g9a0QPiB/watermedia-3.0.1.jar",
+      "size": 3331207,
+      "md5": "11ac48569cd24acf8a068e37d1abf7b3"
+    },
+    {
+      "source": "modrinth",
+      "project": "worldedit-cui",
+      "version": "KzDaAGw6",
+      "versionNumber": "1.21.1+01",
+      "file": "WorldEditCUI-1.21.1+01.jar",
+      "url": "https://cdn.modrinth.com/data/NSLJJooQ/versions/KzDaAGw6/WorldEditCUI-1.21.1%2B01.jar",
+      "size": 680100,
+      "md5": "c9fcb700593c358ea6fd9ab18b280ed7"
+    },
+    {
+      "source": "modrinth",
+      "project": "yacl",
+      "version": "o3cDn8Vp",
+      "versionNumber": "3.8.2+1.21.1-fabric",
+      "file": "yet_another_config_lib_v3-3.8.2+1.21.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/1eAoo2KR/versions/o3cDn8Vp/yet_another_config_lib_v3-3.8.2%2B1.21.1-fabric.jar",
+      "size": 1131265,
+      "md5": "aadf11f5a793296be7c195e1ca388492"
+    },
+    {
+      "source": "modrinth",
+      "project": "yosbr",
+      "version": "KMOzdYko",
+      "versionNumber": "0.1.2",
+      "file": "yosbr-0.1.2.jar",
+      "url": "https://cdn.modrinth.com/data/WwbubTsV/versions/KMOzdYko/yosbr-0.1.2.jar",
+      "size": 17373,
+      "md5": "9fcce225f25b6fd17921c87ff1c720f1"
+    },
+    {
+      "source": "modrinth",
+      "project": "yuushya-townscape",
+      "version": "dVVX3bpL",
+      "versionNumber": "2.3.0",
+      "file": "yuushya-1.21.0-fabric-2.3.0.jar",
+      "url": "https://cdn.modrinth.com/data/lfVtagkm/versions/dVVX3bpL/yuushya-1.21.0-fabric-2.3.0.jar",
+      "size": 28193737,
+      "md5": "08e2eacee603dcb5c1048f1d6e51759a"
+    },
+    {
+      "source": "modrinth",
+      "project": "yuushya-modelling",
+      "version": "tjRQ2XTt",
+      "versionNumber": "2.2.0",
+      "file": "yuushya-modelling-1.21.0-fabric-2.2.0.jar",
+      "url": "https://cdn.modrinth.com/data/RxVV6ldg/versions/tjRQ2XTt/yuushya-modelling-1.21.0-fabric-2.2.0.jar",
+      "size": 377703,
+      "md5": "7d93fae893d934feb166a98cf1eed144"
+    },
+    {
+      "source": "modrinth",
+      "project": "navas-zamega",
+      "version": "CBalGwUD",
+      "versionNumber": "1.8.2+1.8.2",
+      "file": "zamega-fabric-1.8.2+1.8.2.jar",
+      "url": "https://cdn.modrinth.com/data/2V1Y86sc/versions/CBalGwUD/zamega-fabric-1.8.2%2B1.8.2.jar",
+      "size": 896936,
+      "md5": "60f2f9b840be6b0ce82a543e11a9fffd"
+    },
+    {
+      "source": "bundled",
+      "file": "bundled/mods/tempusui-1.0.0-dev2.jar"
+    }
+  ],
+  "files": {
+    "options.txt": {
+      "keep": true,
+      "revision": 1
+    },
+    "servers.dat": {
+      "keep": true,
+      "revision": 1
+    },
+    "config": {
+      "keep": true,
+      "revision": 1
+    },
+    "config/tempusui": {
+      "keep": false
+    },
+    "shaderpacks/BSL_v10.1.8.zip.txt": {
+      "keep": true,
+      "revision": 1
+    },
+    "shaderpacks/ComplementaryUnbound_r5.9.3 + EuphoriaPatches_1.10.5.txt": {
+      "keep": true,
+      "revision": 1
+    },
+    "shaderpacks/ComplementaryUnbound_r5.9.3.zip.txt": {
+      "keep": true,
+      "revision": 1
+    },
+    "shaderpacks/Outdated ComplementaryUnbound_r5.8.1 + EP_1.9.3.txt": {
+      "keep": true,
+      "revision": 1
+    }
+  },
+  "links": [
+    {
+      "path": "resourcepacks/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
+      "url": "https://cdn.modrinth.com/data/slufHzC2/versions/4uyHvhnf/-1.21.2%20Fresh%20Moves%20v3.1%20%28With%20Animated%20Eyes%29.zip",
+      "size": 321871,
+      "md5": "9425263fea042911f13a1482f4c3f436"
+    },
+    {
+      "path": "resourcepacks/1.7.1 fix.zip",
+      "url": "https://cdn.modrinth.com/data/frGHdTp1/versions/VT7hamBx/1.7.1%20fix.zip",
+      "size": 351422,
+      "md5": "136faadd5072fb151ad0869be5df97da"
+    },
+    {
+      "path": "resourcepacks/ATM x MSD [v5.0].zip",
+      "url": "https://cdn.modrinth.com/data/odZZdRCE/versions/wv45Td2y/ATM%20x%20MSD%20%5Bv5.0%5D.zip",
+      "size": 7744796,
+      "md5": "6728b4f762f5be3300bfa0440795cc54"
+    },
+    {
+      "path": "resourcepacks/AZOTH_Xaeros_Icons-1.8.3.zip",
+      "url": "https://cdn.modrinth.com/data/qYjawZd1/versions/uQsHx7Qk/AZOTH_Xaeros_Icons-1.8.3.zip",
+      "size": 4465505,
+      "md5": "ec45635b32137b5173230d8460998ddb"
+    },
+    {
+      "path": "resourcepacks/Cobblemon Interface v1.6.0.zip",
+      "url": "https://cdn.modrinth.com/data/gfiYlQU0/versions/8SjyMuZO/Cobblemon%20Interface%20v1.6.0.zip",
+      "size": 14108266,
+      "md5": "03cacbf0b647173ae6707cc74c10866c"
+    },
+    {
+      "path": "resourcepacks/FireFitsforFireCats.v.12.zip",
+      "url": "https://cdn.modrinth.com/data/MyBgiUdg/versions/wOId5u4h/FireFitsforFireCats.v.12.zip",
+      "size": 1039389,
+      "md5": "0a94d20ec4e8f7a9c77645da6a0ae67a"
+    },
+    {
+      "path": "resourcepacks/PokéGals [v1.0].zip",
+      "url": "https://cdn.modrinth.com/data/bB4dmREh/versions/rwipXM7I/Pok%C3%A9Gals%20%5Bv1.0%5D.zip",
+      "size": 34553,
+      "md5": "988862282a776f2c5385cc8baaefdd3a"
+    },
+    {
+      "path": "resourcepacks/Rookidee care package.zip",
+      "url": "https://cdn.modrinth.com/data/cb7OTAEb/versions/tZjjEx7P/Rookidee%20care%20package.zip",
+      "size": 2961213,
+      "md5": "34d5a34946d86ecb17e71ebff9feba65"
+    },
+    {
+      "path": "resourcepacks/SmallCapsFont_v1.2.zip",
+      "url": "https://cdn.modrinth.com/data/MEDOXZFt/versions/CG58A8lC/SmallCapsFont_v1.2.zip",
+      "size": 91655,
+      "md5": "58ffa6a80a5edc4085b1c9f08c4451fa"
+    },
+    {
+      "path": "resourcepacks/comfeycosmetics 1.0.zip",
+      "url": "https://cdn.modrinth.com/data/TEzKNhEU/versions/RezF9J0x/comfeycosmetics%201.0.zip",
+      "size": 170563,
+      "md5": "a7e6a50c9e8b73c6a048d6ccc39a1c55"
+    },
+    {
+      "path": "resourcepacks/pokopia-1.1.zip",
+      "url": "https://cdn.modrinth.com/data/7bGbiPV6/versions/vMTfqbRo/pokopia-1.1.zip",
+      "size": 109784,
+      "md5": "48fe99faddb456f60ebdece64fe17acc"
+    },
+    {
+      "path": "shaderpacks/BSL_v10.1.8.zip",
+      "url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/Y68yiql9/BSL_v10.1.8.zip",
+      "size": 1134153,
+      "md5": "d3344fcbaead234ddd9a45e18c05efd9"
+    },
+    {
+      "path": "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip",
+      "url": "https://cdn.modrinth.com/data/ZvMtQlho/versions/kC2Y8q1P/Bliss_v2.1.2_%28Chocapic13_Shaders_edit%29.zip",
+      "size": 1791406,
+      "md5": "73eac5d017a268ea8175c2025c2863ad"
+    },
+    {
+      "path": "shaderpacks/ComplementaryUnbound_r5.9.3.zip",
+      "url": "https://cdn.modrinth.com/data/R6NEzAwj/versions/B1kyfoUZ/ComplementaryUnbound_r5.9.3.zip",
+      "size": 553400,
+      "md5": "e9c0e174f43125d45b192ef684f5d4d4"
+    },
+    {
+      "path": "shaderpacks/Hysteria-Shaders-Universal-v1.2.1.zip",
+      "url": "https://cdn.modrinth.com/data/iHC8BZn4/versions/u7oNAXa5/Hysteria-Shaders-Universal-v1.2.1.zip",
+      "size": 1578052,
+      "md5": "9cd9d2b33532f1774f7465e76b92a4e3"
+    },
+    {
+      "path": "shaderpacks/Insanity-Shader-Universal-v1.650.zip",
+      "url": "https://cdn.modrinth.com/data/EQWX2WiO/versions/TK0ZSsk0/Insanity-Shader-Universal-v1.650.zip",
+      "size": 1037373,
+      "md5": "97a61aad0133f120e536a420b92d4e88"
+    },
+    {
+      "path": "datapacks/cobblemon_Cosmetic_Expansion.zip",
+      "url": "https://cdn.modrinth.com/data/qexPhrOF/versions/onZcHLjv/cobblemon_Cosmetic_Expansion.zip",
+      "size": 677746,
+      "md5": "d3c7ebeb3931bf0ff4e041dee1f5f421"
+    },
+    {
+      "path": "config/tempusui/music/aether_paradise_trance_remix_vanilluxepavilion.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/aether_paradise_trance_remix_vanilluxepavilion.ogg",
+      "size": 5905997,
+      "md5": "adf3b0304a61a052049a539a20f42f00"
+    },
+    {
+      "path": "config/tempusui/music/alola_elite_four_remix_vanilluxepavilion.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/alola_elite_four_remix_vanilluxepavilion.ogg",
+      "size": 5792578,
+      "md5": "c038c8de0febe59648852cc43a93753e"
+    },
+    {
+      "path": "config/tempusui/music/alola_wild_battle_remix_bliitzit.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/alola_wild_battle_remix_bliitzit.ogg",
+      "size": 4881866,
+      "md5": "ca42e7494b1b7e0ba831c33ee7886053"
+    },
+    {
+      "path": "config/tempusui/music/azalea_town_blackthorn_city_gamechops.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/azalea_town_blackthorn_city_gamechops.ogg",
+      "size": 3738524,
+      "md5": "da4c4d8c27287762c056c9e5dc2e44a3"
+    },
+    {
+      "path": "config/tempusui/music/azalea_town_blackthorn_city_remix_qumu.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/azalea_town_blackthorn_city_remix_qumu.ogg",
+      "size": 3675216,
+      "md5": "f54527831c0cb44094365f754e69ba04"
+    },
+    {
+      "path": "config/tempusui/music/badlands1.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/badlands1.ogg",
+      "size": 2635893,
+      "md5": "71fc51657c6f2b7fc567aab38df75e5c"
+    },
+    {
+      "path": "config/tempusui/music/battle_arceus_epic_orchestral_luigigigas.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_arceus_epic_orchestral_luigigigas.ogg",
+      "size": 3799663,
+      "md5": "29123012d4f73ad13e9601da2cf1a269"
+    },
+    {
+      "path": "config/tempusui/music/battle_arceus_phase_1_2_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_arceus_phase_1_2_zame.ogg",
+      "size": 3667999,
+      "md5": "041411ee01cff7b962982127ed4f741a"
+    },
+    {
+      "path": "config/tempusui/music/battle_articuno_zapdos_moltres_legendary_birds_remix_stevenmix.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_articuno_zapdos_moltres_legendary_birds_remix_stevenmix.ogg",
+      "size": 4892383,
+      "md5": "6ea3a216949a2149230921d067d69cb9"
+    },
+    {
+      "path": "config/tempusui/music/battle_at_spear_pillar_braxton_burks.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_at_spear_pillar_braxton_burks.ogg",
+      "size": 6030647,
+      "md5": "7dae86599db10ad0d4d2f03d98ea8868"
+    },
+    {
+      "path": "config/tempusui/music/battle_calyrex_final_remix_cover_vetrom.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_calyrex_final_remix_cover_vetrom.ogg",
+      "size": 5763422,
+      "md5": "17e77ee6274190b581007527a4d81ad9"
+    },
+    {
+      "path": "config/tempusui/music/battle_calyrex_ice_rider_remix_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_calyrex_ice_rider_remix_zame.ogg",
+      "size": 4109061,
+      "md5": "013c562b5db551f04b4614690dab80ed"
+    },
+    {
+      "path": "config/tempusui/music/battle_celebi_misc.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_celebi_misc.ogg",
+      "size": 3594625,
+      "md5": "ffd89f94a35a56a6c218a501c2344901"
+    },
+    {
+      "path": "config/tempusui/music/battle_cobalion_terrakion_virizion_remix_soaralot.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_cobalion_terrakion_virizion_remix_soaralot.ogg",
+      "size": 4627646,
+      "md5": "dbc6e2653b34be7a1b49d42edcf63cce"
+    },
+    {
+      "path": "config/tempusui/music/battle_cresselia_darkrai_remix_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_cresselia_darkrai_remix_zame.ogg",
+      "size": 2780890,
+      "md5": "78172a47fc356edb11de17d36b7c9f3c"
+    },
+    {
+      "path": "config/tempusui/music/battle_darkrai_remix_pokeremixstudio.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_darkrai_remix_pokeremixstudio.ogg",
+      "size": 5624013,
+      "md5": "5c0400329a2dbe9f8af4968ddd727f60"
+    },
+    {
+      "path": "config/tempusui/music/battle_deoxys_cinematic_remix_aether.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_deoxys_cinematic_remix_aether.ogg",
+      "size": 4280033,
+      "md5": "5b7140d0c9214969eb41d566b3b62b82"
+    },
+    {
+      "path": "config/tempusui/music/battle_deoxys_remastered_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_deoxys_remastered_zame.ogg",
+      "size": 3634249,
+      "md5": "337fce4d85789f12de6c8ec7949ba1d4"
+    },
+    {
+      "path": "config/tempusui/music/battle_dialga_palkia_arrangement_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_dialga_palkia_arrangement_zame.ogg",
+      "size": 5894400,
+      "md5": "c03df0c898ef971ad9d16c2cf373138f"
+    },
+    {
+      "path": "config/tempusui/music/battle_dialga_palkia_kamex.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_dialga_palkia_kamex.ogg",
+      "size": 6061568,
+      "md5": "fe0b879da30f5c0f20be66799d2560e4"
+    },
+    {
+      "path": "config/tempusui/music/battle_diancie_hoopa_volcanion_fl_remix.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_diancie_hoopa_volcanion_fl_remix.ogg",
+      "size": 4313218,
+      "md5": "cd62fa2829b95527c4cd04a8842e822c"
+    },
+    {
+      "path": "config/tempusui/music/battle_eternatus_phase_3_remix_retrospecter.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_eternatus_phase_3_remix_retrospecter.ogg",
+      "size": 5476465,
+      "md5": "d67ea0a18da1a3775c060b50d25f01d0"
+    },
+    {
+      "path": "config/tempusui/music/battle_galarian_birds_gen_5_remix_pascal_van_den_bos.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_galarian_birds_gen_5_remix_pascal_van_den_bos.ogg",
+      "size": 4330491,
+      "md5": "463f95c5114a4430deb323502db6c878"
+    },
+    {
+      "path": "config/tempusui/music/battle_genesect_lala19357.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_genesect_lala19357.ogg",
+      "size": 2882400,
+      "md5": "c452f6986db111e1ec61915b6ba5c2e4"
+    },
+    {
+      "path": "config/tempusui/music/battle_ghetsis_bw2_remastered_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_ghetsis_bw2_remastered_zame.ogg",
+      "size": 4169018,
+      "md5": "a79d0906bbfe6edbc0fcfe44ad7b0cc8"
+    },
+    {
+      "path": "config/tempusui/music/battle_ghetsis_remix_mewmore.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_ghetsis_remix_mewmore.ogg",
+      "size": 3802502,
+      "md5": "c6061a429629219a2ada054aaddead5b"
+    },
+    {
+      "path": "config/tempusui/music/battle_giratina_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_giratina_remix_glitchxcity.ogg",
+      "size": 4107081,
+      "md5": "6b7596c5b9ff560aa601fe64d4ee9418"
+    },
+    {
+      "path": "config/tempusui/music/battle_heatran_regigigas_remix_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_heatran_regigigas_remix_zame.ogg",
+      "size": 2956186,
+      "md5": "43c10724f5bb7dc6cdc02a5c690aa222"
+    },
+    {
+      "path": "config/tempusui/music/battle_ho_oh_remastered_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_ho_oh_remastered_zame.ogg",
+      "size": 4565897,
+      "md5": "d4400d6339d458e5593110826457b805"
+    },
+    {
+      "path": "config/tempusui/music/battle_jirachi_remix_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_jirachi_remix_zame.ogg",
+      "size": 2801745,
+      "md5": "3ffb64e1ce90d80e1d932cb584ad47b6"
+    },
+    {
+      "path": "config/tempusui/music/battle_koraidon_miraidon_orchestral_remix_takuma_nishimura.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_koraidon_miraidon_orchestral_remix_takuma_nishimura.ogg",
+      "size": 4328086,
+      "md5": "d7b4052d5fd385fdb6d5656da4d6507d"
+    },
+    {
+      "path": "config/tempusui/music/battle_kyogre_groudon_weather_trio_remix_v_ii_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_kyogre_groudon_weather_trio_remix_v_ii_glitchxcity.ogg",
+      "size": 5056612,
+      "md5": "c525e34fc678fcac6305c39029ac6ee3"
+    },
+    {
+      "path": "config/tempusui/music/battle_kyurem_black_white_remastered_lohweo.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_kyurem_black_white_remastered_lohweo.ogg",
+      "size": 4463947,
+      "md5": "47d2d41f3e4b9999712fdf575f5b7212"
+    },
+    {
+      "path": "config/tempusui/music/battle_kyurem_epic_metal_lucas_kleffert.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_kyurem_epic_metal_lucas_kleffert.ogg",
+      "size": 5235432,
+      "md5": "f97d874dc7ed31628409d2f7e284d76e"
+    },
+    {
+      "path": "config/tempusui/music/battle_latios_latias_lala19357_the_zephyr.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_latios_latias_lala19357_the_zephyr.ogg",
+      "size": 4121377,
+      "md5": "5ba484c668118bfdaf61eb207d70d025"
+    },
+    {
+      "path": "config/tempusui/music/battle_loyal_three_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_loyal_three_remix_glitchxcity.ogg",
+      "size": 4694952,
+      "md5": "87a09573231bef25097eed3605f79ded"
+    },
+    {
+      "path": "config/tempusui/music/battle_lugia_lugia_s_song_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_lugia_lugia_s_song_remix_glitchxcity.ogg",
+      "size": 6139432,
+      "md5": "9abcfc4372f465a57575949ec171c394"
+    },
+    {
+      "path": "config/tempusui/music/battle_lugia_remaster_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_lugia_remaster_zame.ogg",
+      "size": 2845463,
+      "md5": "1bdb82620574e3d331a3e95b31636c9a"
+    },
+    {
+      "path": "config/tempusui/music/battle_magearna_emdasche.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_magearna_emdasche.ogg",
+      "size": 3868860,
+      "md5": "0000e262512f3ae0844091042061ebc6"
+    },
+    {
+      "path": "config/tempusui/music/battle_marshadow_emdasche.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_marshadow_emdasche.ogg",
+      "size": 4735943,
+      "md5": "beaa85e878f197158610de00664c28d1"
+    },
+    {
+      "path": "config/tempusui/music/battle_mega_rayquaza_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_mega_rayquaza_remix_glitchxcity.ogg",
+      "size": 5050505,
+      "md5": "4629d190569165e0d9cadedcdd3690bf"
+    },
+    {
+      "path": "config/tempusui/music/battle_mew_remix_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_mew_remix_zame.ogg",
+      "size": 2484323,
+      "md5": "3854838ae5e6918cdc800acb248b1d1e"
+    },
+    {
+      "path": "config/tempusui/music/battle_mewtwo_stadium_mewtwo_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_mewtwo_stadium_mewtwo_remix_glitchxcity.ogg",
+      "size": 5284916,
+      "md5": "afd13973f15ebf8cbd46c4bc3f8d8c4d"
+    },
+    {
+      "path": "config/tempusui/music/battle_mewtwo_xy_version_remix_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_mewtwo_xy_version_remix_zame.ogg",
+      "size": 4023095,
+      "md5": "548859f3fec8b720c073d9eb8d22a1a9"
+    },
+    {
+      "path": "config/tempusui/music/battle_noble_pokemon_remix_cover_vetrom.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_noble_pokemon_remix_cover_vetrom.ogg",
+      "size": 6159997,
+      "md5": "cd71719bb6866240d739bf9a8d8bccd2"
+    },
+    {
+      "path": "config/tempusui/music/battle_ogerpon_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_ogerpon_remix_glitchxcity.ogg",
+      "size": 5204496,
+      "md5": "e9a5e18c091bd7d7fc40936ee87f2b46"
+    },
+    {
+      "path": "config/tempusui/music/battle_paradox_area_zero_arrangement_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_paradox_area_zero_arrangement_zame.ogg",
+      "size": 5010623,
+      "md5": "ea5a52dd5775904056aa2aeb1af3cdb7"
+    },
+    {
+      "path": "config/tempusui/music/battle_primal_kyogre_groudon_symphonic_metal_falkkone.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_primal_kyogre_groudon_symphonic_metal_falkkone.ogg",
+      "size": 5327059,
+      "md5": "082be7cb54ed550ad407e5d082dba1c6"
+    },
+    {
+      "path": "config/tempusui/music/battle_raikou_entei_suicune_remix_gametal.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_raikou_entei_suicune_remix_gametal.ogg",
+      "size": 4398431,
+      "md5": "107f7fa46509fff519172f6483adab89"
+    },
+    {
+      "path": "config/tempusui/music/battle_rayquaza_remix_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_rayquaza_remix_zame.ogg",
+      "size": 2853448,
+      "md5": "1001fe6d1803f909fce21f4f2c96063f"
+    },
+    {
+      "path": "config/tempusui/music/battle_regieleki_regidrago_legendary_titans_remix_q.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_regieleki_regidrago_legendary_titans_remix_q.ogg",
+      "size": 3070630,
+      "md5": "e495652c33c2391851381a285325d242"
+    },
+    {
+      "path": "config/tempusui/music/battle_regigigas_remix_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_regigigas_remix_zame.ogg",
+      "size": 2837374,
+      "md5": "2cd27678909807513de42260acde619b"
+    },
+    {
+      "path": "config/tempusui/music/battle_regirock_regice_registeel_regi_trio_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_regirock_regice_registeel_regi_trio_remix_glitchxcity.ogg",
+      "size": 4363104,
+      "md5": "c05ff7c8ace704063c1fd8c85ae85e89"
+    },
+    {
+      "path": "config/tempusui/music/battle_regis_pokeremixstudio.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_regis_pokeremixstudio.ogg",
+      "size": 4250489,
+      "md5": "fa92b23cb6380a69ddc31f9c3b3c0026"
+    },
+    {
+      "path": "config/tempusui/music/battle_reshiram_zekrom_arrangement_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_reshiram_zekrom_arrangement_zame.ogg",
+      "size": 5566678,
+      "md5": "b0def63189e0766ae1dc11075004bf7b"
+    },
+    {
+      "path": "config/tempusui/music/battle_shaymin_lizardon.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_shaymin_lizardon.ogg",
+      "size": 2036130,
+      "md5": "83ebdf7a3c8d8cff2be074aadcff6ac1"
+    },
+    {
+      "path": "config/tempusui/music/battle_solgaleo_lunala_remix_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_solgaleo_lunala_remix_zame.ogg",
+      "size": 4678820,
+      "md5": "4216c73bea102265a065faf2faa5e8fb"
+    },
+    {
+      "path": "config/tempusui/music/battle_solgaleo_lunala_symphonic_metal_falkkone.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_solgaleo_lunala_symphonic_metal_falkkone.ogg",
+      "size": 5920850,
+      "md5": "a1b9755031fdb312338615551758e147"
+    },
+    {
+      "path": "config/tempusui/music/battle_tapu_koko_lele_bulu_fini_guardian_deities_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_tapu_koko_lele_bulu_fini_guardian_deities_remix_glitchxcity.ogg",
+      "size": 5334646,
+      "md5": "dfd967073b416b0690eb71bd0ee4570f"
+    },
+    {
+      "path": "config/tempusui/music/battle_terapagos_remix_equalyze.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_terapagos_remix_equalyze.ogg",
+      "size": 3009205,
+      "md5": "b321e276a62a64da18ce3168af0faa8f"
+    },
+    {
+      "path": "config/tempusui/music/battle_tornadus_thundurus_landorus_remastered_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_tornadus_thundurus_landorus_remastered_zame.ogg",
+      "size": 3790768,
+      "md5": "463c4616a13f7e817ba315a3223f5065"
+    },
+    {
+      "path": "config/tempusui/music/battle_treasures_of_ruin_legendary_quartet_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_treasures_of_ruin_legendary_quartet_remix_glitchxcity.ogg",
+      "size": 3767365,
+      "md5": "9a81ac0e77849a472c576c2f7b5d0fc8"
+    },
+    {
+      "path": "config/tempusui/music/battle_treasures_of_ruin_pianoman.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_treasures_of_ruin_pianoman.ogg",
+      "size": 4333905,
+      "md5": "740605af9a497c0efbb0de460dfb8462"
+    },
+    {
+      "path": "config/tempusui/music/battle_ultra_beasts_remix_mewmore.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_ultra_beasts_remix_mewmore.ogg",
+      "size": 4936226,
+      "md5": "44dca9fd937dea54f60295559a5d664b"
+    },
+    {
+      "path": "config/tempusui/music/battle_ultra_necrozma_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_ultra_necrozma_remix_glitchxcity.ogg",
+      "size": 5579891,
+      "md5": "ad7affa90ac20b9425ef058adf609936"
+    },
+    {
+      "path": "config/tempusui/music/battle_uxie_mesprit_azelf_remastered_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_uxie_mesprit_azelf_remastered_zame.ogg",
+      "size": 5301305,
+      "md5": "eb42d991aa6cf477a8d39f2d040adebf"
+    },
+    {
+      "path": "config/tempusui/music/battle_xerneas_yveltal_legendary_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_xerneas_yveltal_legendary_remix_glitchxcity.ogg",
+      "size": 4562022,
+      "md5": "0fd6e12655561719d0812c7616ceb0cc"
+    },
+    {
+      "path": "config/tempusui/music/battle_xerneas_yveltal_pokeremixstudio.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_xerneas_yveltal_pokeremixstudio.ogg",
+      "size": 4328642,
+      "md5": "d32955cd290d4acf25c223fa3d7af7d9"
+    },
+    {
+      "path": "config/tempusui/music/battle_zacian_zamazenta_remix_phase_1_kamex.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_zacian_zamazenta_remix_phase_1_kamex.ogg",
+      "size": 4172173,
+      "md5": "ad4b1410222d88958d1db6631f9ef1e5"
+    },
+    {
+      "path": "config/tempusui/music/battle_zeraora_emdasche.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_zeraora_emdasche.ogg",
+      "size": 4351114,
+      "md5": "84d2fa0ce64311fde6f9de070f47ace0"
+    },
+    {
+      "path": "config/tempusui/music/battle_zygarde_complete_forme_remix_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/battle_zygarde_complete_forme_remix_zame.ogg",
+      "size": 4368725,
+      "md5": "c0ecf0361fa0832eb4804a7ce3128616"
+    },
+    {
+      "path": "config/tempusui/music/bba_elite_four_battle_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/bba_elite_four_battle_remix_glitchxcity.ogg",
+      "size": 3937974,
+      "md5": "cece4fc74ca1b11346c19b0e1fc5cf66"
+    },
+    {
+      "path": "config/tempusui/music/caligo1.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/caligo1.ogg",
+      "size": 1747436,
+      "md5": "f6b526c43d5433ac71d709d386d1137c"
+    },
+    {
+      "path": "config/tempusui/music/canalave_city_lo_fi_beat_mix_andreas_zoeller.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/canalave_city_lo_fi_beat_mix_andreas_zoeller.ogg",
+      "size": 3023719,
+      "md5": "130e2c05d6a341ec613abb41101dbf2b"
+    },
+    {
+      "path": "config/tempusui/music/canalave_city_night_remaster_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/canalave_city_night_remaster_zame.ogg",
+      "size": 5426261,
+      "md5": "9f13914203682f3393bcc24524f56a75"
+    },
+    {
+      "path": "config/tempusui/music/caves_of_mt_moon_remaster_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/caves_of_mt_moon_remaster_zame.ogg",
+      "size": 3829020,
+      "md5": "39584cf5c70445699dbe689443e55555"
+    },
+    {
+      "path": "config/tempusui/music/champion_iris_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/champion_iris_remix_glitchxcity.ogg",
+      "size": 5460792,
+      "md5": "345a53127a27da4f5a9b8890a48a7b04"
+    },
+    {
+      "path": "config/tempusui/music/champion_lance_red_symphonic_metal_falkkone.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/champion_lance_red_symphonic_metal_falkkone.ogg",
+      "size": 4855231,
+      "md5": "06c7314bb8d4d6c4dcdc7f00a926371c"
+    },
+    {
+      "path": "config/tempusui/music/champion_steven_remix_v_ii_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/champion_steven_remix_v_ii_glitchxcity.ogg",
+      "size": 5256962,
+      "md5": "e58dd91294ffabf7ad6f3eaaa8af314b"
+    },
+    {
+      "path": "config/tempusui/music/cynthia_battle_2nd_remix_pokeremixstudio.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/cynthia_battle_2nd_remix_pokeremixstudio.ogg",
+      "size": 4704824,
+      "md5": "a7021b4352f83ebe1d63577a1b1a9c5c"
+    },
+    {
+      "path": "config/tempusui/music/cyrus_boss_battle_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/cyrus_boss_battle_remix_glitchxcity.ogg",
+      "size": 5649818,
+      "md5": "ecbcf9d58718539a836552718be5309e"
+    },
+    {
+      "path": "config/tempusui/music/dark_cave_2nd_remix_pokeremixstudio.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/dark_cave_2nd_remix_pokeremixstudio.ogg",
+      "size": 4522676,
+      "md5": "f40915f2f180ce345b961dd35613d770"
+    },
+    {
+      "path": "config/tempusui/music/dark_cave_ice_path_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/dark_cave_ice_path_zame.ogg",
+      "size": 4743511,
+      "md5": "7a7cc2c7c8f6b2204bf85bc5d874cb4a"
+    },
+    {
+      "path": "config/tempusui/music/dewford_town_remaster_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/dewford_town_remaster_zame.ogg",
+      "size": 3281636,
+      "md5": "673cd36501d61d15b617d50dab8b83b6"
+    },
+    {
+      "path": "config/tempusui/music/ecruteak_city_remix_elyon.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/ecruteak_city_remix_elyon.ogg",
+      "size": 4762841,
+      "md5": "ed08f53d097346413881a8e6739b1ba2"
+    },
+    {
+      "path": "config/tempusui/music/electric_battle_gym_leader_elesa_raushna.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/electric_battle_gym_leader_elesa_raushna.ogg",
+      "size": 4026534,
+      "md5": "dde92572861e3fc55a291d769c01a8b6"
+    },
+    {
+      "path": "config/tempusui/music/eterna_forest_jazz_insaneintherainmusic.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/eterna_forest_jazz_insaneintherainmusic.ogg",
+      "size": 6107139,
+      "md5": "18374dd4d47f5f73cbe126dcaef2651b"
+    },
+    {
+      "path": "config/tempusui/music/eterna_forest_remix_bdsp_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/eterna_forest_remix_bdsp_zame.ogg",
+      "size": 3374074,
+      "md5": "94f7178d11f3c8fb43e3a8cd4aec8196"
+    },
+    {
+      "path": "config/tempusui/music/eterna_forest_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/eterna_forest_remix_glitchxcity.ogg",
+      "size": 5405376,
+      "md5": "4403027b401bb1c6bca92ff51c2e115d"
+    },
+    {
+      "path": "config/tempusui/music/final_battle_king_n_remastered_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/final_battle_king_n_remastered_zame.ogg",
+      "size": 3805493,
+      "md5": "eb6e1caba6e4ae16cf591c8aca5cbbdb"
+    },
+    {
+      "path": "config/tempusui/music/final_battle_rival_remix_qumu.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/final_battle_rival_remix_qumu.ogg",
+      "size": 2862451,
+      "md5": "6e1e9190ada76a874ae7231c8a555e54"
+    },
+    {
+      "path": "config/tempusui/music/forest1.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/forest1.ogg",
+      "size": 9277835,
+      "md5": "cf455c5352e251c04e54b9b40352f1af"
+    },
+    {
+      "path": "config/tempusui/music/frontier_brain_remix_v_ii_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/frontier_brain_remix_v_ii_glitchxcity.ogg",
+      "size": 4219195,
+      "md5": "057a54cd01613f1d16e0fae6a147ea13"
+    },
+    {
+      "path": "config/tempusui/music/galar_trainer_remix_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/galar_trainer_remix_zame.ogg",
+      "size": 3908727,
+      "md5": "12fa15c24fcf55067031681ac071f0e3"
+    },
+    {
+      "path": "config/tempusui/music/gerudo_valley_remix_zelda.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/gerudo_valley_remix_zelda.ogg",
+      "size": 3404076,
+      "md5": "0db9e15f2ec71d970f8ed53e418fe001"
+    },
+    {
+      "path": "config/tempusui/music/gladion_battle_jazz_cover_insaneintherainmusic.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/gladion_battle_jazz_cover_insaneintherainmusic.ogg",
+      "size": 6700359,
+      "md5": "739b2c9345eec889552470ae82ee7720"
+    },
+    {
+      "path": "config/tempusui/music/goldenrod_city_remix_qumu.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/goldenrod_city_remix_qumu.ogg",
+      "size": 3575238,
+      "md5": "3f92ddce64a3f7d3879740db5f9cd129"
+    },
+    {
+      "path": "config/tempusui/music/gunmetal_action_western_rock_version_sheer_s_dream_music.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/gunmetal_action_western_rock_version_sheer_s_dream_music.ogg",
+      "size": 3523034,
+      "md5": "ac4da92e954d95e5236598ccf6756552"
+    },
+    {
+      "path": "config/tempusui/music/hall_of_fame_remastered_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/hall_of_fame_remastered_zame.ogg",
+      "size": 2318760,
+      "md5": "c45555fab8dab657792ff98a463e870a"
+    },
+    {
+      "path": "config/tempusui/music/hoenn_elite_4_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/hoenn_elite_4_remix_glitchxcity.ogg",
+      "size": 3762335,
+      "md5": "9f67963aa79e4a8c1efca233933e1166"
+    },
+    {
+      "path": "config/tempusui/music/hoenn_trainer_remaster_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/hoenn_trainer_remaster_zame.ogg",
+      "size": 3622529,
+      "md5": "cb133f7d3d067509d868b6cb07b52b84"
+    },
+    {
+      "path": "config/tempusui/music/hoenn_wild_battle_remaster_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/hoenn_wild_battle_remaster_zame.ogg",
+      "size": 3753759,
+      "md5": "5f95c0d49705ba052dadea4115877988"
+    },
+    {
+      "path": "config/tempusui/music/ice-path.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/ice-path.ogg",
+      "size": 3630043,
+      "md5": "87c4c3391d3f5390bc092a0317a2bbb3"
+    },
+    {
+      "path": "config/tempusui/music/johto_boss_battle_remix_v_ii_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/johto_boss_battle_remix_v_ii_glitchxcity.ogg",
+      "size": 4301663,
+      "md5": "c4d1f357e8512eea073571362eff6ab4"
+    },
+    {
+      "path": "config/tempusui/music/johto_gym_leaders_elite_four_celtic_folk_metal_dj_raichu.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/johto_gym_leaders_elite_four_celtic_folk_metal_dj_raichu.ogg",
+      "size": 4444155,
+      "md5": "f4c319e26ded30af2c72a0d6f70f9d2d"
+    },
+    {
+      "path": "config/tempusui/music/johto_rival_remix_v_ii_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/johto_rival_remix_v_ii_glitchxcity.ogg",
+      "size": 4526241,
+      "md5": "0010c5dedc3465eef84f2b7012aa0c40"
+    },
+    {
+      "path": "config/tempusui/music/johto_trainer_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/johto_trainer_remix_glitchxcity.ogg",
+      "size": 4200278,
+      "md5": "0f9864fa891faf9cae427408ecef10a3"
+    },
+    {
+      "path": "config/tempusui/music/johto_wild_battle_remix_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/johto_wild_battle_remix_zame.ogg",
+      "size": 2482196,
+      "md5": "6978fb0797184c465ca76bae0f43e463"
+    },
+    {
+      "path": "config/tempusui/music/kalos_trainer_remaster_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/kalos_trainer_remaster_zame.ogg",
+      "size": 3552977,
+      "md5": "8d105f47e907a64f8771221986f10dd2"
+    },
+    {
+      "path": "config/tempusui/music/kalos_wild_battle_remix_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/kalos_wild_battle_remix_zame.ogg",
+      "size": 2457662,
+      "md5": "f448d5620b115d6de5cffce42cbc9ae6"
+    },
+    {
+      "path": "config/tempusui/music/kanto_trainer_dance_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/kanto_trainer_dance_remix_glitchxcity.ogg",
+      "size": 6257954,
+      "md5": "ee60c507b7d663538a3db027498b3c07"
+    },
+    {
+      "path": "config/tempusui/music/kanto_trainer_remaster_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/kanto_trainer_remaster_zame.ogg",
+      "size": 4322634,
+      "md5": "e50c6a541f764e50493b2d2083d5d75a"
+    },
+    {
+      "path": "config/tempusui/music/kanto_wild_battle_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/kanto_wild_battle_remix_glitchxcity.ogg",
+      "size": 3844893,
+      "md5": "7b5b3d332ee502c2c99035c4a516c3dc"
+    },
+    {
+      "path": "config/tempusui/music/lake_remix_mewmore.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/lake_remix_mewmore.ogg",
+      "size": 4388222,
+      "md5": "509340c9594c98179b4d5e876c57a9fd"
+    },
+    {
+      "path": "config/tempusui/music/lake_theme_lofi_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/lake_theme_lofi_glitchxcity.ogg",
+      "size": 4825661,
+      "md5": "155933d34f08c598adbebdc0ba0c94ca"
+    },
+    {
+      "path": "config/tempusui/music/lake_verity_remastered_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/lake_verity_remastered_zame.ogg",
+      "size": 3902642,
+      "md5": "160697f1af8086b628853544bda92ce5"
+    },
+    {
+      "path": "config/tempusui/music/larelance.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/larelance.ogg",
+      "size": 4289832,
+      "md5": "05c2fb02ee3c347b067a03744c13e713"
+    },
+    {
+      "path": "config/tempusui/music/lavender_town_2nd_remix_mewmore.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/lavender_town_2nd_remix_mewmore.ogg",
+      "size": 5203127,
+      "md5": "cf5c43582e42cc3c6b7a7df6b964d06a"
+    },
+    {
+      "path": "config/tempusui/music/lavender_town_epic_dark_anthony_lo_re.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/lavender_town_epic_dark_anthony_lo_re.ogg",
+      "size": 4602709,
+      "md5": "cb506cc4f809af1016a0d0bf1485173f"
+    },
+    {
+      "path": "config/tempusui/music/lavender_town_remix_qumu.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/lavender_town_remix_qumu.ogg",
+      "size": 3269163,
+      "md5": "b63f6d757b8981dba52db37ffe80fa4d"
+    },
+    {
+      "path": "config/tempusui/music/littleroot_town_hyper_potions.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/littleroot_town_hyper_potions.ogg",
+      "size": 4465015,
+      "md5": "635cf207507f29ec35476505ab84f3f0"
+    },
+    {
+      "path": "config/tempusui/music/mount-lanakila_remix_.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/mount-lanakila_remix_.ogg",
+      "size": 4595562,
+      "md5": "98af5cac4616ce37a8b408df4a3e56fc"
+    },
+    {
+      "path": "config/tempusui/music/mt_coronet_remastered_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/mt_coronet_remastered_zame.ogg",
+      "size": 3385105,
+      "md5": "f4280a1492d7b39c3ad92780ce35a121"
+    },
+    {
+      "path": "config/tempusui/music/mt_coronet_remix_v_ii_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/mt_coronet_remix_v_ii_glitchxcity.ogg",
+      "size": 5046781,
+      "md5": "f55f439b08da1ca071987c706b46b950"
+    },
+    {
+      "path": "config/tempusui/music/mt_pyre_remix_pokeremixstudio.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/mt_pyre_remix_pokeremixstudio.ogg",
+      "size": 4299612,
+      "md5": "5b1731e573789b574c4091dcdfcc032d"
+    },
+    {
+      "path": "config/tempusui/music/mt_pyre_summit_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/mt_pyre_summit_remix_glitchxcity.ogg",
+      "size": 4020249,
+      "md5": "f4d019171b93a8f2b43d404de8fc0c61"
+    },
+    {
+      "path": "config/tempusui/music/n_s_final_battle_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/n_s_final_battle_remix_glitchxcity.ogg",
+      "size": 4895231,
+      "md5": "82d0cc21031a03cebae1c0a048fe3cd8"
+    },
+    {
+      "path": "config/tempusui/music/national_park_lofi_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/national_park_lofi_glitchxcity.ogg",
+      "size": 4080481,
+      "md5": "119d3cd54ba0d57605a08b54f7e77ef5"
+    },
+    {
+      "path": "config/tempusui/music/national_park_remastered_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/national_park_remastered_zame.ogg",
+      "size": 4360604,
+      "md5": "6f1fed9eebc07a7a57710fc41a417e50"
+    },
+    {
+      "path": "config/tempusui/music/national_park_remix_mewmore.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/national_park_remix_mewmore.ogg",
+      "size": 4443578,
+      "md5": "1d11a9a684f6e589f2344f366cc2b49d"
+    },
+    {
+      "path": "config/tempusui/music/newtown.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/newtown.ogg",
+      "size": 2774088,
+      "md5": "2fc94f3001d4e539e4fc387334291c64"
+    },
+    {
+      "path": "config/tempusui/music/ocean1.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/ocean1.ogg",
+      "size": 2326893,
+      "md5": "622acee1b28915961025593559ddd5b6"
+    },
+    {
+      "path": "config/tempusui/music/odyssey1.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/odyssey1.ogg",
+      "size": 3213494,
+      "md5": "c6a16258caf6840b8c99a69bfd24532d"
+    },
+    {
+      "path": "config/tempusui/music/paldea_wild_battle_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/paldea_wild_battle_remix_glitchxcity.ogg",
+      "size": 4168907,
+      "md5": "b52376177abfcadc110c253e6ea5c82b"
+    },
+    {
+      "path": "config/tempusui/music/pallet_town_remix_qumu.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/pallet_town_remix_qumu.ogg",
+      "size": 3440959,
+      "md5": "3d3a26473a7386cdc0b9b5fb8583d2c7"
+    },
+    {
+      "path": "config/tempusui/music/pikapark1.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/pikapark1.ogg",
+      "size": 3684323,
+      "md5": "fd89dd8bdcfbbe2305e7ccd4e699a910"
+    },
+    {
+      "path": "config/tempusui/music/plains1.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/plains1.ogg",
+      "size": 2438311,
+      "md5": "631316d3a931ef4b9680aa2236319794"
+    },
+    {
+      "path": "config/tempusui/music/plains2.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/plains2.ogg",
+      "size": 3434972,
+      "md5": "fdae432668d788e6ca5f8dfead8b6e44"
+    },
+    {
+      "path": "config/tempusui/music/plainsnight1.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/plainsnight1.ogg",
+      "size": 3000256,
+      "md5": "f8462da29e80c410358ab77bc00aad58"
+    },
+    {
+      "path": "config/tempusui/music/red_battle_theme_remix_jesterdist.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/red_battle_theme_remix_jesterdist.ogg",
+      "size": 3602340,
+      "md5": "47d72ac72d0730b09fb689d9e6d3a9b3"
+    },
+    {
+      "path": "config/tempusui/music/regalis_castle.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/regalis_castle.ogg",
+      "size": 4566096,
+      "md5": "c456998d96ec892a3af74cfebb809152"
+    },
+    {
+      "path": "config/tempusui/music/relic-castle-remix1.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/relic-castle-remix1.ogg",
+      "size": 3389522,
+      "md5": "bf1cc2909cbd938325189e8770c00cd1"
+    },
+    {
+      "path": "config/tempusui/music/route_113_remix_pokeremixstudio.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/route_113_remix_pokeremixstudio.ogg",
+      "size": 5302439,
+      "md5": "94ca05df12c8099144a8b89de1dc4f30"
+    },
+    {
+      "path": "config/tempusui/music/route_119_remaster_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/route_119_remaster_zame.ogg",
+      "size": 3989387,
+      "md5": "1c2426018b657272aebd1f508a7ac8ac"
+    },
+    {
+      "path": "config/tempusui/music/route_120_orchestral_pokestir.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/route_120_orchestral_pokestir.ogg",
+      "size": 4895612,
+      "md5": "6f0f52f14cd04b296dc8a7efe9606f71"
+    },
+    {
+      "path": "config/tempusui/music/route_120_remastered_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/route_120_remastered_zame.ogg",
+      "size": 4137946,
+      "md5": "998b130bbde812f65299e795e43869ee"
+    },
+    {
+      "path": "config/tempusui/music/route_209_day_remix_qumu.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/route_209_day_remix_qumu.ogg",
+      "size": 4294073,
+      "md5": "9a682fc4af95b8ef608b489b4578d4da"
+    },
+    {
+      "path": "config/tempusui/music/route_209_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/route_209_remix_glitchxcity.ogg",
+      "size": 4823467,
+      "md5": "8ccff8b9fe54f65e2c360fd216cbb35d"
+    },
+    {
+      "path": "config/tempusui/music/route_216_day_remastered_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/route_216_day_remastered_zame.ogg",
+      "size": 5171883,
+      "md5": "5bfd0c025c0a115c9fc1489c4dc31b0e"
+    },
+    {
+      "path": "config/tempusui/music/route_216_lo_fi_beat_mix_andreas_zoeller.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/route_216_lo_fi_beat_mix_andreas_zoeller.ogg",
+      "size": 3881885,
+      "md5": "29d552a6fe8d062db06e5b7187058e10"
+    },
+    {
+      "path": "config/tempusui/music/route_216_night_remastered_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/route_216_night_remastered_zame.ogg",
+      "size": 5044949,
+      "md5": "acdfc810b3650d6ecf31713bcca4bf88"
+    },
+    {
+      "path": "config/tempusui/music/route_26_orchestral_pokestir.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/route_26_orchestral_pokestir.ogg",
+      "size": 5417365,
+      "md5": "c070617e1c327f1219953f4b8e7d34f3"
+    },
+    {
+      "path": "config/tempusui/music/sandopolis_zone_remix_gametal.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/sandopolis_zone_remix_gametal.ogg",
+      "size": 4725100,
+      "md5": "c46c604fabb677f07cfe87768afa55c7"
+    },
+    {
+      "path": "config/tempusui/music/search-for-the-girl.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/search-for-the-girl.ogg",
+      "size": 4030802,
+      "md5": "e4ad3438523beb09c8981a36b22d5e43"
+    },
+    {
+      "path": "config/tempusui/music/seikatsu.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/seikatsu.ogg",
+      "size": 3952187,
+      "md5": "4fc874e72958eee8feb1993750dd86f0"
+    },
+    {
+      "path": "config/tempusui/music/shoal-cave.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/shoal-cave.ogg",
+      "size": 4546094,
+      "md5": "635f4966762e77aa28b843c0b306213e"
+    },
+    {
+      "path": "config/tempusui/music/sinnoh_gym_leaders_theme_celtic_folk_metal_dj_raichu.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/sinnoh_gym_leaders_theme_celtic_folk_metal_dj_raichu.ogg",
+      "size": 5793985,
+      "md5": "dac84d7750c7f858f52fe9130f746a58"
+    },
+    {
+      "path": "config/tempusui/music/sinnoh_rival_battle_pokeremixstudio.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/sinnoh_rival_battle_pokeremixstudio.ogg",
+      "size": 4333320,
+      "md5": "dea1f3f7848bdd5164ceb84092b7b692"
+    },
+    {
+      "path": "config/tempusui/music/sinnoh_trainer_battle_medley_insaneintherainmusic.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/sinnoh_trainer_battle_medley_insaneintherainmusic.ogg",
+      "size": 6605765,
+      "md5": "8899978c318114868508331f9301112f"
+    },
+    {
+      "path": "config/tempusui/music/sinnoh_trainer_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/sinnoh_trainer_remix_glitchxcity.ogg",
+      "size": 4712947,
+      "md5": "72cfea5fe2c45a3c549968bb5210e5cc"
+    },
+    {
+      "path": "config/tempusui/music/sinnoh_wild_battle_remix_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/sinnoh_wild_battle_remix_zame.ogg",
+      "size": 3776924,
+      "md5": "9777a5f7a172223a74b1ff8697dc2ad6"
+    },
+    {
+      "path": "config/tempusui/music/sky_tower_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/sky_tower_remix_glitchxcity.ogg",
+      "size": 4393163,
+      "md5": "30de1256036cd68728a417ccacc3c445"
+    },
+    {
+      "path": "config/tempusui/music/sky_tower_remix_v_ii_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/sky_tower_remix_v_ii_glitchxcity.ogg",
+      "size": 5916286,
+      "md5": "402ddc13d60d830cc747f54a623a6cb0"
+    },
+    {
+      "path": "config/tempusui/music/sneaktheme.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/sneaktheme.ogg",
+      "size": 1728229,
+      "md5": "64f40eed7c87e1606b16379e14559a5d"
+    },
+    {
+      "path": "config/tempusui/music/snowpoint_city_chill_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/snowpoint_city_chill_remix_glitchxcity.ogg",
+      "size": 3035469,
+      "md5": "e33e3fd35575067eaf3741af18caa3fb"
+    },
+    {
+      "path": "config/tempusui/music/snowpoint_city_chill_trap_cg5.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/snowpoint_city_chill_trap_cg5.ogg",
+      "size": 3237062,
+      "md5": "33ac7ab315a171947b2cdac2f99d6a75"
+    },
+    {
+      "path": "config/tempusui/music/snowpoint_city_remastered_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/snowpoint_city_remastered_zame.ogg",
+      "size": 4280094,
+      "md5": "8468aa9b15fa3ca95f457a34d07f455d"
+    },
+    {
+      "path": "config/tempusui/music/snowpoint_city_remix_mewmore.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/snowpoint_city_remix_mewmore.ogg",
+      "size": 5459662,
+      "md5": "dda45e314b77c55a7929e6277062f222"
+    },
+    {
+      "path": "config/tempusui/music/snowy_plains1.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/snowy_plains1.ogg",
+      "size": 3159430,
+      "md5": "922d726eec795943d9ac7f0a2f817cf4"
+    },
+    {
+      "path": "config/tempusui/music/spear_pillar_remastered_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/spear_pillar_remastered_zame.ogg",
+      "size": 3797770,
+      "md5": "5f5fbe98dbc0050c9c6e2f53e26d3ca9"
+    },
+    {
+      "path": "config/tempusui/music/spider_dance_orchestral_cover_sully_orchestration.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/spider_dance_orchestral_cover_sully_orchestration.ogg",
+      "size": 5239590,
+      "md5": "dd52728bbc2ab3792df0441c46fb6cd8"
+    },
+    {
+      "path": "config/tempusui/music/stayatyourhouse.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/stayatyourhouse.ogg",
+      "size": 3440782,
+      "md5": "61a3e3d2c31fb85602297c7f3a2ac0af"
+    },
+    {
+      "path": "config/tempusui/music/surf_r_s_remix_mewmore.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/surf_r_s_remix_mewmore.ogg",
+      "size": 4808358,
+      "md5": "85eed1655db0e44265b60b9dd7b01506"
+    },
+    {
+      "path": "config/tempusui/music/surf_theme_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/surf_theme_remix_glitchxcity.ogg",
+      "size": 5184020,
+      "md5": "dfc7c30a753b844caf18650a4b1f7f31"
+    },
+    {
+      "path": "config/tempusui/music/surfing_theme_gsc_pokeremixstudio.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/surfing_theme_gsc_pokeremixstudio.ogg",
+      "size": 4851473,
+      "md5": "60f8de4e2d65ffb00cae14968acd3100"
+    },
+    {
+      "path": "config/tempusui/music/swsh_gym_leader_battle_hi_tech_remix_the_musical_ghost.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/swsh_gym_leader_battle_hi_tech_remix_the_musical_ghost.ogg",
+      "size": 4434145,
+      "md5": "f6a7b0d37e09a274bba8df66cda0d9ae"
+    },
+    {
+      "path": "config/tempusui/music/team_rocket_hideout_deep_house_gamechops.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/team_rocket_hideout_deep_house_gamechops.ogg",
+      "size": 4049803,
+      "md5": "ac7f91b2c51807bb6dc006f86c555e3b"
+    },
+    {
+      "path": "config/tempusui/music/team_rocket_hideout_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/team_rocket_hideout_remix_glitchxcity.ogg",
+      "size": 4711410,
+      "md5": "b7a4cb6d4beb367f7f193589e850c0b0"
+    },
+    {
+      "path": "config/tempusui/music/the-arc-nothing-at-all.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/the-arc-nothing-at-all.ogg",
+      "size": 3469506,
+      "md5": "c3bb4e2f4508d73809c7b6cf1331ae74"
+    },
+    {
+      "path": "config/tempusui/music/the_death_that_i_deservioli_metal_cover_richaadeb.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/the_death_that_i_deservioli_metal_cover_richaadeb.ogg",
+      "size": 3537005,
+      "md5": "467cc63d7fb00cc30ed3ef5eb7d01a09"
+    },
+    {
+      "path": "config/tempusui/music/trainer_battle_surf_rock_cover_130grit_sound_studio.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/trainer_battle_surf_rock_cover_130grit_sound_studio.ogg",
+      "size": 5590822,
+      "md5": "b99751a89fbf309dffef004d8f50e32e"
+    },
+    {
+      "path": "config/tempusui/music/trainer_red_epic_remix_djthefishhead.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/trainer_red_epic_remix_djthefishhead.ogg",
+      "size": 5361440,
+      "md5": "a09ee2c957b4978a4ef296ebb19a49e9"
+    },
+    {
+      "path": "config/tempusui/music/twinleaf_town_braxton_burks.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/twinleaf_town_braxton_burks.ogg",
+      "size": 5989041,
+      "md5": "c5e5f9eba0c10da4663617a435d68919"
+    },
+    {
+      "path": "config/tempusui/music/twinleaf_town_lofi_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/twinleaf_town_lofi_glitchxcity.ogg",
+      "size": 4205633,
+      "md5": "873a7ccfae68f7440a4db93b801f23cc"
+    },
+    {
+      "path": "config/tempusui/music/twinleaf_town_remix_mewmore.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/twinleaf_town_remix_mewmore.ogg",
+      "size": 3878691,
+      "md5": "6330086eefcfe1cc4740f7b4e27e00fd"
+    },
+    {
+      "path": "config/tempusui/music/umigawa1.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/umigawa1.ogg",
+      "size": 3975806,
+      "md5": "94bd1a104aed6250292b24a83a27b3d6"
+    },
+    {
+      "path": "config/tempusui/music/unity_archives.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/unity_archives.ogg",
+      "size": 3428682,
+      "md5": "39c87593db957c0f6d800c4c4c7546b5"
+    },
+    {
+      "path": "config/tempusui/music/unityacademy.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/unityacademy.ogg",
+      "size": 3397403,
+      "md5": "0b8d6285cc0e179595bdd638d0f4dbdc"
+    },
+    {
+      "path": "config/tempusui/music/unitycity1.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/unitycity1.ogg",
+      "size": 2528840,
+      "md5": "b48f63c31dbd9ba75e8acf287008e80b"
+    },
+    {
+      "path": "config/tempusui/music/unitycity1a.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/unitycity1a.ogg",
+      "size": 1914575,
+      "md5": "9ceb2db7e366d789b5f7db67a6960e3d"
+    },
+    {
+      "path": "config/tempusui/music/unitycity1b.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/unitycity1b.ogg",
+      "size": 2920202,
+      "md5": "fcf5bce7dcdc10bea8920f917a7d6a7b"
+    },
+    {
+      "path": "config/tempusui/music/unova_elite_4_remastered_zame.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/unova_elite_4_remastered_zame.ogg",
+      "size": 4908540,
+      "md5": "18c3d1f62f84d1cc24e4de2461b1a790"
+    },
+    {
+      "path": "config/tempusui/music/unova_trainer_arrangement_the_noble_demon.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/unova_trainer_arrangement_the_noble_demon.ogg",
+      "size": 4230166,
+      "md5": "4879786dae60a77f84a07133c2d51d7c"
+    },
+    {
+      "path": "config/tempusui/music/unova_wild_battle_orchestral_fl_remix.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/unova_wild_battle_orchestral_fl_remix.ogg",
+      "size": 3362105,
+      "md5": "f923adf24bf48b1a972746ec33510172"
+    },
+    {
+      "path": "config/tempusui/music/victory_road_champion_metal_toxicxeternity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/victory_road_champion_metal_toxicxeternity.ogg",
+      "size": 4479718,
+      "md5": "d06097ab6d78d09c82c696d4aa6cb21f"
+    },
+    {
+      "path": "config/tempusui/music/victory_road_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/victory_road_remix_glitchxcity.ogg",
+      "size": 4378760,
+      "md5": "27366762f6ae3e43663458107c507c20"
+    },
+    {
+      "path": "config/tempusui/music/viridian_forest_epic_orchestral_luigigigas.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/viridian_forest_epic_orchestral_luigigigas.ogg",
+      "size": 3824578,
+      "md5": "3ddda029197ee8da326e40a62128fa1d"
+    },
+    {
+      "path": "config/tempusui/music/viridian_forest_remix_glitchxcity.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/viridian_forest_remix_glitchxcity.ogg",
+      "size": 5104392,
+      "md5": "917f97ea0e56abe8aeeefa837a84c5fb"
+    },
+    {
+      "path": "config/tempusui/music/volo_s_theme_symphonic_metal_kieran_zane_roberts.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/volo_s_theme_symphonic_metal_kieran_zane_roberts.ogg",
+      "size": 5959124,
+      "md5": "74b412c5ab8610570937b9de6ee32fc5"
+    },
+    {
+      "path": "config/tempusui/music/vs_giratina_vanilluxepavilion.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/vs_giratina_vanilluxepavilion.ogg",
+      "size": 5768053,
+      "md5": "fdcb2b111da087ac0e5f77fd94de094c"
+    },
+    {
+      "path": "config/tempusui/music/vs_ho_oh_remix_kamex.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/vs_ho_oh_remix_kamex.ogg",
+      "size": 4278877,
+      "md5": "c55a01f3eb6f449fcb0567c53662107b"
+    },
+    {
+      "path": "config/tempusui/music/vs_klara_remix_vanilluxepavilion.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/vs_klara_remix_vanilluxepavilion.ogg",
+      "size": 4509888,
+      "md5": "2d5849e52a1a982303b004cc7583854e"
+    },
+    {
+      "path": "config/tempusui/music/vs_red_traditional_japanese_version_hyuman.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/vs_red_traditional_japanese_version_hyuman.ogg",
+      "size": 3364323,
+      "md5": "d85984b5092c38bc0a98708e0a54c404"
+    },
+    {
+      "path": "config/tempusui/music/vs_team_skull_plumeria_remix_vanilluxepavilion.ogg",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music/vs_team_skull_plumeria_remix_vanilluxepavilion.ogg",
+      "size": 4861812,
+      "md5": "6af1fa6c6176e02ed7cc0aaeeeb07985"
+    },
+    {
+      "path": "config/tempusui/music.json",
+      "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music.json",
+      "size": 68178,
+      "md5": "a80df18237c4c573f95718fa2915d139"
+    }
+  ]
+}

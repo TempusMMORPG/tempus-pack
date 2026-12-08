@@ -1,0 +1,7 @@
+coinToPlay: 1
+pokemonChance: 0.15
+scoreThresholds:
+  common: 3
+  uncommon: 4
+  rare: 6
+  ultra-rare: 12

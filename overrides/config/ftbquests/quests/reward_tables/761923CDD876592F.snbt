@@ -1,0 +1,18 @@
+{
+	icon: {
+		id: "cobblemon:poke_ball"
+	}
+	id: "761923CDD876592F"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{ id: "4DFD920D84DB46E3", item: { count: 1, id: "cobblemon:poke_ball" } }
+		{ id: "4106B2C5B14D3B47", item: { count: 1, id: "cobblemon:great_ball" } }
+		{ id: "5A11482454B1798C", item: { count: 1, id: "cobblemon:ultra_ball" } }
+		{ id: "39C3171B3894992E", item: { count: 1, id: "cobblemon:quick_ball" } }
+		{ id: "77FD7C397B8FD960", item: { count: 1, id: "cobblemon:safari_ball" } }
+		{ id: "150E91DA5330E6C5", item: { count: 1, id: "cobblemon:lure_ball" } }
+		{ id: "34D7B84B4DE82F28", item: { count: 1, id: "cobblemon:heavy_ball" } }
+	]
+	use_title: true
+}

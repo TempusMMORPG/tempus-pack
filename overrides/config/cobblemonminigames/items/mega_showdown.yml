@@ -1,0 +1,518 @@
+common:
+  items:
+    - id: "mega_showdown:bug_tera_shard"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:dark_tera_shard"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:dragon_tera_shard"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:electric_tera_shard"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:fairy_tera_shard"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:fighting_tera_shard"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:fire_tera_shard"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:flying_tera_shard"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:ghost_tera_shard"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:grass_tera_shard"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:ground_tera_shard"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:ice_tera_shard"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:normal_tera_shard"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:poison_tera_shard"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:psychic_tera_shard"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:rock_tera_shard"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:steel_tera_shard"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:water_tera_shard"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:stellar_tera_shard"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:max_honey"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:max_mushroom"
+      count: 1
+      weight: 1
+
+uncommon:
+  items:
+    - id: "mega_showdown:bug_tera_shard"
+      count: 10
+      weight: 1
+    - id: "mega_showdown:dark_tera_shard"
+      count: 10
+      weight: 1
+    - id: "mega_showdown:dragon_tera_shard"
+      count: 10
+      weight: 1
+    - id: "mega_showdown:electric_tera_shard"
+      count: 10
+      weight: 1
+    - id: "mega_showdown:fairy_tera_shard"
+      count: 10
+      weight: 1
+    - id: "mega_showdown:fighting_tera_shard"
+      count: 10
+      weight: 1
+    - id: "mega_showdown:fire_tera_shard"
+      count: 10
+      weight: 1
+    - id: "mega_showdown:flying_tera_shard"
+      count: 10
+      weight: 1
+    - id: "mega_showdown:ghost_tera_shard"
+      count: 10
+      weight: 1
+    - id: "mega_showdown:grass_tera_shard"
+      count: 10
+      weight: 1
+    - id: "mega_showdown:ground_tera_shard"
+      count: 10
+      weight: 1
+    - id: "mega_showdown:ice_tera_shard"
+      count: 10
+      weight: 1
+    - id: "mega_showdown:normal_tera_shard"
+      count: 10
+      weight: 1
+    - id: "mega_showdown:poison_tera_shard"
+      count: 10
+      weight: 1
+    - id: "mega_showdown:psychic_tera_shard"
+      count: 10
+      weight: 1
+    - id: "mega_showdown:rock_tera_shard"
+      count: 10
+      weight: 1
+    - id: "mega_showdown:steel_tera_shard"
+      count: 10
+      weight: 1
+    - id: "mega_showdown:water_tera_shard"
+      count: 10
+      weight: 1
+    - id: "mega_showdown:stellar_tera_shard"
+      count: 10
+      weight: 1
+    - id: "mega_showdown:max_honey"
+      count: 2
+      weight: 1
+    - id: "mega_showdown:max_mushroom"
+      count: 2
+      weight: 1
+    - id: "mega_showdown:mega_stone"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:sparkling_stone_light"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:sparkling_stone_dark"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:dynamax_candy"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:ash_cap"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:max_soup"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:sweet_max_soup"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:zygarde_core"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:zygarde_cell"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:keystone"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:wishing_star"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:blank_z"
+      count: 1
+      weight: 1
+
+rare:
+  items:
+    # Ogerpon masks
+    - id: "mega_showdown:wellspring_mask"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:cornerstone_mask"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:hearthflame_mask"
+      count: 1
+      weight: 1
+    # Reassembly unit
+    - id: "mega_showdown:reassembly_unit"
+      count: 1
+      weight: 1
+    # Oricorio nectars
+    - id: "mega_showdown:pink_nectar"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:purple_nectar"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:red_nectar"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:yellow_nectar"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:blue_orb"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:red_orb"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:rotom_fan"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:rotom_washing_machine"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:rotom_fridge"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:rotom_mow"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:rotom_oven"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:deoxys_meteorite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:dna_splicer"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:gracidea_flower"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:n_lunarizer"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:n_solarizer"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:reins_of_unity"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:reveal_glass"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:zygarde_cube"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:zygarde_core"
+      count: 5
+      weight: 1
+    - id: "mega_showdown:zygarde_cell"
+      minCount: 50
+      maxCount: 90
+      weight: 1
+    - id: "mega_showdown:rotom_catalogue"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:tera_orb"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:mega_bracelet"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:z_ring"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:rusted_shield"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:dynamax_band"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:prison_bottle"
+      count: 1
+      weight: 1
+
+ultra-rare:
+  items:
+    # Z-Crystals
+    - id: "mega_showdown:aloraichium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:decidium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:eevium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:fairium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:fightinium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:incinium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:kommonium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:lunalium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:lycanium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:marshadium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:mewnium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:mimikium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:pikanium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:pikashunium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:primarium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:snorlium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:solganium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:tapunium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:ultranecrozium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:waterium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:steelium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:rockium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:psychium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:poisonium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:normalium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:icium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:groundium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:grassium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:ghostium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:flyinium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:firium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:electrium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:dragonium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:darkinium_z"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:buginium_z"
+      count: 1
+      weight: 1
+    # Mega Stones
+    - id: "mega_showdown:absolite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:aerodactylite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:abomasite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:alakazite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:altarianite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:ampharosite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:audinite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:banettite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:beedrillite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:blastoisinite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:blazikenite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:cameruptite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:charizardite_y"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:charizardite_x"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:diancite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:galladite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:garchompite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:gardevoirite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:gengarite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:glalitite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:gyaradosite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:heracronite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:houndoominite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:kangaskhanite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:latiasite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:latiosite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:lopunnite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:lucarionite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:manectite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:mawilite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:medichamite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:metagrossite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:mewtwonite_y"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:mewtwonite_x"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:pidgeotite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:pinsirite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:sablenite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:salamencite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:scizorite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:sceptilite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:sharpedonite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:slowbronite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:steelixite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:swampertite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:tyranitarite"
+      count: 1
+      weight: 1
+    - id: "mega_showdown:venusaurite"
+      count: 1
+      weight: 1

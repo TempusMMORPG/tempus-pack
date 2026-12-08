@@ -1,0 +1,154 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_3"
+	group: "12E3A2CF704A217C"
+	hide_quest_until_deps_complete: true
+	id: "6D19ECB46B7655B1"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["49F63BA3027DA553"]
+			id: "5E71528E150E9FF4"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "1A634AC2F160424F"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["5E71528E150E9FF4"]
+			id: "1FDB5E799B35FD85"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "46D4832E738EAE41"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["1FDB5E799B35FD85"]
+			id: "0645C0AD6908A490"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "688F3FA107A60EE4"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: -1.5d
+		}
+		{
+			id: "20A3FD55607DCEAD"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "533EF0E809F4E3DA"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["20A3FD55607DCEAD"]
+			id: "761AE451B6F25782"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "27117840E01DAC02"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["761AE451B6F25782"]
+			id: "2E92ADC94CB8EF2A"
+			tasks: [{
+				icon: {
+					id: "supplementaries:globe"
+				}
+				id: "326EA71B687305CD"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["2E92ADC94CB8EF2A"]
+			id: "0398A9E7605BFC87"
+			tasks: [{
+				icon: {
+					id: "supplementaries:globe"
+				}
+				id: "3E248A591EF00106"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0398A9E7605BFC87"]
+			id: "65F39F953638B231"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "548A4912B74FD41C"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["65F39F953638B231"]
+			id: "29ADF204C124BAC8"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "2232289A4B29BAF6"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["29ADF204C124BAC8"]
+			id: "2D7E9483C649E231"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "1A7975FED8A7BC19"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["2D7E9483C649E231"]
+			id: "00C6C52681CB368E"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "71BE29907F01ECB4"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 11.0d
+		}
+	]
+}

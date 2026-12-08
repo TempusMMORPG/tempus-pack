@@ -1,0 +1,17 @@
+{
+	icon: {
+		id: "cobblemon:pokedex_red"
+	}
+	id: "1E600623B1821357"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{ id: "3E61302DEA69A8F8", item: { count: 1, id: "cobblemon:pokedex_yellow" } }
+		{ id: "46406F76EE6B0C48", item: { count: 1, id: "cobblemon:pokedex_green" } }
+		{ id: "2C2D0C5A0123C75F", item: { count: 1, id: "cobblemon:pokedex_blue" } }
+		{ id: "34522E182A677D62", item: { count: 1, id: "cobblemon:pokedex_pink" } }
+		{ id: "37F5C2AB05B9ABE7", item: { count: 1, id: "cobblemon:pokedex_black" } }
+		{ id: "637ABDEC7198EF55", item: { count: 1, id: "cobblemon:pokedex_white" } }
+		{ id: "27F686796F757B44", item: { count: 1, id: "cobblemon:pokedex_red" } }
+	]
+}

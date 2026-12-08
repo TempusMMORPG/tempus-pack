@@ -1,0 +1,13 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "achievements"
+	group: "3AD77444B29AA39C"
+	icon: {
+		id: "yuushya:small_poster_1"
+	}
+	id: "198165FE3A048EA5"
+	order_index: 1
+	quest_links: [ ]
+	quests: [ ]
+}

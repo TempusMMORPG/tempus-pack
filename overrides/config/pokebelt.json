@@ -1,0 +1,9 @@
+{
+  "guiTheme": "DYNAMIC",
+  "catchCardPosition": "BOTTOM",
+  "minSlots": 4,
+  "maxSlots": 10,
+  "catchMilestoneStep": 10,
+  "beltOffsetX": 0,
+  "beltOffsetY": 0
+}

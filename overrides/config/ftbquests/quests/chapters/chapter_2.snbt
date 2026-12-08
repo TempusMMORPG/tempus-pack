@@ -1,0 +1,155 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_2"
+	group: "12E3A2CF704A217C"
+	hide_quest_until_deps_complete: true
+	id: "0432673519D93B4B"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0FBBF583EE946F53"]
+			icon: {
+				id: "yuushya:ctm_alert_0"
+			}
+			id: "4859F624CD9E4298"
+			tasks: [{
+				id: "100BB7B6076805B4"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4859F624CD9E4298"]
+			id: "53DC3CA605916B36"
+			tasks: [{
+				consume_items: true
+				count: 5L
+				id: "6E5B199206EB6B81"
+				item: { components: { "minecraft:custom_name": "{\"color\":\"aqua\",\"italic\":false,\"text\":\"Book Page\"}", "minecraft:lore": [ "{\"color\":\"gold\",\"italic\":false,\"text\":\"--<Quest Item>--\"}", "{\"italic\":false,\"text\":\"A missing page of an Ancient Tome, stolen by the Regalis\"}" ] }, count: 1, id: "minecraft:paper" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["388F89F300513468"]
+			id: "6CC2EE32C134F1CC"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "707492869CC4B785"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["53DC3CA605916B36"]
+			icon: {
+				id: "yuushya:ctm_alert_0"
+			}
+			id: "388F89F300513468"
+			tasks: [{
+				id: "56026C14860EF3AC"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["6CC2EE32C134F1CC"]
+			id: "564B34804AB6AFA2"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "73B5255674ED593A"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["564B34804AB6AFA2"]
+			id: "4B7C18AEFBA572D9"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "2DFB4F67B29B9C5D"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 10.0d
+		}
+		{
+			dependencies: ["4B7C18AEFBA572D9"]
+			id: "2072C2735911C748"
+			tasks: [{
+				icon: {
+					id: "supplementaries:globe"
+				}
+				id: "4DAF3798C5D57F08"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["2072C2735911C748"]
+			id: "4BDEA978D228D5B5"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "6C6C31929642C632"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 13.0d
+		}
+		{
+			id: "5A5AE53DD98DDB8A"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "3394ACE4D7F616F4"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["5A5AE53DD98DDB8A"]
+			id: "0F1569AF03584D54"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "05892AC7A007C8F0"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["0F1569AF03584D54"]
+			id: "49F63BA3027DA553"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "31084AC291C97BED"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 19.0d
+		}
+	]
+}

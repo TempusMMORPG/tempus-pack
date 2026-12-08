@@ -1,0 +1,523 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "badge_case"
+	group: "3AD77444B29AA39C"
+	icon: {
+		id: "cobblemon:display_case"
+	}
+	id: "2E38DD53DBE7DE8F"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "39D3A92E822C1C53"
+			tasks: [{
+				icon: {
+					id: "cobblemon:sharp_beak"
+				}
+				id: "161061A67335DFB6"
+				type: "custom"
+			}]
+			x: 2.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["39D3A92E822C1C53"]
+			id: "3EDA5E4EDD99A2AF"
+			size: 1.5d
+			tasks: [{
+				id: "364963E7783CB1C3"
+				type: "custom"
+			}]
+			x: 2.0d
+			y: -3.5d
+		}
+		{
+			id: "2D95D76BF0415047"
+			tasks: [{
+				icon: {
+					id: "cobblemon:silk_scarf"
+				}
+				id: "4E748D8384A54175"
+				type: "custom"
+			}]
+			x: 5.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2D95D76BF0415047"]
+			id: "33D53951E5FE2D36"
+			size: 1.5d
+			tasks: [{
+				id: "7410276754F362CC"
+				type: "custom"
+			}]
+			x: 5.0d
+			y: -3.5d
+		}
+		{
+			id: "281138A492566E79"
+			tasks: [{
+				icon: {
+					id: "cobblemon:silver_powder"
+				}
+				id: "0B1CFD27334F8EA3"
+				type: "custom"
+			}]
+			x: 8.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["281138A492566E79"]
+			id: "71DDBAB873B54BFB"
+			size: 1.5d
+			tasks: [{
+				id: "2E440E01340B883E"
+				type: "custom"
+			}]
+			x: 8.0d
+			y: -3.5d
+		}
+		{
+			id: "5795BB10807AF109"
+			tasks: [{
+				icon: {
+					id: "cobblemon:hard_stone"
+				}
+				id: "38494B3C228608C6"
+				type: "custom"
+			}]
+			x: 11.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["5795BB10807AF109"]
+			id: "4DBCCC50DA829625"
+			size: 1.5d
+			tasks: [{
+				id: "0566C146ACF36A59"
+				type: "custom"
+			}]
+			x: 11.0d
+			y: -3.5d
+		}
+		{
+			id: "6FB5C5B9D8637D45"
+			tasks: [{
+				icon: {
+					id: "cobblemon:never_melt_ice"
+				}
+				id: "0989E069D61D8207"
+				type: "custom"
+			}]
+			x: 14.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["6FB5C5B9D8637D45"]
+			id: "3DF2A63E870574A0"
+			size: 1.5d
+			tasks: [{
+				id: "586C2A6185C902E1"
+				type: "custom"
+			}]
+			x: 14.0d
+			y: -3.5d
+		}
+		{
+			id: "56D8A5EE77CE1148"
+			tasks: [{
+				icon: {
+					id: "cobblemon:poison_barb"
+				}
+				id: "71FFBB57A554942D"
+				type: "custom"
+			}]
+			x: 17.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["56D8A5EE77CE1148"]
+			id: "696AC579AED0169A"
+			size: 1.5d
+			tasks: [{
+				id: "5807C0812C83F03A"
+				type: "custom"
+			}]
+			x: 17.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0CB7CDB0E44789F8"]
+			id: "72DD28E9C2176464"
+			size: 1.5d
+			tasks: [{
+				id: "161DC1BDC3E80375"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			id: "0CB7CDB0E44789F8"
+			tasks: [{
+				icon: {
+					id: "cobblemon:spell_tag"
+				}
+				id: "1C825AA53C2672F0"
+				type: "custom"
+			}]
+			x: -2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["508416DCD9956C1F"]
+			id: "6961B057514BCFB2"
+			size: 1.5d
+			tasks: [{
+				id: "628AAF45378E8E6E"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			id: "508416DCD9956C1F"
+			tasks: [{
+				icon: {
+					id: "cobblemon:charcoal_stick"
+				}
+				id: "4CC8D8BAE01A3BE3"
+				type: "custom"
+			}]
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["77F07FAAEC94B2FC"]
+			id: "2067D6C82741B3FF"
+			size: 1.5d
+			tasks: [{
+				id: "5B324881EBFCA653"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 5.5d
+		}
+		{
+			id: "77F07FAAEC94B2FC"
+			tasks: [{
+				icon: {
+					id: "cobblemon:mystic_water"
+				}
+				id: "5249D62EA040D9A2"
+				type: "custom"
+			}]
+			x: -2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["7D35E9D269291C53"]
+			id: "2EDEB3FDEC0A29FE"
+			size: 1.5d
+			tasks: [{
+				id: "06ABBFF9F13D371A"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 8.5d
+		}
+		{
+			id: "7D35E9D269291C53"
+			tasks: [{
+				icon: {
+					id: "cobblemon:dragon_fang"
+				}
+				id: "70026080763D8961"
+				type: "custom"
+			}]
+			x: -2.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["4BD48CE34247BA0D"]
+			id: "78056CBF7F0061B8"
+			size: 1.5d
+			tasks: [{
+				id: "4ECCEAA90099D426"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 11.5d
+		}
+		{
+			id: "4BD48CE34247BA0D"
+			tasks: [{
+				icon: {
+					id: "cobblemon:twisted_spoon"
+				}
+				id: "07E6B01841A48411"
+				type: "custom"
+			}]
+			x: -2.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["6B30A2289BB33B92"]
+			id: "659658670E29FDE0"
+			size: 1.5d
+			tasks: [{
+				id: "77AE9470A207EAAB"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: 14.5d
+		}
+		{
+			id: "6B30A2289BB33B92"
+			tasks: [{
+				icon: {
+					id: "cobblemon:black_glasses"
+				}
+				id: "06E7921392926ABF"
+				type: "custom"
+			}]
+			x: -2.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["500A438C794F2E21"]
+			id: "32BA5C3A2BC3CC33"
+			size: 1.5d
+			tasks: [{
+				id: "269E93342EEF2857"
+				type: "custom"
+			}]
+			x: 19.0d
+			y: -0.5d
+		}
+		{
+			id: "500A438C794F2E21"
+			tasks: [{
+				icon: {
+					id: "cobblemon:magnet"
+				}
+				id: "05E2769DC4704DD6"
+				type: "custom"
+			}]
+			x: 21.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["49723A0E461CCDF0"]
+			id: "2431475FCD1A983A"
+			size: 1.5d
+			tasks: [{
+				id: "59ECE49869974365"
+				type: "custom"
+			}]
+			x: 19.0d
+			y: 2.5d
+		}
+		{
+			id: "49723A0E461CCDF0"
+			tasks: [{
+				icon: {
+					id: "cobblemon:black_belt"
+				}
+				id: "72E0F7EDE474856F"
+				type: "custom"
+			}]
+			x: 21.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["3BE6EF52CC90B84E"]
+			id: "51DD37E09AF5FCB1"
+			size: 1.5d
+			tasks: [{
+				id: "3CDE69BF451E2816"
+				type: "custom"
+			}]
+			x: 19.0d
+			y: 5.5d
+		}
+		{
+			id: "3BE6EF52CC90B84E"
+			tasks: [{
+				icon: {
+					id: "cobblemon:soft_sand"
+				}
+				id: "68DD26AB5D1D22B2"
+				type: "custom"
+			}]
+			x: 21.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["14070BD89FF28B14"]
+			id: "7FA9FC61E2A1AF40"
+			size: 1.5d
+			tasks: [{
+				id: "48D28E778D1871B9"
+				type: "custom"
+			}]
+			x: 19.0d
+			y: 8.5d
+		}
+		{
+			id: "14070BD89FF28B14"
+			tasks: [{
+				icon: {
+					id: "cobblemon:metal_coat"
+				}
+				id: "2A6364AFA4686547"
+				type: "custom"
+			}]
+			x: 21.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["712CBC20725A9817"]
+			id: "34B00FE8A0ADEF4B"
+			size: 1.5d
+			tasks: [{
+				id: "0E9071419352F1C0"
+				type: "custom"
+			}]
+			x: 19.0d
+			y: 11.5d
+		}
+		{
+			id: "712CBC20725A9817"
+			tasks: [{
+				icon: {
+					id: "cobblemon:fairy_feather"
+				}
+				id: "174F0F58B3DDE3FE"
+				type: "custom"
+			}]
+			x: 21.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["768C2180C0695DD5"]
+			id: "3EE9BA2152147925"
+			size: 1.5d
+			tasks: [{
+				id: "7DA8E4AFED99061C"
+				type: "custom"
+			}]
+			x: 19.0d
+			y: 14.5d
+		}
+		{
+			id: "768C2180C0695DD5"
+			tasks: [{
+				icon: {
+					id: "cobblemon:miracle_seed"
+				}
+				id: "4565CB56AE16DF45"
+				type: "custom"
+			}]
+			x: 21.0d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"71DDBAB873B54BFB"
+				"659658670E29FDE0"
+				"2EDEB3FDEC0A29FE"
+				"34B00FE8A0ADEF4B"
+				"2431475FCD1A983A"
+				"6961B057514BCFB2"
+				"32BA5C3A2BC3CC33"
+				"3EE9BA2152147925"
+				"51DD37E09AF5FCB1"
+				"3DF2A63E870574A0"
+				"696AC579AED0169A"
+				"78056CBF7F0061B8"
+				"7FA9FC61E2A1AF40"
+				"2067D6C82741B3FF"
+				"4DBCCC50DA829625"
+				"3EDA5E4EDD99A2AF"
+				"33D53951E5FE2D36"
+				"72DD28E9C2176464"
+			]
+			id: "7420AA2ABF8E2FA9"
+			size: 3.0d
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "5FD364D98E67B64C"
+				type: "custom"
+			}]
+			x: 9.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7420AA2ABF8E2FA9"]
+			id: "4F89453AE78ADF55"
+			size: 1.5d
+			tasks: [{
+				id: "5BEE221CA4947574"
+				type: "custom"
+			}]
+			x: 9.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["4F89453AE78ADF55"]
+			id: "7248947BB846A115"
+			size: 1.5d
+			tasks: [{
+				id: "2A41A6B93F8F2FF9"
+				type: "custom"
+			}]
+			x: 9.5d
+			y: 10.5d
+		}
+		{
+			dependencies: ["7248947BB846A115"]
+			id: "24C39DBE2E3D179C"
+			size: 1.5d
+			tasks: [{
+				id: "571F4ED667333AB7"
+				type: "custom"
+			}]
+			x: 9.5d
+			y: 13.5d
+		}
+		{
+			dependencies: ["24C39DBE2E3D179C"]
+			id: "4B44092A27614D4B"
+			size: 1.5d
+			tasks: [{
+				id: "5F31A005B1289FCD"
+				type: "custom"
+			}]
+			x: 9.5d
+			y: 16.5d
+		}
+		{
+			dependencies: ["4B44092A27614D4B"]
+			icon: {
+				components: {
+					"ftbquests:missing_item": "tmcraft:star_catastropika"
+				}
+				id: "ftbquests:missing_item"
+			}
+			icon_scale: 1.5d
+			id: "5CD05BA6D8109863"
+			size: 6.0d
+			tasks: [{
+				id: "1E323AAF60B7897C"
+				type: "custom"
+			}]
+			x: 9.36d
+			y: 24.0d
+		}
+	]
+}

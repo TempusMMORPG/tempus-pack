@@ -1,0 +1,21 @@
+architectury = true
+chunks = true
+base = true
+quests = true
+teams = true
+ultimine = false
+backups = false
+polyLib = false
+
+[versions]
+architecturyVersion = "5786326"
+chunksVersion = "7157144"
+baseVersion = "7420411"
+questsVersion = "7429015"
+teamsVersion = "7369020"
+ultimineVersion = "7188393"
+backupsVersion = "5501350"
+polyLibVersion = "7140476"
+
+[customMods]
+mods = ["cobblemon_quests-reloaded|Cobblemon Quests Reloaded|https://modrinth.com/mod/cobblemon-quest-reloaded/version/DLniTKDx", "ftbfiltersystem|FTB Filter System|https://www.curseforge.com/minecraft/mc-mods/ftb-filter-system/download/7429010"]

@@ -1,0 +1,7 @@
+{
+  "particleAmount": "DEFAULT",
+  "shaderPackEffectQuality": "HIGH",
+  "soundEnabled": true,
+  "letterboxEnabled": true,
+  "loadingStatusEnabled": true
+}

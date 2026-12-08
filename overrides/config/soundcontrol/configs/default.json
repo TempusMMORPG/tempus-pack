@@ -1,0 +1,35 @@
+{
+  "name": "default",
+  "sounds": {
+    "cobblemon:battle.pvw.default": {
+      "volume": 1.0,
+      "muted": true,
+      "favorite": true
+    },
+    "cobblemon:battle.pvn.default": {
+      "volume": 1.0,
+      "muted": true,
+      "favorite": true
+    },
+    "cobblemon:battle.pvp.default": {
+      "volume": 1.0,
+      "muted": true,
+      "favorite": true
+    },
+    "minecraft:ui.toast.in": {
+      "volume": 1.0,
+      "muted": true,
+      "favorite": true
+    },
+    "minecraft:ui.toast.out": {
+      "volume": 1.0,
+      "muted": true,
+      "favorite": true
+    },
+    "minecraft:ui.toast.challenge_complete": {
+      "volume": 1.0,
+      "muted": true,
+      "favorite": true
+    }
+  }
+}

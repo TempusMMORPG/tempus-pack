@@ -1,0 +1,1100 @@
+{
+  "minimumMovementPerTick": 0.045,
+  "maximumTrackedDistancePerTick": 6.0,
+  "trainingMilestoneBase": 400.0,
+  "trainingMilestoneStep": 20.0,
+  "staminaMilestoneBase": 500.0,
+  "staminaMilestoneStep": 20.0,
+  "distanceTierThresholds": [
+    1000.0,
+    5000.0,
+    15000.0,
+    30000.0
+  ],
+  "relayMilestoneStart": 20000.0,
+  "relayMilestoneStep": 20000.0,
+  "commonDropChance": 0.9,
+  "uncommonDropChance": 0.35,
+  "rareDropChance": 0.05,
+  "commonLoot": [
+    {
+      "itemId": "cobblemon:poke_ball",
+      "weight": 10,
+      "min": 2,
+      "max": 5,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:great_ball",
+      "weight": 7,
+      "min": 1,
+      "max": 3,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:potion",
+      "weight": 6,
+      "min": 1,
+      "max": 2,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:antidote",
+      "weight": 4,
+      "min": 1,
+      "max": 2,
+      "enchanted": false
+    },
+    {
+      "itemId": "minecraft:iron_ingot",
+      "weight": 8,
+      "min": 2,
+      "max": 5,
+      "enchanted": false
+    },
+    {
+      "itemId": "minecraft:coal",
+      "weight": 8,
+      "min": 4,
+      "max": 10,
+      "enchanted": false
+    },
+    {
+      "itemId": "minecraft:bread",
+      "weight": 6,
+      "min": 2,
+      "max": 5,
+      "enchanted": false
+    },
+    {
+      "itemId": "minecraft:cooked_beef",
+      "weight": 6,
+      "min": 2,
+      "max": 4,
+      "enchanted": false
+    },
+    {
+      "itemId": "minecraft:arrow",
+      "weight": 5,
+      "min": 8,
+      "max": 16,
+      "enchanted": false
+    },
+    {
+      "itemId": "minecraft:redstone",
+      "weight": 5,
+      "min": 4,
+      "max": 8,
+      "enchanted": false
+    },
+    {
+      "itemId": "minecraft:lapis_lazuli",
+      "weight": 4,
+      "min": 3,
+      "max": 6,
+      "enchanted": false
+    },
+    {
+      "itemId": "minecraft:string",
+      "weight": 4,
+      "min": 4,
+      "max": 8,
+      "enchanted": false
+    }
+  ],
+  "uncommonLoot": [
+    {
+      "itemId": "cobblemon:ultra_ball",
+      "weight": 8,
+      "min": 2,
+      "max": 4,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:super_potion",
+      "weight": 6,
+      "min": 1,
+      "max": 2,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:revive",
+      "weight": 5,
+      "min": 1,
+      "max": 1,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:exp_candy_m",
+      "weight": 5,
+      "min": 1,
+      "max": 2,
+      "enchanted": false
+    },
+    {
+      "itemId": "minecraft:gold_ingot",
+      "weight": 7,
+      "min": 2,
+      "max": 5,
+      "enchanted": false
+    },
+    {
+      "itemId": "minecraft:diamond",
+      "weight": 4,
+      "min": 1,
+      "max": 2,
+      "enchanted": false
+    },
+    {
+      "itemId": "minecraft:emerald",
+      "weight": 5,
+      "min": 1,
+      "max": 4,
+      "enchanted": false
+    },
+    {
+      "itemId": "minecraft:experience_bottle",
+      "weight": 6,
+      "min": 3,
+      "max": 8,
+      "enchanted": false
+    },
+    {
+      "itemId": "minecraft:iron_pickaxe",
+      "weight": 3,
+      "min": 1,
+      "max": 1,
+      "enchanted": true
+    },
+    {
+      "itemId": "minecraft:iron_sword",
+      "weight": 3,
+      "min": 1,
+      "max": 1,
+      "enchanted": true
+    },
+    {
+      "itemId": "minecraft:golden_apple",
+      "weight": 3,
+      "min": 1,
+      "max": 2,
+      "enchanted": false
+    }
+  ],
+  "rareLoot": [
+    {
+      "itemId": "cobblemon:rare_candy",
+      "weight": 8,
+      "min": 1,
+      "max": 2,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:quick_ball",
+      "weight": 6,
+      "min": 2,
+      "max": 4,
+      "enchanted": false
+    },
+    {
+      "itemId": "ridetraining:riding_upgrade",
+      "weight": 6,
+      "min": 1,
+      "max": 1,
+      "enchanted": false
+    },
+    {
+      "itemId": "ridetraining:stamina_berry",
+      "weight": 6,
+      "min": 1,
+      "max": 1,
+      "enchanted": false
+    },
+    {
+      "itemId": "minecraft:diamond_block",
+      "weight": 3,
+      "min": 1,
+      "max": 1,
+      "enchanted": false
+    },
+    {
+      "itemId": "minecraft:netherite_scrap",
+      "weight": 2,
+      "min": 1,
+      "max": 2,
+      "enchanted": false
+    },
+    {
+      "itemId": "minecraft:diamond_pickaxe",
+      "weight": 3,
+      "min": 1,
+      "max": 1,
+      "enchanted": true
+    },
+    {
+      "itemId": "minecraft:diamond_sword",
+      "weight": 3,
+      "min": 1,
+      "max": 1,
+      "enchanted": true
+    },
+    {
+      "itemId": "minecraft:enchanted_golden_apple",
+      "weight": 2,
+      "min": 1,
+      "max": 1,
+      "enchanted": false
+    },
+    {
+      "itemId": "minecraft:enchanted_book",
+      "weight": 4,
+      "min": 1,
+      "max": 1,
+      "enchanted": true
+    }
+  ],
+  "dailyQuestRewardPool": [
+    {
+      "itemId": "ridetraining:riding_upgrade",
+      "weight": 12,
+      "min": 1,
+      "max": 1,
+      "enchanted": false
+    },
+    {
+      "itemId": "ridetraining:stamina_berry",
+      "weight": 12,
+      "min": 1,
+      "max": 1,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:exp_candy_m",
+      "weight": 14,
+      "min": 8,
+      "max": 8,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:fire_stone",
+      "weight": 2,
+      "min": 1,
+      "max": 1,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:water_stone",
+      "weight": 2,
+      "min": 1,
+      "max": 1,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:thunder_stone",
+      "weight": 2,
+      "min": 1,
+      "max": 1,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:leaf_stone",
+      "weight": 2,
+      "min": 1,
+      "max": 1,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:moon_stone",
+      "weight": 2,
+      "min": 1,
+      "max": 1,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:sun_stone",
+      "weight": 2,
+      "min": 1,
+      "max": 1,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:shiny_stone",
+      "weight": 2,
+      "min": 1,
+      "max": 1,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:dusk_stone",
+      "weight": 2,
+      "min": 1,
+      "max": 1,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:dawn_stone",
+      "weight": 2,
+      "min": 1,
+      "max": 1,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:tumblestone",
+      "weight": 2,
+      "min": 1,
+      "max": 1,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:black_tumblestone",
+      "weight": 2,
+      "min": 1,
+      "max": 1,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:sky_tumblestone",
+      "weight": 2,
+      "min": 1,
+      "max": 1,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:health_feather",
+      "weight": 2,
+      "min": 2,
+      "max": 2,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:muscle_feather",
+      "weight": 2,
+      "min": 2,
+      "max": 2,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:resist_feather",
+      "weight": 2,
+      "min": 2,
+      "max": 2,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:genius_feather",
+      "weight": 2,
+      "min": 2,
+      "max": 2,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:clever_feather",
+      "weight": 2,
+      "min": 2,
+      "max": 2,
+      "enchanted": false
+    },
+    {
+      "itemId": "cobblemon:swift_feather",
+      "weight": 2,
+      "min": 2,
+      "max": 2,
+      "enchanted": false
+    }
+  ],
+  "consecutiveTicksPerStreakStep": 600,
+  "streakMultiplierPerStep": 0.1,
+  "maximumStreakMultiplierBonus": 0.4,
+  "berryProgressFraction": 0.45,
+  "friendshipStaminaSpeedFraction": 0.333,
+  "friendshipBonusTrainingLevel": 20,
+  "friendshipBonusDistancePerPoint": 600.0,
+  "trainingEnabled": true,
+  "enableLevelUpSound": true,
+  "enableLevelUpParticles": true,
+  "enableMasteryAura": true,
+  "ridingXpMultiplier": 1.0,
+  "berryXpMultiplier": 1.0,
+  "airStaminaBerryOverflowBoost": 0.025,
+  "landStaminaBerryOverflowBoost": 0.02,
+  "liquidStaminaBerryOverflowBoost": 0.025,
+  "normalTrainingStaminaBoost": 0.03,
+  "maxStaminaSeconds": 300.0,
+  "enableDailyQuests": true,
+  "dailyQuestTargetMultiplier": 1.0,
+  "enableMasterBallRewards": true,
+  "speciesOverrides": {},
+  "achievementRewards": {
+    "dist_air_1": [
+      {
+        "itemId": "ridetraining:riding_upgrade",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:poke_ball",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:exp_candy_l",
+        "count": 3
+      }
+    ],
+    "dist_land_1": [
+      {
+        "itemId": "ridetraining:riding_upgrade",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:poke_ball",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:exp_candy_l",
+        "count": 3
+      }
+    ],
+    "dist_liquid_1": [
+      {
+        "itemId": "ridetraining:riding_upgrade",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:poke_ball",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:exp_candy_l",
+        "count": 3
+      }
+    ],
+    "dist_air_2": [
+      {
+        "itemId": "ridetraining:riding_upgrade",
+        "count": 1
+      },
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:great_ball",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:exp_candy_l",
+        "count": 5
+      },
+      {
+        "itemId": "cobblemon:helix_fossil",
+        "count": 1
+      }
+    ],
+    "dist_land_2": [
+      {
+        "itemId": "ridetraining:riding_upgrade",
+        "count": 1
+      },
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:great_ball",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:exp_candy_l",
+        "count": 5
+      },
+      {
+        "itemId": "cobblemon:helix_fossil",
+        "count": 1
+      }
+    ],
+    "dist_liquid_2": [
+      {
+        "itemId": "ridetraining:riding_upgrade",
+        "count": 1
+      },
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:great_ball",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:exp_candy_l",
+        "count": 5
+      },
+      {
+        "itemId": "cobblemon:helix_fossil",
+        "count": 1
+      }
+    ],
+    "dist_air_3": [
+      {
+        "itemId": "ridetraining:riding_upgrade",
+        "count": 2
+      },
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:ultra_ball",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:exp_candy_xl",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:power_herb",
+        "count": 1
+      }
+    ],
+    "dist_land_3": [
+      {
+        "itemId": "ridetraining:riding_upgrade",
+        "count": 2
+      },
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:ultra_ball",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:exp_candy_xl",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:power_herb",
+        "count": 1
+      }
+    ],
+    "dist_liquid_3": [
+      {
+        "itemId": "ridetraining:riding_upgrade",
+        "count": 2
+      },
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:ultra_ball",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:exp_candy_xl",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:power_herb",
+        "count": 1
+      }
+    ],
+    "dist_air_4": [
+      {
+        "itemId": "ridetraining:riding_upgrade",
+        "count": 3
+      },
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:ultra_ball",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:exp_candy_xl",
+        "count": 4
+      },
+      {
+        "itemId": "cobblemon:carbos",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:smart_candy",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:technical_machine",
+        "count": 1
+      }
+    ],
+    "dist_land_4": [
+      {
+        "itemId": "ridetraining:riding_upgrade",
+        "count": 3
+      },
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:ultra_ball",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:exp_candy_xl",
+        "count": 4
+      },
+      {
+        "itemId": "cobblemon:protein",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:mighty_candy",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:technical_machine",
+        "count": 1
+      }
+    ],
+    "dist_liquid_4": [
+      {
+        "itemId": "ridetraining:riding_upgrade",
+        "count": 3
+      },
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:ultra_ball",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:exp_candy_xl",
+        "count": 4
+      },
+      {
+        "itemId": "cobblemon:calcium",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:tough_candy",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:technical_machine",
+        "count": 1
+      }
+    ],
+    "train_lv_10": [
+      {
+        "itemId": "ridetraining:riding_upgrade",
+        "count": 1
+      },
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:rare_candy",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:exp_candy_l",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:white_mint_leaf",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:technical_machine",
+        "count": 1
+      }
+    ],
+    "train_lv_20": [
+      {
+        "itemId": "ridetraining:riding_upgrade",
+        "count": 1
+      },
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:rare_candy",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:exp_candy_l",
+        "count": 5
+      },
+      {
+        "itemId": "cobblemon:health_mochi",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:technical_machine",
+        "count": 1
+      }
+    ],
+    "train_lv_30": [
+      {
+        "itemId": "ridetraining:riding_upgrade",
+        "count": 2
+      },
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:rare_candy",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:exp_candy_xl",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:power_herb",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:technical_machine",
+        "count": 1
+      }
+    ],
+    "train_lv_35": [
+      {
+        "itemId": "ridetraining:riding_upgrade",
+        "count": 5
+      },
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:rare_candy",
+        "count": 5
+      },
+      {
+        "itemId": "cobblemon:exp_candy_xl",
+        "count": 4
+      },
+      {
+        "itemId": "cobblemon:protein",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:quick_candy",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:technical_machine",
+        "count": 1
+      }
+    ],
+    "stam_lv_5": [
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:poke_ball",
+        "count": 5
+      },
+      {
+        "itemId": "cobblemon:rare_candy",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:exp_candy_l",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:white_mint_leaf",
+        "count": 2
+      }
+    ],
+    "stam_lv_10": [
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:great_ball",
+        "count": 5
+      },
+      {
+        "itemId": "cobblemon:rare_candy",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:exp_candy_l",
+        "count": 5
+      },
+      {
+        "itemId": "cobblemon:health_mochi",
+        "count": 2
+      }
+    ],
+    "stam_lv_15": [
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:ultra_ball",
+        "count": 5
+      },
+      {
+        "itemId": "cobblemon:rare_candy",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:exp_candy_xl",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:power_herb",
+        "count": 1
+      }
+    ],
+    "stam_lv_20": [
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:quick_ball",
+        "count": 10
+      },
+      {
+        "itemId": "cobblemon:rare_candy",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:exp_candy_xl",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:hp_up",
+        "count": 2
+      }
+    ],
+    "stam_lv_25": [
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 5
+      },
+      {
+        "itemId": "cobblemon:rare_candy",
+        "count": 5
+      },
+      {
+        "itemId": "cobblemon:exp_candy_xl",
+        "count": 4
+      },
+      {
+        "itemId": "cobblemon:iron",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:lucky_egg",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:health_candy",
+        "count": 1
+      }
+    ],
+    "style_master_air": [
+      {
+        "itemId": "ridetraining:riding_upgrade",
+        "count": 2
+      },
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:great_ball",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:exp_candy_xl",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:zinc",
+        "count": 2
+      }
+    ],
+    "style_master_land": [
+      {
+        "itemId": "ridetraining:riding_upgrade",
+        "count": 2
+      },
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:great_ball",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:exp_candy_xl",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:zinc",
+        "count": 2
+      }
+    ],
+    "style_master_liquid": [
+      {
+        "itemId": "ridetraining:riding_upgrade",
+        "count": 2
+      },
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:great_ball",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:exp_candy_xl",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:zinc",
+        "count": 2
+      }
+    ],
+    "full_master_1": [
+      {
+        "itemId": "ridetraining:riding_upgrade",
+        "count": 3
+      },
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:great_ball",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:exp_candy_xl",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:technical_machine",
+        "count": 1
+      }
+    ],
+    "full_master_3": [
+      {
+        "itemId": "ridetraining:riding_upgrade",
+        "count": 5
+      },
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:ultra_ball",
+        "count": 3
+      },
+      {
+        "itemId": "cobblemon:exp_candy_xl",
+        "count": 4
+      },
+      {
+        "itemId": "cobblemon:carbos",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:technical_machine",
+        "count": 2
+      }
+    ],
+    "full_master_6": [
+      {
+        "itemId": "ridetraining:riding_upgrade",
+        "count": 8
+      },
+      {
+        "itemId": "ridetraining:stamina_berry",
+        "count": 5
+      },
+      {
+        "itemId": "cobblemon:ultra_ball",
+        "count": 5
+      },
+      {
+        "itemId": "cobblemon:exp_candy_xl",
+        "count": 5
+      },
+      {
+        "itemId": "cobblemon:protein",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:calcium",
+        "count": 2
+      },
+      {
+        "itemId": "cobblemon:lucky_egg",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:courage_candy",
+        "count": 1
+      },
+      {
+        "itemId": "cobblemon:technical_machine",
+        "count": 3
+      }
+    ]
+  },
+  "airBoosts": {
+    "SKILL": 0.01,
+    "SPEED": 0.015,
+    "STAMINA": 0.03
+  },
+  "landBoosts": {
+    "ACCELERATION": 0.012,
+    "SPEED": 0.012,
+    "STAMINA": 0.03
+  },
+  "liquidBoosts": {
+    "SPEED": 0.012,
+    "STAMINA": 0.03,
+    "JUMP": 0.008
+  },
+  "airOverflowBoosts": {
+    "SPEED": 0.025
+  },
+  "landOverflowBoosts": {
+    "SPEED": 0.025
+  },
+  "liquidOverflowBoosts": {
+    "SPEED": 0.02
+  },
+  "airOverflowTargets": {
+    "SPEED": 1.4
+  },
+  "landOverflowTargets": {
+    "SPEED": 1.3
+  },
+  "liquidOverflowTargets": {
+    "SPEED": 1.25
+  }
+}

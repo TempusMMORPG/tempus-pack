@@ -1,0 +1,123 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_1"
+	group: "12E3A2CF704A217C"
+	hide_quest_until_deps_complete: true
+	id: "584013420B18095A"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "yuushya:ctm_alert_0"
+			}
+			id: "441BEE9936A918D2"
+			tasks: [{
+				id: "0B6A97171EA4BC42"
+				type: "custom"
+			}]
+			x: 2.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["441BEE9936A918D2"]
+			icon: {
+				id: "yuushya:ctm_alert_0"
+			}
+			id: "1B731C3E9885A0D4"
+			rewards: [{
+				auto: "no_toast"
+				id: "47CE52FF5B703040"
+				item: {
+					count: 1
+					id: "cobblemon:pokedex_red"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "0F1DFC22FEB78723"
+				type: "custom"
+			}]
+			x: 2.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["18D4996D81ABC3F5"]
+			icon: {
+				id: "yuushya:ctm_alert_3"
+			}
+			id: "2BB5F23B276D745D"
+			tasks: [{
+				id: "31706CE5228C4B35"
+				type: "custom"
+			}]
+			x: 2.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["2BB5F23B276D745D"]
+			id: "340D8AF86AB3FBF0"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "2CD9813CAF7D174F"
+				type: "custom"
+			}]
+			x: 2.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["340D8AF86AB3FBF0"]
+			id: "178A276A1AC535FC"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "164F1406665193E8"
+				type: "custom"
+			}]
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["178A276A1AC535FC"]
+			id: "0FBBF583EE946F53"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "supplementaries:globe"
+				}
+				id: "59D4671A8DEA5292"
+				ignore_dimension: false
+				position: [I;
+					-215
+					65
+					-593
+				]
+				size: [I;
+					3
+					3
+					3
+				]
+				type: "location"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1B731C3E9885A0D4"]
+			id: "18D4996D81ABC3F5"
+			tasks: [{
+				icon: {
+					id: "yuushya:ctm_alert_0"
+				}
+				id: "3E357CF572E28FBD"
+				type: "custom"
+			}]
+			x: 2.0d
+			y: -7.0d
+		}
+	]
+}

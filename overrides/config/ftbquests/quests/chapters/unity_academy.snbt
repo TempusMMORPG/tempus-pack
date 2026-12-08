@@ -1,0 +1,222 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "unity_academy"
+	group: "63CAB97B1C130B4C"
+	icon: {
+		id: "minecraft:writable_book"
+	}
+	id: "58CD3D9A2B2F7674"
+	images: [{
+		alpha: 60
+		color: 6974058
+		height: 18.0d
+		image: "tempus:textures/ftb/academy.png"
+		rotation: 0.0d
+		width: 18.0d
+		x: -7.5d
+		y: -3.0d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			disable_toast: true
+			id: "04E249DFA7BA97FB"
+			invisible: true
+			rewards: [
+				{
+					auto: "no_toast"
+					command: "/title @p title [\"\",{\"text\":\"Unity Academy\",\"color\":\"gold\"}]"
+					id: "2BC1AA992EA0288C"
+					silent: true
+					type: "command"
+				}
+				{
+					auto: "no_toast"
+					command: "/title @p subtitle [\"\",{\"text\":\"New Location Quests Added\",\"color\":\"yellow\"}]"
+					id: "33CA4BBD3A0D317A"
+					silent: true
+					type: "command"
+				}
+			]
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "18BE2504C0127A11"
+				ignore_dimension: false
+				position: [I;
+					-43
+					65
+					-489
+				]
+				size: [I;
+					10
+					5
+					9
+				]
+				type: "location"
+			}]
+			x: -7.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["04E249DFA7BA97FB"]
+			id: "387E2F5819DC6C09"
+			tasks: [{
+				icon: {
+					id: "simplehats:swimmer"
+				}
+				id: "0BCB50E5C31C0A28"
+				type: "custom"
+			}]
+			x: -12.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["04E249DFA7BA97FB"]
+			id: "528C385B9A4C9013"
+			tasks: [{
+				icon: {
+					id: "yuushya:menu"
+				}
+				id: "3BA28FFAC3F42695"
+				type: "custom"
+			}]
+			x: -8.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["04E249DFA7BA97FB"]
+			id: "7AD52B224E85CC45"
+			tasks: [{
+				icon: {
+					id: "simplehats:swimmer"
+				}
+				id: "420EBA60E53AA8DD"
+				type: "custom"
+			}]
+			x: -13.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["04E249DFA7BA97FB"]
+			icon: {
+				id: "simplehats:swimmer"
+			}
+			id: "57B6746749CC0F58"
+			tasks: [{
+				id: "22F0DA9668D9E915"
+				type: "custom"
+			}]
+			x: -15.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"57B6746749CC0F58"
+				"387E2F5819DC6C09"
+				"7AD52B224E85CC45"
+			]
+			id: "5D2C5B50AD05A3DB"
+			tasks: [{
+				icon: {
+					id: "simplehats:swimmer"
+				}
+				id: "63484FCF8F97CE58"
+				type: "custom"
+			}]
+			x: -13.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["04E249DFA7BA97FB"]
+			id: "56E647BDF0CAC7B0"
+			tasks: [{
+				icon: {
+					id: "yuushya:basketball_hoop_head"
+				}
+				id: "30C8F87129C39A74"
+				type: "custom"
+			}]
+			x: -1.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["04E249DFA7BA97FB"]
+			id: "6A445408C1E07671"
+			tasks: [{
+				icon: {
+					id: "yuushya:basketball_hoop_head"
+				}
+				id: "4FE064C94F0F1F15"
+				type: "custom"
+			}]
+			x: -3.0d
+			y: -3.5d
+		}
+		{
+			dependencies: ["04E249DFA7BA97FB"]
+			id: "37256F4A8BB6F621"
+			tasks: [{
+				icon: {
+					id: "yuushya:basketball_hoop_head"
+				}
+				id: "0B2EECCCFA665BDF"
+				type: "custom"
+			}]
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"37256F4A8BB6F621"
+				"56E647BDF0CAC7B0"
+				"6A445408C1E07671"
+			]
+			id: "1D009F52D9E6F394"
+			tasks: [{
+				icon: {
+					id: "yuushya:basketball_hoop_head"
+				}
+				id: "74DD2B20A4267223"
+				type: "custom"
+			}]
+			x: -1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"5D2C5B50AD05A3DB"
+				"1D009F52D9E6F394"
+				"528C385B9A4C9013"
+				"149187207DD45947"
+			]
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "65B8B70D066C0D02"
+			tasks: [{
+				icon: {
+					id: "minecraft:book"
+				}
+				id: "54F4F46D813A720C"
+				type: "custom"
+			}]
+			x: -7.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["04E249DFA7BA97FB"]
+			id: "149187207DD45947"
+			tasks: [{
+				icon: {
+					id: "yuushya:small_poster_1"
+				}
+				id: "22FD8723816172A7"
+				type: "custom"
+			}]
+			x: -6.5d
+			y: -3.0d
+		}
+	]
+}

@@ -1,0 +1,6 @@
+pokemonChance: 0.15
+scoreThresholds:
+  common: 2
+  uncommon: 8
+  rare: 24
+  ultra-rare: 90

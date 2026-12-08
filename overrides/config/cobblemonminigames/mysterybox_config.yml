@@ -1,0 +1,8 @@
+coinToPlay: 1
+pokemonChance: 0.15
+pokemonLimit: 2
+rarityWeights:
+  common: 72
+  uncommon: 22
+  rare: 5
+  ultra-rare: 1

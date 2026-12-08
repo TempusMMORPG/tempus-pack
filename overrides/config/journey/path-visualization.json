@@ -1,0 +1,15 @@
+{
+  "enabled": false,
+  "renderLines": true,
+  "renderNodes": true,
+  "showNames": true,
+  "showDistances": true,
+  "maxRenderDistance": 64.0,
+  "lineWidth": 2.0,
+  "nodeScale": 1.0,
+  "fadeWithDistance": true,
+  "minAlpha": 0.3,
+  "maxAlpha": 1.0,
+  "widgetDistance": 12.0,
+  "showNodeInfo": true
+}

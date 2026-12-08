@@ -1,0 +1,32 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	disable_toast: true
+	filename: "dex_swap"
+	group: "4F050B8518F402F5"
+	id: "09EE425E6EE44434"
+	order_index: 0
+	quest_links: [ ]
+	quests: [{
+		can_repeat: true
+		disable_toast: true
+		id: "430843C6BB5D4221"
+		rewards: [{
+			exclude_from_claim_all: true
+			id: "4329B371DFA375DF"
+			table_id: 2188756169273774935L
+			type: "choice"
+		}]
+		shape: "rsquare"
+		size: 2.0d
+		tasks: [{
+			consume_items: true
+			disable_toast: true
+			id: "2E3C854AA2F7B884"
+			item: { components: { "ftbfiltersystem:filter": "ftbfiltersystem:item_tag(cobblemon:pokedex)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+			type: "item"
+		}]
+		x: -1.0d
+		y: -2.0d
+	}]
+}

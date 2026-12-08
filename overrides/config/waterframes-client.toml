@@ -1,0 +1,17 @@
+
+# Routes display audio through Minecraft's sound engine
+# Displays become regular game sounds: Jukebox/Note Blocks volume applies and other mods can detect and customize them (e.g. Sound Physics)
+# Disable to drive the OpenAL source directly like older versions
+soundEngineIntegration = true
+
+[overrideConfig]
+  # Enables the option
+  enable = false
+
+  # overrides 'rendering.keepRendering' of the server config
+  # Enables media processing and rendering, disabling it will not render nothing, you can still hear videos
+  keepRendering = false
+
+  # Enables compatibility with shaders
+  # This is not enabled by default because i am tired
+  shaderMode = true

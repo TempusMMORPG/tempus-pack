@@ -1,0 +1,118 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "lisas_tour"
+	group: "3B177D394A9A46AA"
+	id: "66BE8190AF965320"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "cobblemon:healing_machine"
+			}
+			id: "5B5BD42A4EDA57A2"
+			rewards: [{
+				count: 10
+				id: "38B6A2D385D5D616"
+				item: {
+					count: 1
+					id: "cobblemon:poke_ball"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "73E9B19B825FD4A2"
+				ignore_dimension: false
+				position: [I;
+					121
+					65
+					-413
+				]
+				size: [I;
+					3
+					3
+					3
+				]
+				type: "location"
+			}]
+			x: -7.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["5B5BD42A4EDA57A2"]
+			icon: {
+				id: "yuushya:shopping_cart"
+			}
+			id: "759831A8C6197104"
+			rewards: [{
+				count: 5
+				id: "6A9320743AC828B5"
+				item: {
+					count: 1
+					id: "cobblemon:potion"
+				}
+				team_reward: false
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				id: "0EE897693B3FAD02"
+				ignore_dimension: false
+				position: [I;
+					222
+					65
+					-477
+				]
+				size: [I;
+					3
+					3
+					3
+				]
+				type: "location"
+			}]
+			x: -5.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["759831A8C6197104"]
+			id: "0A0EF11F5BAFFFFF"
+			rewards: [{
+				id: "6EB66E7D3E81A61C"
+				item: {
+					components: {
+						"ftbquests:missing_item": "pocketgps:gps"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			shape: "square"
+			tasks: [{
+				dimension: "minecraft:overworld"
+				icon: {
+					id: "minecraft:feather"
+				}
+				id: "74FB41CBE2FB736B"
+				ignore_dimension: false
+				position: [I;
+					190
+					65
+					-289
+				]
+				size: [I;
+					15
+					20
+					15
+				]
+				type: "location"
+			}]
+			x: -3.0d
+			y: -5.5d
+		}
+	]
+}

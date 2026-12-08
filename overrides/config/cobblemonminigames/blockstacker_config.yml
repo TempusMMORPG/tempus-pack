@@ -1,0 +1,6 @@
+coinToPlay: 1
+pokemonChance: 0.15
+rewards:
+  bronze: uncommon
+  silver: rare
+  gold: ultra-rare

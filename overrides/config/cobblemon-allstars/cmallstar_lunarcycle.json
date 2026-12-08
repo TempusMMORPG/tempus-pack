@@ -1,0 +1,71 @@
+{
+  "cycleLength": 49,
+  "moons": {
+    "AZURE": {
+      "cycleDay": 7,
+      "skyColor": "5599DD",
+      "shinyBoost": 3.0,
+      "rareBoost": 1.0,
+      "expBoost": 1.0,
+      "typeMulti": 1.0
+    },
+    "AMETHYST": {
+      "cycleDay": 13,
+      "skyColor": "7766CC",
+      "shinyBoost": 1.0,
+      "rareBoost": 3.0,
+      "expBoost": 1.0,
+      "typeMulti": 1.0
+    },
+    "GOLDEN": {
+      "cycleDay": 19,
+      "skyColor": "DDAA33",
+      "shinyBoost": 1.0,
+      "rareBoost": 1.0,
+      "expBoost": 2.0,
+      "typeMulti": 1.0
+    },
+    "EMERALD": {
+      "cycleDay": 26,
+      "skyColor": "33AA77",
+      "shinyBoost": 1.0,
+      "rareBoost": 1.5,
+      "expBoost": 1.0,
+      "typeBoosts": [
+        "grass"
+      ],
+      "typeMulti": 2.5
+    },
+    "SCARLET": {
+      "cycleDay": 32,
+      "skyColor": "CC3333",
+      "shinyBoost": 1.0,
+      "rareBoost": 1.5,
+      "expBoost": 1.0,
+      "typeBoosts": [
+        "fire",
+        "fighting"
+      ],
+      "typeMulti": 2.5
+    },
+    "SILVER": {
+      "cycleDay": 39,
+      "skyColor": "AAAAAA",
+      "shinyBoost": 1.5,
+      "rareBoost": 1.0,
+      "expBoost": 1.0,
+      "typeMulti": 1.0
+    },
+    "DARK": {
+      "cycleDay": 45,
+      "skyColor": "111122",
+      "shinyBoost": 1.0,
+      "rareBoost": 2.0,
+      "expBoost": 1.0,
+      "typeBoosts": [
+        "ghost"
+      ],
+      "typeMulti": 3.0
+    }
+  }
+}

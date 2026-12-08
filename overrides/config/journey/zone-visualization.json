@@ -1,0 +1,8 @@
+{
+  "renderMode": "WIREFRAME",
+  "baseOpacity": 0.3,
+  "fadeStartDistance": 5.0,
+  "fadeEndDistance": 1.0,
+  "minFadeOpacity": 0.05,
+  "renderZones": true
+}
