@@ -944,16 +944,6 @@
           }
         },
         {
-          "id": "tempus.modrinth:rinku:3.0.4-1.21.1-fabric@jar",
-          "name": "rinku",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 823653,
-            "MD5": "f29b0883fe712c3fd0f540ecdf33b871",
-            "url": "https://cdn.modrinth.com/data/bQhBuv7x/versions/jYVsQA3n/rinku_fabric_3.0.4_MC_1.21.1.jar"
-          }
-        },
-        {
           "id": "tempus.modrinth:searchables:1.0.2@jar",
           "name": "searchables",
           "type": "FabricMod",
@@ -6789,21 +6779,6 @@
             "MD5": "d580f1f92c0b1ae80f9b9d6619ee61ef",
             "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus-pack/main/overrides/config/resource_backpacks.toml",
             "path": "config/resource_backpacks.toml"
-          },
-          "tempus": {
-            "keep": true,
-            "revision": 1
-          }
-        },
-        {
-          "id": "config/rinku/rinku.properties",
-          "name": "config/rinku/rinku.properties",
-          "type": "File",
-          "artifact": {
-            "size": 685,
-            "MD5": "277a1c03e5cf04ef70c2b003a14ce131",
-            "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus-pack/main/overrides/config/rinku/rinku.properties",
-            "path": "config/rinku/rinku.properties"
           },
           "tempus": {
             "keep": true,

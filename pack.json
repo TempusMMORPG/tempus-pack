@@ -860,16 +860,6 @@
     },
     {
       "source": "modrinth",
-      "project": "rinku",
-      "version": "jYVsQA3n",
-      "versionNumber": "3.0.4-1.21.1-fabric",
-      "file": "rinku_fabric_3.0.4_MC_1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/bQhBuv7x/versions/jYVsQA3n/rinku_fabric_3.0.4_MC_1.21.1.jar",
-      "size": 823653,
-      "md5": "f29b0883fe712c3fd0f540ecdf33b871"
-    },
-    {
-      "source": "modrinth",
       "project": "searchables",
       "version": "tRdr8Bg3",
       "versionNumber": "1.0.2",
