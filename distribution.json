@@ -1144,12 +1144,12 @@
           }
         },
         {
-          "id": "tempus.bundled:tempusui-1.0.0-dev2:e09e59aa1f@jar",
+          "id": "tempus.bundled:tempusui-1.0.0-dev2:4b99934731@jar",
           "name": "tempusui-1.0.0-dev2",
           "type": "FabricMod",
           "artifact": {
-            "size": 8759519,
-            "MD5": "06b8b9d163ce57a58ecc05ad46a5561c",
+            "size": 8760192,
+            "MD5": "552652b38d23569c4b8b2783423c69f4",
             "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus-pack/main/bundled/mods/tempusui-1.0.0-dev2.jar"
           }
         },
