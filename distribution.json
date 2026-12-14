@@ -114,16 +114,6 @@
           ]
         },
         {
-          "id": "tempus.modrinth:accessories-compat-layer:0.1.13@jar",
-          "name": "accessories-compat-layer",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 398467,
-            "MD5": "db8a35bbf34b06d5793e06120866829d",
-            "url": "https://cdn.modrinth.com/data/ySnjMzLg/versions/COsm5f44/accessories_compat_layer-fabric-0.1.13%2B1.21.1.jar"
-          }
-        },
-        {
           "id": "tempus.modrinth:accessories:1.1.0-beta.54-1.21.1@jar",
           "name": "accessories",
           "type": "FabricMod",
@@ -174,13 +164,13 @@
           }
         },
         {
-          "id": "tempus.modrinth:axiom:6.1.5@jar",
+          "id": "tempus.modrinth:axiom:6.2.1@jar",
           "name": "axiom",
           "type": "FabricMod",
           "artifact": {
-            "size": 47182465,
-            "MD5": "530a1d3ee1399caccd8343634b7459d6",
-            "url": "https://cdn.modrinth.com/data/N6n5dqoA/versions/wgJEj8EH/Axiom-6.1.5-for-MC1.21.1.jar"
+            "size": 46494047,
+            "MD5": "96c9f64dba2d3d9b4f725489b04bb302",
+            "url": "https://cdn.modrinth.com/data/N6n5dqoA/versions/J4zMEDdi/Axiom-6.2.1-for-MC1.21.1.jar"
           }
         },
         {
@@ -234,13 +224,13 @@
           }
         },
         {
-          "id": "tempus.modrinth:catch-indicator:3.0@jar",
+          "id": "tempus.modrinth:catch-indicator:3.2@jar",
           "name": "catch-indicator",
           "type": "FabricMod",
           "artifact": {
-            "size": 335369,
-            "MD5": "a5aaf09f6ce5a15859f9b81b13619790",
-            "url": "https://cdn.modrinth.com/data/tpTcu2PM/versions/qPETaVwo/catchindicator-fabric-3.0.jar"
+            "size": 405347,
+            "MD5": "bae01a6af6ed0b249ece743941fff40a",
+            "url": "https://cdn.modrinth.com/data/tpTcu2PM/versions/IlRBH9Aj/catchindicator-fabric-3.2.jar"
           }
         },
         {
@@ -294,13 +284,13 @@
           }
         },
         {
-          "id": "tempus.modrinth:cloth-config:15.0.140-fabric@jar",
+          "id": "tempus.modrinth:cloth-config:15.0.166-fabric@jar",
           "name": "cloth-config",
           "type": "FabricMod",
           "artifact": {
-            "size": 1157166,
-            "MD5": "a2c091b027ad6ba8e54b07020fd45884",
-            "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/HpMb5wGb/cloth-config-15.0.140-fabric.jar"
+            "size": 1157952,
+            "MD5": "7bb19cc7ddd9fdcf1f5399fcda199b5f",
+            "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/cJ3qekXn/cloth-config-15.0.166-fabric.jar"
           }
         },
         {
@@ -334,13 +324,13 @@
           }
         },
         {
-          "id": "tempus.modrinth:cobblemon-smartphone:1.1.5@jar",
+          "id": "tempus.modrinth:cobblemon-smartphone:2.6.0@jar",
           "name": "cobblemon-smartphone",
           "type": "FabricMod",
           "artifact": {
-            "size": 1561470,
-            "MD5": "beb785f609bc3b884216e948c8d82375",
-            "url": "https://cdn.modrinth.com/data/n2f1HbK8/versions/LuahuFpR/cobblemon_smartphone-fabric-1.1.5.jar"
+            "size": 4461986,
+            "MD5": "de30104c9fc465036f9dfafb49b9ddf4",
+            "url": "https://cdn.modrinth.com/data/n2f1HbK8/versions/UjGwRn46/cobblemon_smartphone-fabric-2.6.0.jar"
           }
         },
         {
@@ -374,13 +364,13 @@
           }
         },
         {
-          "id": "tempus.modrinth:cobblemon-leaderboards:3.0@jar",
+          "id": "tempus.modrinth:cobblemon-leaderboards:4.2@jar",
           "name": "cobblemon-leaderboards",
           "type": "FabricMod",
           "artifact": {
-            "size": 14608705,
-            "MD5": "5591258d721038b0e23248b9fe5d6944",
-            "url": "https://cdn.modrinth.com/data/Vb1pXlt5/versions/bHEAkQl5/cobblemon-leaderboards-fabric-3.0.jar"
+            "size": 14873625,
+            "MD5": "c8ede0090c46229766efee36ebcc9bf8",
+            "url": "https://cdn.modrinth.com/data/Vb1pXlt5/versions/BYNuuQqd/cobblemon-leaderboards-fabric-4.2.jar"
           }
         },
         {
@@ -414,23 +404,23 @@
           }
         },
         {
-          "id": "tempus.modrinth:cobblemon-minigames:4.2.1-cobblemon1.8.0@jar",
+          "id": "tempus.modrinth:cobblemon-minigames:4.4.0-cobblemon1.8.0@jar",
           "name": "cobblemon-minigames",
           "type": "FabricMod",
           "artifact": {
-            "size": 7944134,
-            "MD5": "4a6e1d8724b66c177aa787ecccda0270",
-            "url": "https://cdn.modrinth.com/data/KVNtCTpr/versions/xqEWabEx/cobblemonminigames-fabric-4.2.1%2Bcobblemon1.8.0.jar"
+            "size": 8056677,
+            "MD5": "05bb9bc164935e55984c695dfdc53fe0",
+            "url": "https://cdn.modrinth.com/data/KVNtCTpr/versions/3cSA57ty/cobblemonminigames-fabric-4.4.0%2Bcobblemon1.8.0.jar"
           }
         },
         {
-          "id": "tempus.modrinth:cobblemon-pokenav:2.4.2@jar",
+          "id": "tempus.modrinth:cobblemon-pokenav:2.4.4@jar",
           "name": "cobblemon-pokenav",
           "type": "FabricMod",
           "artifact": {
-            "size": 1146123,
-            "MD5": "58802f78ff455903f27957351901ff83",
-            "url": "https://cdn.modrinth.com/data/bI8Nt3uA/versions/wq3mHFqw/cobblenav-fabric-2.4.2.jar"
+            "size": 1186301,
+            "MD5": "53bb60a1d5ae60962896aa88a73da877",
+            "url": "https://cdn.modrinth.com/data/bI8Nt3uA/versions/iETQy9nS/cobblenav-fabric-2.4.4.jar"
           }
         },
         {
@@ -474,13 +464,13 @@
           }
         },
         {
-          "id": "tempus.modrinth:controlling:19.0.5@jar",
+          "id": "tempus.modrinth:controlling:19.0.7@jar",
           "name": "controlling",
           "type": "FabricMod",
           "artifact": {
-            "size": 83679,
-            "MD5": "5660c1ed5fee202ca5ca9a617a4202b4",
-            "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/hGJDoW2W/Controlling-fabric-1.21.1-19.0.5.jar"
+            "size": 83680,
+            "MD5": "388aa65c61de1cef7b2bfd856879fb39",
+            "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/MlF11VHz/Controlling-fabric-1.21.1-19.0.7.jar"
           }
         },
         {
@@ -491,16 +481,6 @@
             "size": 1490673,
             "MD5": "37c5e4ccaca24829bfdc23929a622eb6",
             "url": "https://cdn.modrinth.com/data/Nn8Wasaq/versions/eFJWjwml/CraterLib-Fabric-1.21-3.1.3.jar"
-          }
-        },
-        {
-          "id": "tempus.modrinth:creativecore:2.13.48@jar",
-          "name": "creativecore",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1257391,
-            "MD5": "e4bb94ad9a8f85d2494b8ed1765a45f8",
-            "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/v7fZmKvM/CreativeCore_FABRIC_v2.13.48_mc1.21.1.jar"
           }
         },
         {
@@ -544,33 +524,33 @@
           }
         },
         {
-          "id": "tempus.modrinth:fabric-api:0.116.17-1.21.1@jar",
+          "id": "tempus.modrinth:fabric-api:0.116.19-1.21.1@jar",
           "name": "fabric-api",
           "type": "FabricMod",
           "artifact": {
-            "size": 2452735,
-            "MD5": "e027a4f5fcf21ee26fa48de7e7033c2b",
-            "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/Mys3P7lK/fabric-api-0.116.17%2B1.21.1.jar"
+            "size": 2453994,
+            "MD5": "54f138fda83786e654de61c83a96ff8c",
+            "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar"
           }
         },
         {
-          "id": "tempus.modrinth:fabric-language-kotlin:1.14.2-kotlin.2.4.21@jar",
+          "id": "tempus.modrinth:fabric-language-kotlin:1.14.4-kotlin.2.5.0@jar",
           "name": "fabric-language-kotlin",
           "type": "FabricMod",
           "artifact": {
-            "size": 8142878,
-            "MD5": "08b201c7d0e80ba7a3d77cca0b2d3d3f",
-            "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/SKW1BTL3/fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar"
+            "size": 8344584,
+            "MD5": "0a699de3d7d3314b1d7362c6224a8bc0",
+            "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar"
           }
         },
         {
-          "id": "tempus.modrinth:fancy-toasts:1.5.1-fabric-1.21.1@jar",
+          "id": "tempus.modrinth:fancy-toasts:1.6.0-fabric-1.21.1@jar",
           "name": "fancy-toasts",
           "type": "FabricMod",
           "artifact": {
-            "size": 299240,
-            "MD5": "47488cab6e493747bb25d2cd8b1766d6",
-            "url": "https://cdn.modrinth.com/data/eUziWqPC/versions/HDRoExd6/fancytoasts-1.5.1-fabric-1.21.1.jar"
+            "size": 301824,
+            "MD5": "e13a2656fc3dc35075734df6f66f9a88",
+            "url": "https://cdn.modrinth.com/data/eUziWqPC/versions/lIraTTgh/fancytoasts-1.6.0-fabric-1.21.1.jar"
           }
         },
         {
@@ -594,13 +574,13 @@
           }
         },
         {
-          "id": "tempus.modrinth:geckolib:4.9.3@jar",
+          "id": "tempus.modrinth:geckolib:4.9.6@jar",
           "name": "geckolib",
           "type": "FabricMod",
           "artifact": {
-            "size": 664463,
-            "MD5": "813dd353c0ba2ba96304eaa16a9a7b8f",
-            "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/tmxM7U4W/geckolib-fabric-1.21.1-4.9.3.jar"
+            "size": 669054,
+            "MD5": "9b5f2f398b2cd7a69003386b589b62f3",
+            "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar"
           }
         },
         {
@@ -614,23 +594,13 @@
           }
         },
         {
-          "id": "tempus.modrinth:iceberg:1.3.2@jar",
+          "id": "tempus.modrinth:iceberg:1.3.3@jar",
           "name": "iceberg",
           "type": "FabricMod",
           "artifact": {
-            "size": 413302,
-            "MD5": "fe26852d922aa24dad9c81270a09f929",
-            "url": "https://cdn.modrinth.com/data/5faXoLqX/versions/7ITFAyW8/Iceberg-1.21.1-fabric-1.3.2.jar"
-          }
-        },
-        {
-          "id": "tempus.modrinth:inventory-sorting:1.9.0-1.21@jar",
-          "name": "inventory-sorting",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 224380,
-            "MD5": "583f7f6d471a7a7132bf86e5ca7c8305",
-            "url": "https://cdn.modrinth.com/data/5ibSyLAz/versions/Y0KUoPqY/InventorySorter-1.9.0-1.21.jar"
+            "size": 411216,
+            "MD5": "43efb6f8bf9bfb18e47b6bd763041077",
+            "url": "https://cdn.modrinth.com/data/5faXoLqX/versions/MCZ22wpI/Iceberg-1.21.1-fabric-1.3.3.jar"
           }
         },
         {
@@ -674,13 +644,13 @@
           }
         },
         {
-          "id": "tempus.modrinth:journeymap:1.21.1-6.0.9-fabric@jar",
+          "id": "tempus.modrinth:journeymap:1.21.1-6.0.11-fabric@jar",
           "name": "journeymap",
           "type": "FabricMod",
           "artifact": {
-            "size": 4351143,
-            "MD5": "e4aa8d4bb8786e2a2ad3f70edaa9eba2",
-            "url": "https://cdn.modrinth.com/data/lfHFW1mp/versions/i7LuKuDl/journeymap-fabric-1.21.1-6.0.9.jar"
+            "size": 4373987,
+            "MD5": "122c3dc870488d5eaa6f4d750776f437",
+            "url": "https://cdn.modrinth.com/data/lfHFW1mp/versions/HU2zWdvh/journeymap-fabric-1.21.1-6.0.11.jar"
           }
         },
         {
@@ -744,33 +714,33 @@
           }
         },
         {
-          "id": "tempus.modrinth:mapfrontiers:1.21.1-3.0.0-beta.13-fabric@jar",
+          "id": "tempus.modrinth:mapfrontiers:1.21.1-3.0.0-beta.14-fabric@jar",
           "name": "mapfrontiers",
           "type": "FabricMod",
           "artifact": {
-            "size": 2149110,
-            "MD5": "6b0083ae5501371c166c5ab3de4fd582",
-            "url": "https://cdn.modrinth.com/data/hWlsli6y/versions/Xpqu4d3l/MapFrontiers-1.21.1-fabric-3.0.0-beta.13.jar"
+            "size": 2234158,
+            "MD5": "18888336c9d9e5bad065d6de7c268ded",
+            "url": "https://cdn.modrinth.com/data/hWlsli6y/versions/f3yhor9v/MapFrontiers-1.21.1-fabric-3.0.0-beta.14.jar"
           }
         },
         {
-          "id": "tempus.modrinth:matthiesen-core:2.0.1@jar",
+          "id": "tempus.modrinth:matthiesen-core:2.0.2@jar",
           "name": "matthiesen-core",
           "type": "FabricMod",
           "artifact": {
-            "size": 662993,
-            "MD5": "589596552a6c378b3ea06745eb1a14fa",
-            "url": "https://cdn.modrinth.com/data/sqEZOmQo/versions/JdEO5FHP/matthiesen-core-fabric-2.0.1.jar"
+            "size": 662969,
+            "MD5": "a6a8ae4ba1816cbefb5eb7f2689a3c8b",
+            "url": "https://cdn.modrinth.com/data/sqEZOmQo/versions/G8RRzn9F/matthiesen-core-fabric-2.0.2.jar"
           }
         },
         {
-          "id": "tempus.modrinth:cobblemon-mega-showdown:1.3.3-1.8.4-1.21.1-release@jar",
+          "id": "tempus.modrinth:cobblemon-mega-showdown:1.4-1.8.4-1.21.1-release@jar",
           "name": "cobblemon-mega-showdown",
           "type": "FabricMod",
           "artifact": {
-            "size": 20262744,
-            "MD5": "a8393361777d3c4ec7ec7d6cd48df633",
-            "url": "https://cdn.modrinth.com/data/SszvX85I/versions/pToIDLtC/mega_showdown-fabric-1.3.3%2B1.8.4%2B1.21.1-release.jar"
+            "size": 20276173,
+            "MD5": "8166d75d33ab30145463266f611855f7",
+            "url": "https://cdn.modrinth.com/data/SszvX85I/versions/ZyP6pGGc/mega_showdown-fabric-1.4%2B1.8.4%2B1.21.1-release.jar"
           }
         },
         {
@@ -804,13 +774,13 @@
           }
         },
         {
-          "id": "tempus.modrinth:moonlight:1.21.1-3.9.2@jar",
+          "id": "tempus.modrinth:moonlight:1.21.1-3.9.6@jar",
           "name": "moonlight",
           "type": "FabricMod",
           "artifact": {
-            "size": 2428977,
-            "MD5": "f0c02dcdaddfe2f395cbaf6a6988ab45",
-            "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/K8wron21/moonlight-1.21.1-3.9.2-fabric.jar"
+            "size": 2432646,
+            "MD5": "cf6a75d6bca31c5c3ba2ff4d902c388e",
+            "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/4g3zwMbd/moonlight-1.21.1-3.9.6-fabric.jar"
           }
         },
         {
@@ -854,13 +824,13 @@
           }
         },
         {
-          "id": "tempus.modrinth:particle-rain:v4.0.3-1.21.1-fabric@jar",
+          "id": "tempus.modrinth:particle-rain:v4.0.4-1.21.1-fabric@jar",
           "name": "particle-rain",
           "type": "FabricMod",
           "artifact": {
-            "size": 627175,
-            "MD5": "435e9ad7592f267f54e73c0c106a9024",
-            "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/GBivJmD5/particlerain-4.0.3%2B1.21.1-fabric.jar"
+            "size": 630235,
+            "MD5": "319b7bc697d4374b3b62f65e242983f3",
+            "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/1kt3PbtY/particlerain-4.0.4%2B1.21.1-fabric.jar"
           }
         },
         {
@@ -894,13 +864,13 @@
           }
         },
         {
-          "id": "tempus.modrinth:pokebelt-cobblemon:0.1.5@jar",
+          "id": "tempus.modrinth:pokebelt-cobblemon:0.1.6@jar",
           "name": "pokebelt-cobblemon",
           "type": "FabricMod",
           "artifact": {
-            "size": 1187240,
-            "MD5": "919a039a751d2d2b5e554f0217d2efc9",
-            "url": "https://cdn.modrinth.com/data/kgst0RnJ/versions/vsMq1Xas/pokebelt-0.1.5.jar"
+            "size": 1200549,
+            "MD5": "e7f2546e9d721fb0b807dd81dbe34ac3",
+            "url": "https://cdn.modrinth.com/data/kgst0RnJ/versions/uLTMTOGH/pokebelt-0.1.6.jar"
           }
         },
         {
@@ -974,13 +944,13 @@
           }
         },
         {
-          "id": "tempus.modrinth:sodium:mc1.21.1-0.8.13-fabric@jar",
+          "id": "tempus.modrinth:sodium:mc1.21.1-0.8.15-fabric@jar",
           "name": "sodium",
           "type": "FabricMod",
           "artifact": {
-            "size": 1574609,
-            "MD5": "5d9c08eefe9ea23cd5201e93332e3450",
-            "url": "https://cdn.modrinth.com/data/AANobbMI/versions/SMxNOGZ6/sodium-fabric-0.8.13%2Bmc1.21.1.jar"
+            "size": 1578370,
+            "MD5": "943a1f90525ebc71feafb34a2634c735",
+            "url": "https://cdn.modrinth.com/data/AANobbMI/versions/P6SEPTir/sodium-fabric-0.8.15%2Bmc1.21.1.jar"
           }
         },
         {
@@ -994,33 +964,23 @@
           }
         },
         {
-          "id": "tempus.modrinth:supermartijn642s-core-lib:1.1.26-fabric-mc1.21@jar",
+          "id": "tempus.modrinth:supermartijn642s-core-lib:1.1.28-fabric-mc1.21@jar",
           "name": "supermartijn642s-core-lib",
           "type": "FabricMod",
           "artifact": {
-            "size": 651651,
-            "MD5": "418b08e9a21f604c1c7e82ce8f85acb6",
-            "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/VPFPysEE/supermartijn642corelib-1.1.26-fabric-mc1.21.jar"
+            "size": 654018,
+            "MD5": "74b18e0c1c195e81c13d2be01d399e9f",
+            "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/xE8XjsdS/supermartijn642corelib-1.1.28-fabric-mc1.21.jar"
           }
         },
         {
-          "id": "tempus.modrinth:tooltip-overhaul:2.1.0@jar",
+          "id": "tempus.modrinth:tooltip-overhaul:2.2.0@jar",
           "name": "tooltip-overhaul",
           "type": "FabricMod",
           "artifact": {
-            "size": 1172018,
-            "MD5": "86abffc68ed0a834ce63f9a154f578b3",
-            "url": "https://cdn.modrinth.com/data/vRFcG5n6/versions/mZzWxvoX/tooltipoverhaul-fabric-1.21.1-2.1.0.jar"
-          }
-        },
-        {
-          "id": "tempus.modrinth:trinkets:3.10.0@jar",
-          "name": "trinkets",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 272944,
-            "MD5": "4a42e243d6d5c25dea83be3ddc0b28b1",
-            "url": "https://cdn.modrinth.com/data/5aaWibi9/versions/JagCscwi/trinkets-3.10.0.jar"
+            "size": 1182013,
+            "MD5": "92044ede351f3ff51e2bfa8c35229fc1",
+            "url": "https://cdn.modrinth.com/data/vRFcG5n6/versions/H6QyWKca/tooltipoverhaul-fabric-1.21.1-2.2.0.jar"
           }
         },
         {
@@ -1054,33 +1014,33 @@
           }
         },
         {
-          "id": "tempus.modrinth:waterframes:fabric-mc1.21.1-v3.0.0-alpha.1@jar",
+          "id": "tempus.modrinth:waterframes:fabric-mc1.21.1-v3.0.0-alpha.2@jar",
           "name": "waterframes",
           "type": "FabricMod",
           "artifact": {
-            "size": 574762,
-            "MD5": "7c0954829872ae0efc413a3d2d3f76a8",
-            "url": "https://cdn.modrinth.com/data/eBzFuVTM/versions/x4NIeL4U/waterframes-FABRIC-mc1.21.1-v3.0.0-alpha.1.jar"
+            "size": 575179,
+            "MD5": "3f14f75f242a0c813d455871a0e8bdc3",
+            "url": "https://cdn.modrinth.com/data/eBzFuVTM/versions/6bQRPda5/waterframes-FABRIC-mc1.21.1-v3.0.0-alpha.2.jar"
           }
         },
         {
-          "id": "tempus.modrinth:watermedia-binaries:3.0.1@jar",
+          "id": "tempus.modrinth:watermedia-binaries:3.0.4@jar",
           "name": "watermedia-binaries",
           "type": "FabricMod",
           "artifact": {
-            "size": 152313121,
-            "MD5": "d3b912a8372a9df24d01c53938961955",
-            "url": "https://cdn.modrinth.com/data/4997XcoK/versions/HTKcN2sw/watermedia_binaries-3.0.1.jar"
+            "size": 152516392,
+            "MD5": "ef71e5cfe59d80966ab3b5b8825836e8",
+            "url": "https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar"
           }
         },
         {
-          "id": "tempus.modrinth:watermedia:3.0.1@jar",
+          "id": "tempus.modrinth:watermedia:3.0.4@jar",
           "name": "watermedia",
           "type": "FabricMod",
           "artifact": {
-            "size": 3331207,
-            "MD5": "11ac48569cd24acf8a068e37d1abf7b3",
-            "url": "https://cdn.modrinth.com/data/G922NeHS/versions/g9a0QPiB/watermedia-3.0.1.jar"
+            "size": 3481766,
+            "MD5": "250b818a3d7381812b30346eaca220ca",
+            "url": "https://cdn.modrinth.com/data/G922NeHS/versions/Gx14WSSj/watermedia-3.0.4.jar"
           }
         },
         {
@@ -1141,6 +1101,16 @@
             "size": 896936,
             "MD5": "60f2f9b840be6b0ce82a543e11a9fffd",
             "url": "https://cdn.modrinth.com/data/2V1Y86sc/versions/CBalGwUD/zamega-fabric-1.8.2%2B1.8.2.jar"
+          }
+        },
+        {
+          "id": "tempus.modrinth:os-cobblemon-library:1.7.1@jar",
+          "name": "os-cobblemon-library",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 128396,
+            "MD5": "a822c2912fc61a42dbb05d581c685d37",
+            "url": "https://cdn.modrinth.com/data/8hdkMUPs/versions/sXVuSpGi/os-cobblemon-library-fabric-1.7.1.jar"
           }
         },
         {

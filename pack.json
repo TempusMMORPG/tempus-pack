@@ -30,16 +30,6 @@
   "mods": [
     {
       "source": "modrinth",
-      "project": "accessories-compat-layer",
-      "version": "COsm5f44",
-      "versionNumber": "0.1.13",
-      "file": "accessories_compat_layer-fabric-0.1.13+1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/ySnjMzLg/versions/COsm5f44/accessories_compat_layer-fabric-0.1.13%2B1.21.1.jar",
-      "size": 398467,
-      "md5": "db8a35bbf34b06d5793e06120866829d"
-    },
-    {
-      "source": "modrinth",
       "project": "accessories",
       "version": "YZ9RWTNl",
       "versionNumber": "1.1.0-beta.54+1.21.1",
@@ -91,12 +81,12 @@
     {
       "source": "modrinth",
       "project": "axiom",
-      "version": "wgJEj8EH",
-      "versionNumber": "6.1.5",
-      "file": "Axiom-6.1.5-for-MC1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/N6n5dqoA/versions/wgJEj8EH/Axiom-6.1.5-for-MC1.21.1.jar",
-      "size": 47182465,
-      "md5": "530a1d3ee1399caccd8343634b7459d6"
+      "version": "J4zMEDdi",
+      "versionNumber": "6.2.1",
+      "file": "Axiom-6.2.1-for-MC1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/N6n5dqoA/versions/J4zMEDdi/Axiom-6.2.1-for-MC1.21.1.jar",
+      "size": 46494047,
+      "md5": "96c9f64dba2d3d9b4f725489b04bb302"
     },
     {
       "source": "modrinth",
@@ -151,12 +141,12 @@
     {
       "source": "modrinth",
       "project": "catch-indicator",
-      "version": "qPETaVwo",
-      "versionNumber": "3.0",
-      "file": "catchindicator-fabric-3.0.jar",
-      "url": "https://cdn.modrinth.com/data/tpTcu2PM/versions/qPETaVwo/catchindicator-fabric-3.0.jar",
-      "size": 335369,
-      "md5": "a5aaf09f6ce5a15859f9b81b13619790"
+      "version": "IlRBH9Aj",
+      "versionNumber": "3.2",
+      "file": "catchindicator-fabric-3.2.jar",
+      "url": "https://cdn.modrinth.com/data/tpTcu2PM/versions/IlRBH9Aj/catchindicator-fabric-3.2.jar",
+      "size": 405347,
+      "md5": "bae01a6af6ed0b249ece743941fff40a"
     },
     {
       "source": "modrinth",
@@ -211,12 +201,12 @@
     {
       "source": "modrinth",
       "project": "cloth-config",
-      "version": "HpMb5wGb",
-      "versionNumber": "15.0.140+fabric",
-      "file": "cloth-config-15.0.140-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/HpMb5wGb/cloth-config-15.0.140-fabric.jar",
-      "size": 1157166,
-      "md5": "a2c091b027ad6ba8e54b07020fd45884"
+      "version": "cJ3qekXn",
+      "versionNumber": "15.0.166+fabric",
+      "file": "cloth-config-15.0.166-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/cJ3qekXn/cloth-config-15.0.166-fabric.jar",
+      "size": 1157952,
+      "md5": "7bb19cc7ddd9fdcf1f5399fcda199b5f"
     },
     {
       "source": "modrinth",
@@ -251,12 +241,12 @@
     {
       "source": "modrinth",
       "project": "cobblemon-smartphone",
-      "version": "LuahuFpR",
-      "versionNumber": "1.1.5",
-      "file": "cobblemon_smartphone-fabric-1.1.5.jar",
-      "url": "https://cdn.modrinth.com/data/n2f1HbK8/versions/LuahuFpR/cobblemon_smartphone-fabric-1.1.5.jar",
-      "size": 1561470,
-      "md5": "beb785f609bc3b884216e948c8d82375"
+      "version": "UjGwRn46",
+      "versionNumber": "2.6.0",
+      "file": "cobblemon_smartphone-fabric-2.6.0.jar",
+      "url": "https://cdn.modrinth.com/data/n2f1HbK8/versions/UjGwRn46/cobblemon_smartphone-fabric-2.6.0.jar",
+      "size": 4461986,
+      "md5": "de30104c9fc465036f9dfafb49b9ddf4"
     },
     {
       "source": "modrinth",
@@ -291,12 +281,12 @@
     {
       "source": "modrinth",
       "project": "cobblemon-leaderboards",
-      "version": "bHEAkQl5",
-      "versionNumber": "3.0",
-      "file": "cobblemon-leaderboards-fabric-3.0.jar",
-      "url": "https://cdn.modrinth.com/data/Vb1pXlt5/versions/bHEAkQl5/cobblemon-leaderboards-fabric-3.0.jar",
-      "size": 14608705,
-      "md5": "5591258d721038b0e23248b9fe5d6944"
+      "version": "BYNuuQqd",
+      "versionNumber": "4.2",
+      "file": "cobblemon-leaderboards-fabric-4.2.jar",
+      "url": "https://cdn.modrinth.com/data/Vb1pXlt5/versions/BYNuuQqd/cobblemon-leaderboards-fabric-4.2.jar",
+      "size": 14873625,
+      "md5": "c8ede0090c46229766efee36ebcc9bf8"
     },
     {
       "source": "modrinth",
@@ -331,22 +321,22 @@
     {
       "source": "modrinth",
       "project": "cobblemon-minigames",
-      "version": "xqEWabEx",
-      "versionNumber": "4.2.1+cobblemon1.8.0",
-      "file": "cobblemonminigames-fabric-4.2.1+cobblemon1.8.0.jar",
-      "url": "https://cdn.modrinth.com/data/KVNtCTpr/versions/xqEWabEx/cobblemonminigames-fabric-4.2.1%2Bcobblemon1.8.0.jar",
-      "size": 7944134,
-      "md5": "4a6e1d8724b66c177aa787ecccda0270"
+      "version": "3cSA57ty",
+      "versionNumber": "4.4.0+cobblemon1.8.0",
+      "file": "cobblemonminigames-fabric-4.4.0+cobblemon1.8.0.jar",
+      "url": "https://cdn.modrinth.com/data/KVNtCTpr/versions/3cSA57ty/cobblemonminigames-fabric-4.4.0%2Bcobblemon1.8.0.jar",
+      "size": 8056677,
+      "md5": "05bb9bc164935e55984c695dfdc53fe0"
     },
     {
       "source": "modrinth",
       "project": "cobblemon-pokenav",
-      "version": "wq3mHFqw",
-      "versionNumber": "2.4.2",
-      "file": "cobblenav-fabric-2.4.2.jar",
-      "url": "https://cdn.modrinth.com/data/bI8Nt3uA/versions/wq3mHFqw/cobblenav-fabric-2.4.2.jar",
-      "size": 1146123,
-      "md5": "58802f78ff455903f27957351901ff83"
+      "version": "iETQy9nS",
+      "versionNumber": "2.4.4",
+      "file": "cobblenav-fabric-2.4.4.jar",
+      "url": "https://cdn.modrinth.com/data/bI8Nt3uA/versions/iETQy9nS/cobblenav-fabric-2.4.4.jar",
+      "size": 1186301,
+      "md5": "53bb60a1d5ae60962896aa88a73da877"
     },
     {
       "source": "modrinth",
@@ -391,12 +381,12 @@
     {
       "source": "modrinth",
       "project": "controlling",
-      "version": "hGJDoW2W",
-      "versionNumber": "19.0.5",
-      "file": "Controlling-fabric-1.21.1-19.0.5.jar",
-      "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/hGJDoW2W/Controlling-fabric-1.21.1-19.0.5.jar",
-      "size": 83679,
-      "md5": "5660c1ed5fee202ca5ca9a617a4202b4"
+      "version": "MlF11VHz",
+      "versionNumber": "19.0.7",
+      "file": "Controlling-fabric-1.21.1-19.0.7.jar",
+      "url": "https://cdn.modrinth.com/data/xv94TkTM/versions/MlF11VHz/Controlling-fabric-1.21.1-19.0.7.jar",
+      "size": 83680,
+      "md5": "388aa65c61de1cef7b2bfd856879fb39"
     },
     {
       "source": "modrinth",
@@ -407,16 +397,6 @@
       "url": "https://cdn.modrinth.com/data/Nn8Wasaq/versions/eFJWjwml/CraterLib-Fabric-1.21-3.1.3.jar",
       "size": 1490673,
       "md5": "37c5e4ccaca24829bfdc23929a622eb6"
-    },
-    {
-      "source": "modrinth",
-      "project": "creativecore",
-      "version": "v7fZmKvM",
-      "versionNumber": "2.13.48",
-      "file": "CreativeCore_FABRIC_v2.13.48_mc1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/OsZiaDHq/versions/v7fZmKvM/CreativeCore_FABRIC_v2.13.48_mc1.21.1.jar",
-      "size": 1257391,
-      "md5": "e4bb94ad9a8f85d2494b8ed1765a45f8"
     },
     {
       "source": "modrinth",
@@ -461,32 +441,32 @@
     {
       "source": "modrinth",
       "project": "fabric-api",
-      "version": "Mys3P7lK",
-      "versionNumber": "0.116.17+1.21.1",
-      "file": "fabric-api-0.116.17+1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/Mys3P7lK/fabric-api-0.116.17%2B1.21.1.jar",
-      "size": 2452735,
-      "md5": "e027a4f5fcf21ee26fa48de7e7033c2b"
+      "version": "xAFIszFy",
+      "versionNumber": "0.116.19+1.21.1",
+      "file": "fabric-api-0.116.19+1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/xAFIszFy/fabric-api-0.116.19%2B1.21.1.jar",
+      "size": 2453994,
+      "md5": "54f138fda83786e654de61c83a96ff8c"
     },
     {
       "source": "modrinth",
       "project": "fabric-language-kotlin",
-      "version": "SKW1BTL3",
-      "versionNumber": "1.14.2+kotlin.2.4.21",
-      "file": "fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
-      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/SKW1BTL3/fabric-language-kotlin-1.14.2%2Bkotlin.2.4.21.jar",
-      "size": 8142878,
-      "md5": "08b201c7d0e80ba7a3d77cca0b2d3d3f"
+      "version": "5gm6MHc3",
+      "versionNumber": "1.14.4+kotlin.2.5.0",
+      "file": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+      "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+      "size": 8344584,
+      "md5": "0a699de3d7d3314b1d7362c6224a8bc0"
     },
     {
       "source": "modrinth",
       "project": "fancy-toasts",
-      "version": "HDRoExd6",
-      "versionNumber": "1.5.1-fabric-1.21.1",
-      "file": "fancytoasts-1.5.1-fabric-1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/eUziWqPC/versions/HDRoExd6/fancytoasts-1.5.1-fabric-1.21.1.jar",
-      "size": 299240,
-      "md5": "47488cab6e493747bb25d2cd8b1766d6"
+      "version": "lIraTTgh",
+      "versionNumber": "1.6.0-fabric-1.21.1",
+      "file": "fancytoasts-1.6.0-fabric-1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/eUziWqPC/versions/lIraTTgh/fancytoasts-1.6.0-fabric-1.21.1.jar",
+      "size": 301824,
+      "md5": "e13a2656fc3dc35075734df6f66f9a88"
     },
     {
       "source": "modrinth",
@@ -511,12 +491,12 @@
     {
       "source": "modrinth",
       "project": "geckolib",
-      "version": "tmxM7U4W",
-      "versionNumber": "4.9.3",
-      "file": "geckolib-fabric-1.21.1-4.9.3.jar",
-      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/tmxM7U4W/geckolib-fabric-1.21.1-4.9.3.jar",
-      "size": 664463,
-      "md5": "813dd353c0ba2ba96304eaa16a9a7b8f"
+      "version": "RqHzSFlo",
+      "versionNumber": "4.9.6",
+      "file": "geckolib-fabric-1.21.1-4.9.6.jar",
+      "url": "https://cdn.modrinth.com/data/8BmcQJ2H/versions/RqHzSFlo/geckolib-fabric-1.21.1-4.9.6.jar",
+      "size": 669054,
+      "md5": "9b5f2f398b2cd7a69003386b589b62f3"
     },
     {
       "source": "modrinth",
@@ -531,22 +511,12 @@
     {
       "source": "modrinth",
       "project": "iceberg",
-      "version": "7ITFAyW8",
-      "versionNumber": "1.3.2",
-      "file": "Iceberg-1.21.1-fabric-1.3.2.jar",
-      "url": "https://cdn.modrinth.com/data/5faXoLqX/versions/7ITFAyW8/Iceberg-1.21.1-fabric-1.3.2.jar",
-      "size": 413302,
-      "md5": "fe26852d922aa24dad9c81270a09f929"
-    },
-    {
-      "source": "modrinth",
-      "project": "inventory-sorting",
-      "version": "Y0KUoPqY",
-      "versionNumber": "1.9.0-1.21",
-      "file": "InventorySorter-1.9.0-1.21.jar",
-      "url": "https://cdn.modrinth.com/data/5ibSyLAz/versions/Y0KUoPqY/InventorySorter-1.9.0-1.21.jar",
-      "size": 224380,
-      "md5": "583f7f6d471a7a7132bf86e5ca7c8305"
+      "version": "MCZ22wpI",
+      "versionNumber": "1.3.3",
+      "file": "Iceberg-1.21.1-fabric-1.3.3.jar",
+      "url": "https://cdn.modrinth.com/data/5faXoLqX/versions/MCZ22wpI/Iceberg-1.21.1-fabric-1.3.3.jar",
+      "size": 411216,
+      "md5": "43efb6f8bf9bfb18e47b6bd763041077"
     },
     {
       "source": "modrinth",
@@ -591,12 +561,12 @@
     {
       "source": "modrinth",
       "project": "journeymap",
-      "version": "i7LuKuDl",
-      "versionNumber": "1.21.1-6.0.9+fabric",
-      "file": "journeymap-fabric-1.21.1-6.0.9.jar",
-      "url": "https://cdn.modrinth.com/data/lfHFW1mp/versions/i7LuKuDl/journeymap-fabric-1.21.1-6.0.9.jar",
-      "size": 4351143,
-      "md5": "e4aa8d4bb8786e2a2ad3f70edaa9eba2"
+      "version": "HU2zWdvh",
+      "versionNumber": "1.21.1-6.0.11+fabric",
+      "file": "journeymap-fabric-1.21.1-6.0.11.jar",
+      "url": "https://cdn.modrinth.com/data/lfHFW1mp/versions/HU2zWdvh/journeymap-fabric-1.21.1-6.0.11.jar",
+      "size": 4373987,
+      "md5": "122c3dc870488d5eaa6f4d750776f437"
     },
     {
       "source": "modrinth",
@@ -661,32 +631,32 @@
     {
       "source": "modrinth",
       "project": "mapfrontiers",
-      "version": "Xpqu4d3l",
-      "versionNumber": "1.21.1-3.0.0-beta.13-fabric",
-      "file": "MapFrontiers-1.21.1-fabric-3.0.0-beta.13.jar",
-      "url": "https://cdn.modrinth.com/data/hWlsli6y/versions/Xpqu4d3l/MapFrontiers-1.21.1-fabric-3.0.0-beta.13.jar",
-      "size": 2149110,
-      "md5": "6b0083ae5501371c166c5ab3de4fd582"
+      "version": "f3yhor9v",
+      "versionNumber": "1.21.1-3.0.0-beta.14-fabric",
+      "file": "MapFrontiers-1.21.1-fabric-3.0.0-beta.14.jar",
+      "url": "https://cdn.modrinth.com/data/hWlsli6y/versions/f3yhor9v/MapFrontiers-1.21.1-fabric-3.0.0-beta.14.jar",
+      "size": 2234158,
+      "md5": "18888336c9d9e5bad065d6de7c268ded"
     },
     {
       "source": "modrinth",
       "project": "matthiesen-core",
-      "version": "JdEO5FHP",
-      "versionNumber": "2.0.1",
-      "file": "matthiesen-core-fabric-2.0.1.jar",
-      "url": "https://cdn.modrinth.com/data/sqEZOmQo/versions/JdEO5FHP/matthiesen-core-fabric-2.0.1.jar",
-      "size": 662993,
-      "md5": "589596552a6c378b3ea06745eb1a14fa"
+      "version": "G8RRzn9F",
+      "versionNumber": "2.0.2",
+      "file": "matthiesen-core-fabric-2.0.2.jar",
+      "url": "https://cdn.modrinth.com/data/sqEZOmQo/versions/G8RRzn9F/matthiesen-core-fabric-2.0.2.jar",
+      "size": 662969,
+      "md5": "a6a8ae4ba1816cbefb5eb7f2689a3c8b"
     },
     {
       "source": "modrinth",
       "project": "cobblemon-mega-showdown",
-      "version": "pToIDLtC",
-      "versionNumber": "1.3.3+1.8.4+1.21.1-release",
-      "file": "mega_showdown-fabric-1.3.3+1.8.4+1.21.1-release.jar",
-      "url": "https://cdn.modrinth.com/data/SszvX85I/versions/pToIDLtC/mega_showdown-fabric-1.3.3%2B1.8.4%2B1.21.1-release.jar",
-      "size": 20262744,
-      "md5": "a8393361777d3c4ec7ec7d6cd48df633"
+      "version": "ZyP6pGGc",
+      "versionNumber": "1.4+1.8.4+1.21.1-release",
+      "file": "mega_showdown-fabric-1.4+1.8.4+1.21.1-release.jar",
+      "url": "https://cdn.modrinth.com/data/SszvX85I/versions/ZyP6pGGc/mega_showdown-fabric-1.4%2B1.8.4%2B1.21.1-release.jar",
+      "size": 20276173,
+      "md5": "8166d75d33ab30145463266f611855f7"
     },
     {
       "source": "modrinth",
@@ -721,12 +691,12 @@
     {
       "source": "modrinth",
       "project": "moonlight",
-      "version": "K8wron21",
-      "versionNumber": "1.21.1-3.9.2",
-      "file": "moonlight-1.21.1-3.9.2-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/K8wron21/moonlight-1.21.1-3.9.2-fabric.jar",
-      "size": 2428977,
-      "md5": "f0c02dcdaddfe2f395cbaf6a6988ab45"
+      "version": "4g3zwMbd",
+      "versionNumber": "1.21.1-3.9.6",
+      "file": "moonlight-1.21.1-3.9.6-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/twkfQtEc/versions/4g3zwMbd/moonlight-1.21.1-3.9.6-fabric.jar",
+      "size": 2432646,
+      "md5": "cf6a75d6bca31c5c3ba2ff4d902c388e"
     },
     {
       "source": "modrinth",
@@ -771,12 +741,12 @@
     {
       "source": "modrinth",
       "project": "particle-rain",
-      "version": "GBivJmD5",
-      "versionNumber": "v4.0.3+1.21.1-fabric",
-      "file": "particlerain-4.0.3+1.21.1-fabric.jar",
-      "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/GBivJmD5/particlerain-4.0.3%2B1.21.1-fabric.jar",
-      "size": 627175,
-      "md5": "435e9ad7592f267f54e73c0c106a9024"
+      "version": "1kt3PbtY",
+      "versionNumber": "v4.0.4+1.21.1-fabric",
+      "file": "particlerain-4.0.4+1.21.1-fabric.jar",
+      "url": "https://cdn.modrinth.com/data/nrikgvxm/versions/1kt3PbtY/particlerain-4.0.4%2B1.21.1-fabric.jar",
+      "size": 630235,
+      "md5": "319b7bc697d4374b3b62f65e242983f3"
     },
     {
       "source": "modrinth",
@@ -811,12 +781,12 @@
     {
       "source": "modrinth",
       "project": "pokebelt-cobblemon",
-      "version": "vsMq1Xas",
-      "versionNumber": "0.1.5",
-      "file": "pokebelt-0.1.5.jar",
-      "url": "https://cdn.modrinth.com/data/kgst0RnJ/versions/vsMq1Xas/pokebelt-0.1.5.jar",
-      "size": 1187240,
-      "md5": "919a039a751d2d2b5e554f0217d2efc9"
+      "version": "uLTMTOGH",
+      "versionNumber": "0.1.6",
+      "file": "pokebelt-0.1.6.jar",
+      "url": "https://cdn.modrinth.com/data/kgst0RnJ/versions/uLTMTOGH/pokebelt-0.1.6.jar",
+      "size": 1200549,
+      "md5": "e7f2546e9d721fb0b807dd81dbe34ac3"
     },
     {
       "source": "modrinth",
@@ -891,12 +861,12 @@
     {
       "source": "modrinth",
       "project": "sodium",
-      "version": "SMxNOGZ6",
-      "versionNumber": "mc1.21.1-0.8.13-fabric",
-      "file": "sodium-fabric-0.8.13+mc1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/SMxNOGZ6/sodium-fabric-0.8.13%2Bmc1.21.1.jar",
-      "size": 1574609,
-      "md5": "5d9c08eefe9ea23cd5201e93332e3450"
+      "version": "P6SEPTir",
+      "versionNumber": "mc1.21.1-0.8.15-fabric",
+      "file": "sodium-fabric-0.8.15+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/P6SEPTir/sodium-fabric-0.8.15%2Bmc1.21.1.jar",
+      "size": 1578370,
+      "md5": "943a1f90525ebc71feafb34a2634c735"
     },
     {
       "source": "modrinth",
@@ -911,32 +881,22 @@
     {
       "source": "modrinth",
       "project": "supermartijn642s-core-lib",
-      "version": "VPFPysEE",
-      "versionNumber": "1.1.26-fabric-mc1.21",
-      "file": "supermartijn642corelib-1.1.26-fabric-mc1.21.jar",
-      "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/VPFPysEE/supermartijn642corelib-1.1.26-fabric-mc1.21.jar",
-      "size": 651651,
-      "md5": "418b08e9a21f604c1c7e82ce8f85acb6"
+      "version": "xE8XjsdS",
+      "versionNumber": "1.1.28-fabric-mc1.21",
+      "file": "supermartijn642corelib-1.1.28-fabric-mc1.21.jar",
+      "url": "https://cdn.modrinth.com/data/rOUBggPv/versions/xE8XjsdS/supermartijn642corelib-1.1.28-fabric-mc1.21.jar",
+      "size": 654018,
+      "md5": "74b18e0c1c195e81c13d2be01d399e9f"
     },
     {
       "source": "modrinth",
       "project": "tooltip-overhaul",
-      "version": "mZzWxvoX",
-      "versionNumber": "2.1.0",
-      "file": "tooltipoverhaul-fabric-1.21.1-2.1.0.jar",
-      "url": "https://cdn.modrinth.com/data/vRFcG5n6/versions/mZzWxvoX/tooltipoverhaul-fabric-1.21.1-2.1.0.jar",
-      "size": 1172018,
-      "md5": "86abffc68ed0a834ce63f9a154f578b3"
-    },
-    {
-      "source": "modrinth",
-      "project": "trinkets",
-      "version": "JagCscwi",
-      "versionNumber": "3.10.0",
-      "file": "trinkets-3.10.0.jar",
-      "url": "https://cdn.modrinth.com/data/5aaWibi9/versions/JagCscwi/trinkets-3.10.0.jar",
-      "size": 272944,
-      "md5": "4a42e243d6d5c25dea83be3ddc0b28b1"
+      "version": "H6QyWKca",
+      "versionNumber": "2.2.0",
+      "file": "tooltipoverhaul-fabric-1.21.1-2.2.0.jar",
+      "url": "https://cdn.modrinth.com/data/vRFcG5n6/versions/H6QyWKca/tooltipoverhaul-fabric-1.21.1-2.2.0.jar",
+      "size": 1182013,
+      "md5": "92044ede351f3ff51e2bfa8c35229fc1"
     },
     {
       "source": "modrinth",
@@ -971,32 +931,32 @@
     {
       "source": "modrinth",
       "project": "waterframes",
-      "version": "x4NIeL4U",
-      "versionNumber": "FABRIC-mc1.21.1-v3.0.0-alpha.1",
-      "file": "waterframes-FABRIC-mc1.21.1-v3.0.0-alpha.1.jar",
-      "url": "https://cdn.modrinth.com/data/eBzFuVTM/versions/x4NIeL4U/waterframes-FABRIC-mc1.21.1-v3.0.0-alpha.1.jar",
-      "size": 574762,
-      "md5": "7c0954829872ae0efc413a3d2d3f76a8"
+      "version": "6bQRPda5",
+      "versionNumber": "FABRIC-mc1.21.1-v3.0.0-alpha.2",
+      "file": "waterframes-FABRIC-mc1.21.1-v3.0.0-alpha.2.jar",
+      "url": "https://cdn.modrinth.com/data/eBzFuVTM/versions/6bQRPda5/waterframes-FABRIC-mc1.21.1-v3.0.0-alpha.2.jar",
+      "size": 575179,
+      "md5": "3f14f75f242a0c813d455871a0e8bdc3"
     },
     {
       "source": "modrinth",
       "project": "watermedia-binaries",
-      "version": "HTKcN2sw",
-      "versionNumber": "3.0.1",
-      "file": "watermedia_binaries-3.0.1.jar",
-      "url": "https://cdn.modrinth.com/data/4997XcoK/versions/HTKcN2sw/watermedia_binaries-3.0.1.jar",
-      "size": 152313121,
-      "md5": "d3b912a8372a9df24d01c53938961955"
+      "version": "1SMre5UN",
+      "versionNumber": "3.0.4",
+      "file": "watermedia_binaries-3.0.4.jar",
+      "url": "https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar",
+      "size": 152516392,
+      "md5": "ef71e5cfe59d80966ab3b5b8825836e8"
     },
     {
       "source": "modrinth",
       "project": "watermedia",
-      "version": "g9a0QPiB",
-      "versionNumber": "3.0.1",
-      "file": "watermedia-3.0.1.jar",
-      "url": "https://cdn.modrinth.com/data/G922NeHS/versions/g9a0QPiB/watermedia-3.0.1.jar",
-      "size": 3331207,
-      "md5": "11ac48569cd24acf8a068e37d1abf7b3"
+      "version": "Gx14WSSj",
+      "versionNumber": "3.0.4",
+      "file": "watermedia-3.0.4.jar",
+      "url": "https://cdn.modrinth.com/data/G922NeHS/versions/Gx14WSSj/watermedia-3.0.4.jar",
+      "size": 3481766,
+      "md5": "250b818a3d7381812b30346eaca220ca"
     },
     {
       "source": "modrinth",
@@ -1057,6 +1017,16 @@
       "url": "https://cdn.modrinth.com/data/2V1Y86sc/versions/CBalGwUD/zamega-fabric-1.8.2%2B1.8.2.jar",
       "size": 896936,
       "md5": "60f2f9b840be6b0ce82a543e11a9fffd"
+    },
+    {
+      "source": "modrinth",
+      "project": "os-cobblemon-library",
+      "version": "sXVuSpGi",
+      "versionNumber": "1.7.1",
+      "file": "os-cobblemon-library-fabric-1.7.1.jar",
+      "url": "https://cdn.modrinth.com/data/8hdkMUPs/versions/sXVuSpGi/os-cobblemon-library-fabric-1.7.1.jar",
+      "size": 128396,
+      "md5": "a822c2912fc61a42dbb05d581c685d37"
     },
     {
       "source": "bundled",
