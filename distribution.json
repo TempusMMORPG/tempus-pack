@@ -754,16 +754,6 @@
           }
         },
         {
-          "id": "tempus.modrinth:mine-menu:1.14.3@jar",
-          "name": "mine-menu",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 310408,
-            "MD5": "ff49d690b5d59c5f4d18dd10af71de5c",
-            "url": "https://cdn.modrinth.com/data/6HtC1GYa/versions/Bcc6dev6/MineMenu-fabric-1.21.1-1.14.3.jar"
-          }
-        },
-        {
           "id": "tempus.modrinth:modmenu:11.0.5@jar",
           "name": "modmenu",
           "type": "FabricMod",
@@ -6274,21 +6264,6 @@
             "MD5": "96bc8c4809d1b71f3fb24d7b83aaa56e",
             "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus-pack/main/overrides/config/midnightlib.json",
             "path": "config/midnightlib.json"
-          },
-          "tempus": {
-            "keep": true,
-            "revision": 1
-          }
-        },
-        {
-          "id": "config/minemenu-client.toml",
-          "name": "config/minemenu-client.toml",
-          "type": "File",
-          "artifact": {
-            "size": 1403,
-            "MD5": "f85530980e302d3e9989b7df973916e4",
-            "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus-pack/main/overrides/config/minemenu-client.toml",
-            "path": "config/minemenu-client.toml"
           },
           "tempus": {
             "keep": true,

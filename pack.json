@@ -670,16 +670,6 @@
     },
     {
       "source": "modrinth",
-      "project": "mine-menu",
-      "version": "Bcc6dev6",
-      "versionNumber": "1.14.3",
-      "file": "MineMenu-fabric-1.21.1-1.14.3.jar",
-      "url": "https://cdn.modrinth.com/data/6HtC1GYa/versions/Bcc6dev6/MineMenu-fabric-1.21.1-1.14.3.jar",
-      "size": 310408,
-      "md5": "ff49d690b5d59c5f4d18dd10af71de5c"
-    },
-    {
-      "source": "modrinth",
       "project": "modmenu",
       "version": "6lgOkclV",
       "versionNumber": "11.0.5",
