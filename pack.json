@@ -80,16 +80,6 @@
     },
     {
       "source": "modrinth",
-      "project": "axiom",
-      "version": "J4zMEDdi",
-      "versionNumber": "6.2.1",
-      "file": "Axiom-6.2.1-for-MC1.21.1.jar",
-      "url": "https://cdn.modrinth.com/data/N6n5dqoA/versions/J4zMEDdi/Axiom-6.2.1-for-MC1.21.1.jar",
-      "size": 46494047,
-      "md5": "96c9f64dba2d3d9b4f725489b04bb302"
-    },
-    {
-      "source": "modrinth",
       "project": "cobblemon-ball-stickers",
       "version": "z6lX3Ha9",
       "versionNumber": "1.3.1",
