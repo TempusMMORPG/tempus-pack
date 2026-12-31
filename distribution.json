@@ -1114,6 +1114,16 @@
           }
         },
         {
+          "id": "tempus.modrinth:nm0wpqvk:1.5.0-fabric@jar",
+          "name": "NM0WpQvk",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 430387,
+            "MD5": "5a1594b642f3cc254e8063ba90a9aa22",
+            "url": "https://cdn.modrinth.com/data/NM0WpQvk/versions/W1H2mqVS/cobblemon-ride-plus-fabric-1.5.0.jar"
+          }
+        },
+        {
           "id": "resourcepacks/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
           "name": "resourcepacks/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
           "type": "File",

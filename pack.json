@@ -1021,6 +1021,16 @@
       "url": "https://cdn.modrinth.com/data/xaXWiLzT/versions/aXbtpClJ/ClickSigns-2.2%2B1.21.1-fabric.jar",
       "size": 799864,
       "md5": "348d7f5b29872f942d9f2ac95568d81e"
+    },
+    {
+      "source": "modrinth",
+      "project": "NM0WpQvk",
+      "version": "W1H2mqVS",
+      "versionNumber": "1.5.0-fabric",
+      "file": "cobblemon-ride-plus-fabric-1.5.0.jar",
+      "url": "https://cdn.modrinth.com/data/NM0WpQvk/versions/W1H2mqVS/cobblemon-ride-plus-fabric-1.5.0.jar",
+      "size": 430387,
+      "md5": "5a1594b642f3cc254e8063ba90a9aa22"
     }
   ],
   "files": {
