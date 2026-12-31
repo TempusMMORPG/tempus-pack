@@ -1104,6 +1104,16 @@
           }
         },
         {
+          "id": "tempus.modrinth:clicksigns:2.2-1.21.1-fabric@jar",
+          "name": "clicksigns",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 799864,
+            "MD5": "348d7f5b29872f942d9f2ac95568d81e",
+            "url": "https://cdn.modrinth.com/data/xaXWiLzT/versions/aXbtpClJ/ClickSigns-2.2%2B1.21.1-fabric.jar"
+          }
+        },
+        {
           "id": "resourcepacks/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
           "name": "resourcepacks/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
           "type": "File",
@@ -3543,6 +3553,48 @@
             "MD5": "a80df18237c4c573f95718fa2915d139",
             "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus_launcher/main/tempusui-config/config/tempusui/music.json",
             "path": "config/tempusui/music.json"
+          }
+        },
+        {
+          "id": "resourcepacks/Better ClickSigns.zip",
+          "name": "resourcepacks/Better ClickSigns.zip",
+          "type": "File",
+          "artifact": {
+            "size": 105712,
+            "MD5": "76f7e98438f8f1f7dd4739c6a57cb865",
+            "url": "https://cdn.modrinth.com/data/LvPL51TJ/versions/S7OBDhcq/Better%20ClickSigns.zip",
+            "path": "resourcepacks/Better ClickSigns.zip"
+          },
+          "tempus": {
+            "enablePack": true
+          }
+        },
+        {
+          "id": "resourcepacks/[1.20_26.3] HayaKoh's_road_clicksign.zip",
+          "name": "resourcepacks/[1.20_26.3] HayaKoh's_road_clicksign.zip",
+          "type": "File",
+          "artifact": {
+            "size": 2298319,
+            "MD5": "8709272434e9132564afaaadf12f3800",
+            "url": "https://cdn.modrinth.com/data/8MWPNk8h/versions/5pE3Y6yC/%5B1.20_26.3%5D%20HayaKoh%27s_road_clicksign.zip",
+            "path": "resourcepacks/[1.20_26.3] HayaKoh's_road_clicksign.zip"
+          },
+          "tempus": {
+            "enablePack": true
+          }
+        },
+        {
+          "id": "resourcepacks/[1.20_26.3] HayaKoh's_station_clicksign.zip",
+          "name": "resourcepacks/[1.20_26.3] HayaKoh's_station_clicksign.zip",
+          "type": "File",
+          "artifact": {
+            "size": 1095714,
+            "MD5": "5fd7ff3ba8f67d736111372b808ed4a8",
+            "url": "https://cdn.modrinth.com/data/RfGypaa4/versions/FoLlwlCz/%5B1.20_26.3%5D%20HayaKoh%27s_station_clicksign.zip",
+            "path": "resourcepacks/[1.20_26.3] HayaKoh's_station_clicksign.zip"
+          },
+          "tempus": {
+            "enablePack": true
           }
         },
         {
@@ -17597,8 +17649,8 @@
           "name": "options.txt",
           "type": "File",
           "artifact": {
-            "size": 12099,
-            "MD5": "98bd7fb052b2226a8df3be43afeb4619",
+            "size": 12237,
+            "MD5": "f8a36c54652efa0c6438e91ec6fba095",
             "url": "https://raw.githubusercontent.com/TempusMMORPG/tempus-pack/main/overrides/options.txt",
             "path": "options.txt"
           },
